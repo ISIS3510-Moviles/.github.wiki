@@ -1,9 +1,9 @@
 Welcome to the Team 35 wiki!
-# [MS1]
-# [MS2]
-# [MS3]
-# [MS4]
-# [MS5]
-# [MS6]
-# [MS7]
-# [MS8]
+# [MS1](https://github.com/ISIS3510-Moviles/.github/wiki/MS1)
+# [MS2](https://github.com/ISIS3510-Moviles/.github/wiki/MS2)
+# [MS3](https://github.com/ISIS3510-Moviles/.github/wiki/MS3)
+# [MS4](https://github.com/ISIS3510-Moviles/.github/wiki/MS4)
+# [MS5](https://github.com/ISIS3510-Moviles/.github/wiki/MS5)
+# [MS6](https://github.com/ISIS3510-Moviles/.github/wiki/MS6)
+# [MS7](https://github.com/ISIS3510-Moviles/.github/wiki/MS7)
+# [MS8](https://github.com/ISIS3510-Moviles/.github/wiki/MS8)
