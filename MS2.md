@@ -1,4 +1,12 @@
-# INTERESTING PROBLEMS FOR GROUP 35  
+# INTERESTING PROBLEMS FOR GROUP 35
+
+We selected the four following problems:
+
+- Clothes in Bogotá (Circular economy)
+- Gastronomic offer (University focus)
+- Food waste (Circular economy)
+- Student brigade (University focus)
+  
 ## 1. **CLOTHES IN BOGOTÁ (REUSE)**  
 
 ## INTERVIEW WITH MARIANA GUTIERREZ (19 YEARS OLD) (UNDERGRADUATE STUDENT) (DONE BY DAVID ROJAS)  
