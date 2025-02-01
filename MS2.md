@@ -1,4 +1,3 @@
-```markdown
 # INTERESTING PROBLEMS FOR GROUP 35  
 1. **CLOTHES IN BOGOTÁ (REUSE)**  
 
@@ -63,4 +62,3 @@
 | **Stigma Drives Avoidance of Second-Hand Options** | Mariana avoids physical thrift stores due to cultural stereotypes and logistical barriers. | She associates second-hand shopping with uncleanliness, poverty, and inconvenience. | Societal stigma around used clothing clashes with her desire for quality and modernity. | A young urban consumer influenced by fast fashion’s convenience and aspirational marketing. |  
 | **Demand for Fast Fashion-Like Features in Sustainable Solutions** | Mariana wants a second-hand app to mimic Shein’s user experience (filters, home delivery, payment options). | She emphasizes seamless design and guarantees (cleanliness, quality) to reduce friction and stigma. | To align sustainable choices with the convenience and instant gratification of fast fashion. | A tech-native user who expects digital solutions to cater to her lifestyle and values. |  
 | **Distrust in Sustainability Claims and Fear of Scams** | Mariana doubts the viability of an app-based solution due to fears of scams or poor quality. | She references skepticism with phrases like *“de eso tan bueno no dan tanto”* (too good to be true). | Past experiences with unreliable platforms and greenwashing by brands fuel her caution. | A pragmatic consumer who needs transparent validation (e.g., reviews, guarantees) to trust new systems. |  
-```
