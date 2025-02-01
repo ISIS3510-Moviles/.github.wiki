@@ -497,3 +497,4 @@ The brainstorming process effectively generated a comprehensive list of features
 
 # PROTOTYPE VIDEO  
 **Link**: [Prototype Video on Canva](https://www.canva.com/design/DAGdzZ-GHfE/MBcHcki35fj-KGN9DF4yHg/watch?utm_content=DAGdzZ-GHfE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h5cc542463e)  
+**Link MP4**: [Prototype Video on mp4](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-2/Prototype%20video.mp4)
