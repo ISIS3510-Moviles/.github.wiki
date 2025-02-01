@@ -390,6 +390,95 @@
 | **Essential App Features** | User-friendly design, notifications, encryption. | Simple interface, real-time alerts, and secure data handling. | Ensures accessibility, speed, and privacy for users. | App developers, brigade members, university administration. |  
 | **Integration with Current Protocols** | The app should complement existing methods. | Keeping WhatsApp and existing protocols while enhancing them with the app. | Maintains familiar processes while improving efficiency. | Brigade leaders, student brigade, university administration. |  
 
+## 3. **FOOD WASTE**  
+
+## INTERVIEW WITH JOHANNA RODRIGUEZ (41 YEARS OLD) (NURSE IN A NURSING HOME) (DONE BY SARA CÁRDENAS)
+
+1. May I record this meeting?
+
+- *Intention:* Have explicit consent
+
+- *Response:* Sure, no problem
+
+2. Can you tell me about yourself and your work?
+
+- *Intention:* Break the ice with the interviewee
+
+- *Response:* Well, my name is Johanna Rodriguez. I work as a nurse in a nursing home in Prince Edward Island (Canada). My job is related with caring aged  patients, they are elder people with special needs.
+ 
+3. Do you know about the issue of food waste?
+
+- *Intention:* Approach the problem with a closed question
+
+- *Response:* Yes, I know, and I have information about it
+
+4. What do you think about food waste in Colombia and in the place you live?
+
+- *Intention:* Have an initial background
+
+- *Response:* Well in Colombia I know that we have a lot of food waste, especially in stores and supermarkets when some items are not selected. In restaurants and bakeries there is also waste, because the food that was not sold during a period of time starts to get bad, expire or not be selected by customers. They prefer to put in the garbage, instead of reducing the price or bringing those aliments to someone that can benefit from them.
+
+5. How do you personally approach the issue of food waste? (E.g., Are you mindful of reducing it, aware of its environmental effects, or is it not something you think about often?)
+
+- *Intention:* Identify the posture and actions of the interviewee
+
+- *Response:* I have been thinking about this problem for a while, but especially the environmental effects, because we produce a lot of food that we don’t use, so we waste more than is needed. Another issue is the economic aspect, because people do not have access to food. In addition, we should take care of children and homeless people, so they do not go to bed without eating something nutritious.
+
+6. Imagine you own a restaurant or bakery with extra food left at the end of the day. How would you handle it? Why? 
+
+- *Intention:* Propose a hypothetical situation to address other roles
+
+- *Response:* It would be interesting if we had the chance to take that food that is in good condition and reduce the price. I could also promote that food in other commercial establishments or charities. It would be a good idea if this food can be taken from the people that need it the most
+
+7. Can you recall a situation where you saw surplus food being discarded? What was the context? 
+
+- *Intention:* Get more information about these situations
+
+- *Response:* All the time I see that situation in the place that I work, because we work with elderly people, so some of them do not eat everything that we provide them. They put that food in the garbage. That is really hard for me because I know many situations where there is a place where there is no food.
+ 
+8. Follow-up: Do you think the waste could have been avoided? If so, how?
+
+- *Intention:* Know why the interviewee thinks that the waste could have been avoided or not
+
+- *Response:* Yes, we could put that food in the containers to take it to farms or composts. In that way, the animals could profit from this food that it is not touched. That could give a second chance to these items, even if humans do not eat that.
+
+9. What are your thoughts on using an app to connect consumers with businesses that have surplus food? Do you think this could effectively help reduce food waste? Why or why not?
+
+- *Intention:* Introduce the app idea
+
+- *Response:* Yes, I think that it would be useful to have an app. People would know where those businesses and events are. I think that this is a nice technological solution. Another thing that supports that is that many homeless and rural people in Canada have access to data or WiFi, so they can benefit from this information. In Colombia this solution is also attractive.
+
+10. If you were to reduce food waste in your community, what tools or resources would be necessary? (E.g., better infrastructure, public awareness, or access to surplus food).
+
+- *Intention:* Keep in mind the structural problems
+
+- *Response:* In Canada, there is good infrastructure and access to surplus food, but maybe public awareness can be improved. In Colombia, we would need better infrastructure provided by the government or other organizations, so more resources and investments are required. There is also low public awareness and access to that kind of food.
+
+11. Picture an app that allows you to "rescue" leftover food from restaurants, events, or bakeries either for free or at a low cost. Would you consider using it? What features would make it appealing or useful? (E.g., notifications, geolocation, real-time updates).
+
+- *Intention:* Have the chance to think about other features and interests
+
+- *Response:* Yes, I would consider using it because the idea is interesting. It would be nice to have the way that the food was cooked, the ingredients, the hygiene conditions, geolocation and information about the business or event, such as  its business hours. This is very important if the user is vegetarian, has allergies or has food restrictions. The app must be easy to access for almost any user.
+
+12. What potential concerns or risks might discourage you from using an app like this? (E.g., food quality, convenience, or app reliability).
+
+- *Intention:* Identify pain points of the user
+
+- *Response:* If the food is for people, the main risk that I see is poison. We also do not know if that food received good handle, like temperature, ingredients and hygiene. If the food is for animals, there is less risk but those concerns still exist. It is important to take care of public health.
+
+13. In your opinion, what is the best way to manage surplus food from businesses, events, or restaurants to avoid waste and support the community?
+
+- *Intention:* Have the personal opinion of the interviewee about ways to manage that food
+
+- *Response:* I think that government compromise is crucial. The handling and sharing of information are also vital with or without the app, in order to give this food to people in need. 
+
+14. Is there anything else you'd like to share about your perspective on food waste or the idea of rescuing surplus food?
+
+- *Intention:* Obtain the last insights and opinions of the interviewee
+
+- *Response:* Well, the only thing that I would like to share is that I love the policy of not wasting food in some places of Canada. There is a more decentralized but useful way to provide food here, so I would like to see similar solutions in places like Corabastos.
+
+
 ---
 
 
