@@ -94,3 +94,74 @@
 ## BRAINSTORMING PROCESS  
 
 ![image](https://github.com/user-attachments/assets/2bbfe468-149f-4604-b495-6ab516b29b4c)
+
+# BRAINSTORMING PROCESS  
+
+## 1. Idea Generation (Diverge)  
+We generated a wide range of ideas without immediate criticism or evaluation. The whole team proposed various features for the restaurant app.  
+
+### Ideas Proposed:  
+- Customizable schedules for restaurants.  
+- Map display of restaurant locations.  
+- Special offers and menus.  
+- Filtering based on preferences (e.g., vegan, vegetarian).  
+- Reservations for specific hours.  
+- Delivery services.  
+- User comments and reviews.  
+- Subscription for updates.  
+- Reward systems for users.  
+- Group features for students.  
+- Notifications for offers and promotions.  
+
+---
+
+## 2. Idea Evaluation and Prioritization (Converge)  
+We assessed the generated ideas and prioritized them based on feasibility, importance, and alignment with the app's goals.  
+
+---
+
+## 3. Process  
+1. **Categorize ideas into different functional areas**:  
+   - Scheduling  
+   - Menu options  
+   - Filtering  
+   - Marketplace  
+   - User engagement  
+   - Delivery  
+   - Social features  
+
+2. **Identify core functionalities essential for the app's primary purpose**:  
+   - Finding and choosing restaurants.  
+   - Making reservations/orders.  
+
+3. **Consider secondary features that enhance user experience**:  
+   - These can be implemented in subsequent phases.  
+
+4. **Evaluate technical requirements, resource availability, and potential integration needs for each feature**.  
+
+---
+
+## 4. Solution Derivation  
+
+### Must-Have Features:  
+- Search and filter restaurants based on location, cuisine, dietary preferences.  
+- View menus and special offers.  
+- Make reservations at specific times.  
+- Receive notifications for reservations or orders.  
+
+### Nice-to-Have Features:  
+- Marketplace for food deals.  
+- User comments and reviews.  
+- Subscription for updates on new restaurants or promotions.  
+- Delivery services.  
+- Student communities and group ordering.  
+
+---
+
+## Conclusion  
+The brainstorming process effectively generated a comprehensive list of features for the app through divergent and convergent thinking. By categorizing and prioritizing these ideas, the team can focus on developing core functionalities initially, ensuring the app's primary purposes are met, and plan for enhancement with additional features in subsequent development phases. This approach balances innovation with practicality, ensuring the app is both useful and feasible to develop.  
+
+---
+
+# PROTOTYPE VIDEO  
+**Link**: [Prototype Video on Canva](https://www.canva.com/design/DAGdzZ-GHfE/MBcHcki35fj-KGN9DF4yHg/watch?utm_content=DAGdzZ-GHfE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h5cc542463e)  
