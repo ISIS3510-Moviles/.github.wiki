@@ -390,6 +390,8 @@
 | **Essential App Features** | User-friendly design, notifications, encryption. | Simple interface, real-time alerts, and secure data handling. | Ensures accessibility, speed, and privacy for users. | App developers, brigade members, university administration. |  
 | **Integration with Current Protocols** | The app should complement existing methods. | Keeping WhatsApp and existing protocols while enhancing them with the app. | Maintains familiar processes while improving efficiency. | Brigade leaders, student brigade, university administration. |  
 
+---
+
 ## 3. **FOOD WASTE**  
 
 ## INTERVIEW WITH JOHANNA RODRIGUEZ (41 YEARS OLD) (NURSE IN A NURSING HOME) (DONE BY SARA CÁRDENAS)
@@ -478,6 +480,16 @@
 
 - *Response:* Well, the only thing that I would like to share is that I love the policy of not wasting food in some places of Canada. There is a more decentralized but useful way to provide food here, so I would like to see similar solutions in places like Corabastos.
 
+---
+
+### WHAT? HOW? WHY? WHO?  
+
+| Situation                        | What?                                                                                       | How?                                                                                                      | Why?                                                                                                      | Who?                                                                                     |
+|----------------------------------|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| Sorrow from throwing away food   | A considerable amount of people feels bad about throwing away food that could be eaten      | They think about other people who do not have access to nutritious food                                   | They feel empathy and responsibility for their actions, so they want to contribute their bit              | Customers or providers who have to make decisions (in their work, community or home) regarding food handling |
+| Wariness about consuming provided food | People are very wary of which food they eat, especially if it is free or low-cost food.      | They try to avoid giving food a second opportunity, even if it is in good condition. So, they do not share or receive those items. | They are worried about being poisoned, getting sick, catching an allergy, evading their food restrictions, among other reasons. | People who heard about the idea or are interested in obtaining food on a regular basis    |
+| Importance of the app information | People would be more motivated to use the app if there is more information and incentives   | With more food and business data, people can take better decisions while using the app, and also be more confident about those judgements | People can answer their questions before taking negative and beneficial actions, like quitting the technological solution or exploring these initiatives | People who heard about the idea or are interested in obtaining food on a regular basis    |
+| Regional and cultural nuances    | People are heavily conditioned not only by their geographical area, but also the cultural aspects of their community regarding food. | Some communities are more eager to participate in this kind of technological initiatives, but others are rather reluctant to that type of changes. | The access to infrastructure, the proportion of public awareness, the perceived safety and quality of life varies within a country and continent. | Customers or providers who have to make decisions (in their work, community or home) regarding food handling |
 
 ---
 
