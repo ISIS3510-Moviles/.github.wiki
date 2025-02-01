@@ -65,5 +65,6 @@
 
 ### JOURNEY MAP
 
-![image](https://github.com/user-attachments/assets/3cc342ec-5443-49b8-ae41-fa1120fb5f38)
+![image](https://github.com/user-attachments/assets/a4f3bbaa-66b7-4741-b565-2527649099e1)
+
 
