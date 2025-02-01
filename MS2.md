@@ -167,6 +167,12 @@
 | **Reliance on Promotions and Advertising for Restaurant Discovery** | Students often rely on promotions and advertising to decide where to eat. | They mention that discounts and ads (e.g., on social media or university confession pages) influence their choices. New restaurants use these methods to attract customers. | Promotions and advertising help students discover new places and make decisions based on affordability. Without these, new restaurants struggle to compete with established ones. | Students who are price-sensitive and actively look for deals or discounts when dining out. |  
 ---
 
+### JOURNEY MAP
+
+![image](https://github.com/user-attachments/assets/64515da3-7484-41f0-b5c1-bb2c7708182c)
+
+---
+
 3. **GASTRONOMIC OFFER**  
 
 ## INTERVIEW WITH Juan ESPITIA (20 YEARS OLD) (STUDENT OF NATIONAL UNIVERSITY OF COLOMBIA) (DONE BY DANIEL DIAZ) 
@@ -256,12 +262,14 @@ Thank you very much for your time.
 **My pleasure.**
 
 ---
-
-### JOURNEY MAP
-
-![image](https://github.com/user-attachments/assets/64515da3-7484-41f0-b5c1-bb2c7708182c)
-
+| Situation | What? | How? | Why? | Who? |
+|---|---|---|---|---|
+| Challenges in Discovering New Restaurants | Students find it hard to discover new restaurants near the university. | They use online reviews and recommendations but struggle to find hidden gems without extensive searching. | The absence of a reliable discovery tool limits their ability to find and try new places, affecting their dining experience. | Students interested in exploring new dining options but lack the tools to do so efficiently. |
+| Concerns About Fake Reviews and Misinformation | Students worry about the accuracy of reviews on potential dining apps. | They fear restaurants might pay for fake reviews, leading to misleading information. | Inaccurate reviews could result in poor dining choices, undermining trust in the app and affecting user experience. | Students who rely on reviews to make dining decisions and are concerned about the reliability of information. |
+| Desire for Reservation Options | Students want the ability to make reservations through a dining app. | They often find popular restaurants fully booked and want to secure spots in advance. | Reservation options would enhance convenience and ensure access to preferred dining spots. | Students who frequently dine out and want to avoid the inconvenience of fully booked restaurants. |
+| Need for Time-Specific Menu Information | Students seek information on time-specific menu offerings. | They want to know if certain dishes are only available during specific times of the day. | This information would help them plan their meals better and avoid disappointment. | Students who plan their dining based on specific mealtimes and preferences. |
 ---
+
 
 # ALL INTERVIEWS  
 
