@@ -68,3 +68,29 @@
 ![image](https://github.com/user-attachments/assets/a4f3bbaa-66b7-4741-b565-2527649099e1)
 
 
+# ALL INTERVIEWS  
+
+## Overall Summary  
+- **Audio File**: [Overall Interviews Summary.mp3](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-2/Overall%20Interviews%20Summary.mp3)  
+
+---
+
+## Individual Interviews  
+
+### INTERVIEW WITH MARIANA GUTIERREZ (DONE BY DAVID ROJAS)  
+- **Audio File**: [INTERVIEW WITH MARIANA GUTIERREZ.m4a](https://github.com/ISIS3510-Moviles/.github/blob/933bf3d612dce38f239fa2a73b3e5aad85473e5b/S1/MS-2/INTERVIEW%20WITH%20MARIANA%20GUTIERREZ)%20(DONE%20BY%20DAVID%20ROJAS).m4a)  
+
+### INTERVIEW WITH LAURA PARDO (DONE BY WILMER ARÉVALO)  
+- **Audio File**: [INTERVIEW WITH LAURA PARDO.m4a](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-2/INTERVIEW%20WITH%20LAURA%20PARDO%20(DONE%20BY%20WILMER%20AREVALO).m4a)  
+
+### INTERVIEW WITH JOHANNA RODRÍGUEZ (DONE BY SARA CÁRDENAS)  
+- **Audio File**: [INTERVIEW WITH JOHANNA RODRÍGUEZ.mp3](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-2/INTERVIEW%20WITH%20JOHANNA%20RODRIGUEZ%20(DONE%20BY%20SARA%20C%C3%81RDENAS).mp3)  
+
+### INTERVIEW WITH ALEJANDRO JARAMILLO (DONE BY ELKIN CUELLO) + Interview Structure  
+- **PDF File**: [INTERVIEW WITH ALEJANDRO JARAMILLO + Interview Structure.pdf](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-2/INTERVIEW%20WITH%20ALEJANDRO%20JARAMILLO%20(DONE%20BY%20ELKIN%20CUELLO)%20%2B%20interview%20structure.pdf)  
+
+---
+
+## BRAINSTORMING PROCESS  
+
+![image](https://github.com/user-attachments/assets/2bbfe468-149f-4604-b495-6ab516b29b4c)
