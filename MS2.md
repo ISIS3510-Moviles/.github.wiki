@@ -272,6 +272,74 @@
 | Need for Time-Specific Menu Information | Students seek information on time-specific menu offerings. | They want to know if certain dishes are only available during specific times of the day. | This information would help them plan their meals better and avoid disappointment. | Students who plan their dining based on specific mealtimes and preferences. |
 ---
 
+5. **STUDENT BRIGADE**  
+
+## INTERVIEW WITH LAURA PARDO (MEMBER OF THE STUDENT BRIGADE) (DONE BY WILMER ARÉVALO)  
+- **Interview Link**: [INTERVIEW WITH LAURA PARDO.m4a](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-2/INTERVIEW%20WITH%20LAURA%20PARDO%20(DONE%20BY%20WILMER%20AREVALO).m4a)  
+
+### Questions:  
+1. **May I record this meeting?**  
+   - *Response:* "Yes, of course."  
+
+2. **Tell me about yourself.**  
+   - *Response:* "My name is Laura, I am 21 years old, I study Industrial Engineering; I’m in 6th semester."  
+
+3. **Do you know about the student brigade at Uniandes?**  
+   - *Response:* "Yes, in fact, I am a member of the student brigade."  
+
+4. **Could you briefly describe your role as a member of the student brigade? (E.g., How often are you on duty, what types of emergencies do you typically handle?)**  
+   - *Response:* "As a member of the student brigade, you’re capable and expected to help people in need, specifically when anyone from the community is having a medical emergency. The most common situations are fainting, heat strokes, falls, and emotional breakdowns."  
+
+5. **How do you currently communicate with the brigade and others during emergencies on campus?**  
+   - *Response:* "Usually, we communicate through a WhatsApp group. However, this communication isn’t always efficient between the members of the student brigade."  
+
+6. **Could you describe any recent emergency situations you were involved in and how communication played a role? What worked well, and what didn’t?**  
+   - *Response:* "I personally don’t have any recent emergencies in which I have participated. Nevertheless, communication is key because we must activate certain protocols that might involve internal and external people, and we must act quickly to help whoever is in need."  
+
+7. **What challenges do you face with the current communication protocols? (E.g., delays, clarity of information, accessibility).**  
+   - *Response:* "There are many delays in the communication related to the general brigade group, as some may have or not their notifications, maybe some people aren’t available when there is an emergency, etc."  
+
+8. **How do these challenges affect the effectiveness of your response during emergencies? Could you provide an example?**  
+   - *Response:* "For example, if someone faints near an area where I am but I cannot help that person (let’s say I’m in the middle of an exam), I tell the group about this situation so that they can aid. Unfortunately, the longer it takes for someone available to see this information, the longer it takes for someone to act and help this person in need."  
+
+9. **Are there specific situations where faster or more direct communication could have made a difference? What happened?**  
+   - *Response:* "Probably. I consider that better communication always makes a difference, but I don’t have a specific example."  
+
+10. **Imagine there’s an app for the Uniandes community where emergencies could be directly reported to the brigade. How do you think this would change your current response process?**  
+    - *Response:* "I think it might be helpful for the community and the student brigade. I think that the current response process would be positively impacted by the app. However, some new challenges might arise in the process too."  
+
+11. **What features would you find most useful in such an app? (E.g., geolocation of incidents, real-time updates, priority alerts).**  
+    - *Response:* "Symptom report, exact location and description of the place, little 'quiz' to determine the severity of the emergency."  
+
+12. **What risks or concerns might you have about relying on an app for emergency communication? (E.g., misuse, technical reliability, accessibility for all users).**  
+    - *Response:* "Misuse from the community, excess liability on the app, technical issues."  
+
+13. **How would you envision the app fitting into the existing communication protocols? Should it replace certain processes or complement them?**  
+    - *Response:* "In my opinion, the app should complement the current protocols, not replace them. Also, the leaders of the brigade would be the ones to take the decisions related to the current protocols and the app."  
+
+14. **How comfortable do you think the brigade would be in adopting this app? What might motivate them to use it? What could discourage them?**  
+    - *Response:* "I think most of the members from the brigade would be happy to adopt a new tool that would be beneficial for communication. In general terms, this improvement in communication would motivate the members. I think maybe some would be discouraged by the liability on the app and by the changes it could represent for the current protocols."  
+
+15. **From your perspective, what would the app need to ensure clear, fast, and effective communication? (E.g., easy interface, notifications, encryption for sensitive data).**  
+    - *Response:* "I think the most important characteristics would be that it is user friendly, easy to use, that it protects the user’s information, etc."  
+
+16. **Would you suggest any additional features to improve the app's effectiveness for emergencies?**  
+    - *Response:* "I think that people should be able to report that there is an emergency after some short questions and then start answering some additional important questions after the report has been made. In that way, the brigade can prepare with any elements required while the reporter provides any relevant information."  
+
+---
+
+### WHAT? HOW? WHY? WHO?  
+
+| Situation | What? | How? | Why? | Who? |  
+|-----------|-------|------|------|------|  
+| **Communication Issues** | Delays in emergency notifications. | Messages in the WhatsApp group may not be seen immediately. | Delays slow response time and can worsen emergencies. | Student brigade members, students in need. |  
+| **Need for Faster Response** | More immediate and effective alerts. | Implementing an emergency app with priority alerts and geolocation. | Faster response can save lives and improve aid efficiency. | Student brigade, university IT team, students. |  
+| **Concerns About an App** | Risk of misuse and over-reliance. | Users might send false reports, and technical issues could arise. | Prevents unnecessary panic and ensures reliability. | Brigade leaders, university administration, IT developers. |  
+| **Essential App Features** | User-friendly design, notifications, encryption. | Simple interface, real-time alerts, and secure data handling. | Ensures accessibility, speed, and privacy for users. | App developers, brigade members, university administration. |  
+| **Integration with Current Protocols** | The app should complement existing methods. | Keeping WhatsApp and existing protocols while enhancing them with the app. | Maintains familiar processes while improving efficiency. | Brigade leaders, student brigade, university administration. |  
+
+---
+
 
 # ALL INTERVIEWS  
 
