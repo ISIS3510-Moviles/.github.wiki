@@ -400,7 +400,7 @@ We selected the four following problems:
 
 ---
 
-## 3. **FOOD WASTE**  
+## 6. **FOOD WASTE**  
 
 ## INTERVIEW WITH JOHANNA RODRIGUEZ (41 YEARS OLD) (NURSE IN A NURSING HOME) (DONE BY SARA CÁRDENAS)
 
