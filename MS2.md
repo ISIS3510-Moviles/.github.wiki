@@ -404,9 +404,11 @@ We selected the four following problems:
 
 ## INTERVIEW WITH JOHANNA RODRIGUEZ (41 YEARS OLD) (NURSE IN A NURSING HOME) (DONE BY SARA CÁRDENAS)
 
+### Questions
+
 1. May I record this meeting?
 
-- *Intention:* Have explicit consent
+- *Intention:* Have explicit consent with a closed question
 
 - *Response:* Sure, no problem
 
@@ -448,7 +450,7 @@ We selected the four following problems:
  
 8. Follow-up: Do you think the waste could have been avoided? If so, how?
 
-- *Intention:* Know why the interviewee thinks that the waste could have been avoided or not
+- *Intention:* Know why the interviewee thinks that the waste could have been avoided or not thanks to a follow-up question
 
 - *Response:* Yes, we could put that food in the containers to take it to farms or composts. In that way, the animals could profit from this food that it is not touched. That could give a second chance to these items, even if humans do not eat that.
 
