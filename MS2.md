@@ -67,6 +67,112 @@
 
 ![image](https://github.com/user-attachments/assets/a4f3bbaa-66b7-4741-b565-2527649099e1)
 
+---
+
+2. **GASTRONOMIC OFFER**  
+
+## INTERVIEW WITH ALEJANDRO JARAMILLO (STUDENT OF THE UNIVERSIDAD DE LOS ANDES) (DONE BY ELKIN CUELLO)  
+
+### Questions:  
+1. **Do you often eat outside when you are at the university?**  
+   - *Response:* "Yes, I eat out every time I go to the university."  
+
+2. **How often do you eat out when you are at the university?**  
+   - *Response:* "I eat out almost every day when I’m at the university."  
+
+3. **What type of food do you usually look for near the university? (breakfast, lunch, snacks, coffee, etc.)**  
+   - *Response:* "I usually look for lunch, but sometimes I grab a coffee or a snack if I’m in a hurry."  
+
+4. **How do you decide where to go to eat? (recommendations, advertisements, location, etc.)**  
+   - *Response:* "I usually decide based on promotions and advertisements. Sometimes I also go to places that are close to my classes."  
+
+5. **Do you know many places to eat near the university? How did you discover them?**  
+   - *Response:* "Yes, I know several places. I discovered them by exploring the area around the university and trying out different restaurants."  
+
+6. **Have you had difficulties finding new places to eat near the university?**  
+   - *Response:* "Yes, I have. The places near the university are always crowded, and they haven’t changed much, so it’s the same options as before."  
+
+7. **Why?**  
+   - *Response:* "Because the restaurants near the university are always full, and there aren’t many new options. It feels like the same places have been around for a while."  
+
+8. **Do you think there is enough diversity in the gastronomic offer near the university?**  
+   - *Response:* "No, I don’t think there’s enough diversity."  
+
+9. **What type of food or places would you like to see more of?**  
+   - *Response:* "I’d like to see more specialized food options like Arabic or Mexican cuisine at affordable prices. The ones available are too expensive and offer small portions."  
+
+10. **What inconveniences have you faced when looking for places to eat near the university? (lack of information, prices, quality, etc.)**  
+    - *Response:* "The main inconveniences are high prices and lack of variety. Sometimes it’s also hard to find information about new places."  
+
+11. **Would you like to have an easier way to know all the places to eat near the university?**  
+    - *Response:* "Yes, I would."  
+
+12. **How do you imagine it would be?**  
+    - *Response:* "I imagine it could be a WhatsApp channel with recommendations, similar to foodie channels, where I can quickly see updates and promotions."  
+
+13. **Do you think new or less-known places have difficulties making themselves known?**  
+    - *Response:* "Yes, they do."  
+
+14. **Why?**  
+    - *Response:* "Most of them have to pay for advertising on confession pages, and they also need to offer discounts to compete with the more established places."  
+
+15. **What do you think about the idea of having a platform or tool that centralizes the gastronomic offer near the university? Would you use it?**  
+    - *Response:* "I like the idea, but I’d prefer one where I can check the information without having to register or download anything."  
+
+16. **What information would you like to find on that platform? (menus, prices, location, reviews, etc.)**  
+    - *Response:* "I’d like to find location, reviews, prices, and the type of food offered."  
+
+17. **What features do you think would be helpful to discover new places? (filters by type of food, prices, promotions, etc.)**  
+    - *Response:* "Filters for price range, whether there are promotions, and the type of food would be very helpful."  
+
+18. **Have you discovered any new place near the university that surprised you?**  
+    - *Response:* "I haven’t discovered any new places near the university recently. There haven’t been many new restaurants lately."  
+
+19. **How did you find it?**  
+    - *Response:* "Since I haven’t found any new places recently, I can’t say how I’d find them. But in the past, I’ve found places by walking around and exploring."  
+
+20. **Have you stopped going to a place because it didn’t meet your expectations?**  
+    - *Response:* "Yes, I’ve stopped going to several places because of the quality or the portion sizes."  
+
+21. **What was missing?**  
+    - *Response:* "The quality of the food didn’t match the price, or the portions were too small for what I was paying."  
+
+22. **What is most important to you when choosing a place to eat near the university? (price, quality, atmosphere, proximity, etc.)**  
+    - *Response:* "The most important thing for me is that the price matches the quality and quantity of the food. Proximity is also important because I don’t want to waste too much time walking."  
+
+23. **Have you ever recommended a place to eat to your friends or classmates?**  
+    - *Response:* "Yes, I’ve recommended places to my friends and classmates."  
+
+24. **Why did you do it?**  
+    - *Response:* "I recommended places that are comfortable for working, have WiFi, and are safe. I think those are important for students."  
+
+25. **If you could improve something about the gastronomic offer near the university, what would it be?**  
+    - *Response:* "I’d like to see more affordable restaurants or at least an improvement in the quality of the existing ones. It would also be great to have more variety."  
+
+26. **Is there anything else you would like to add about this topic?**  
+    - *Response:* "The best restaurants are actually located further up near El Chorro, but they’re a bit far. The ones near the university are too expensive for what they offer. It would be great if there were more options closer to campus."  
+
+---
+
+### WHAT? HOW? WHY? WHO?  
+
+| Situation | What? | How? | Why? | Who? |  
+|-----------|-------|------|------|------|  
+| **Difficulty Finding Diverse Food Options Near the University** | Students are struggling to find diverse and affordable food options near the university. | They rely on exploring the area physically or word-of-mouth recommendations. They face issues like high prices, lack of variety, and crowded existing restaurants. | The current food scene lacks diversity and affordability. New or lesser-known restaurants struggle to gain visibility, and students prioritize value for money (quality and portion size relative to price). | University students who eat out frequently, especially those looking for affordable and diverse meals. |  
+| **Overcrowding and Lack of New Restaurants Near the University** | Popular restaurants near the university are always crowded, and there are few new options. | Students mention that the same restaurants have been around for a while, and new ones rarely open. When they do, they often rely on discounts or paid advertising to compete. | The lack of new restaurants limits options, and existing ones are overcrowded. New businesses face challenges in marketing and competing with established places. | Students who are tired of the same food options and are looking for variety and better experiences. |  
+| **Desire for a Centralized Platform to Discover Food Options** | Students want an easy way to discover all food options near the university. | They imagine a platform (like a WhatsApp channel or a website) that provides information on menus, prices, reviews, and promotions without requiring registration or downloads. | Current methods of discovering restaurants (e.g., walking around, word-of-mouth) are inefficient. A centralized platform would save time and help students make informed decisions. | Tech-savvy students who value convenience and want to explore new dining options without hassle. |  
+| **High Prices and Low Quality of Food Near the University** | Students are dissatisfied with the high prices and low quality of food near the university. | They mention that portions are small, prices are high, and the quality does not match the cost. Some students have stopped going to certain places because of these issues. | Restaurants near the university may be taking advantage of their location, prioritizing profit over quality. Students want better value for their money. | Budget-conscious students who prioritize affordability and quality when choosing where to eat. |  
+| **Preference for Specialized Cuisine at Affordable Prices** | Students want more specialized cuisine (e.g., Arabic, Mexican) at affordable prices. | They express frustration that the few specialized options available are expensive and offer small portions. They would like more variety and accessibility in terms of price and cuisine type. | The current food scene lacks diversity in cuisine types, and the available options are not student-friendly in terms of pricing. Students want to explore different cultures through food without breaking the bank. | Students who are food enthusiasts and want to try new cuisines but are limited by budget constraints. |  
+| **Importance of Comfort and Amenities in Dining Spaces** | Students value restaurants that offer comfort, WiFi, and a safe environment. | They recommend places that are good for working or studying, not just eating. They prioritize spaces where they can spend time productively while enjoying a meal. | Students often combine dining with studying or socializing. Restaurants that provide a comfortable environment and amenities like WiFi are more attractive to them. | Students who use dining spaces as multipurpose areas for eating, studying, and socializing. |  
+| **Reliance on Promotions and Advertising for Restaurant Discovery** | Students often rely on promotions and advertising to decide where to eat. | They mention that discounts and ads (e.g., on social media or university confession pages) influence their choices. New restaurants use these methods to attract customers. | Promotions and advertising help students discover new places and make decisions based on affordability. Without these, new restaurants struggle to compete with established ones. | Students who are price-sensitive and actively look for deals or discounts when dining out. |  
+
+---
+
+### JOURNEY MAP
+
+![image](https://github.com/user-attachments/assets/64515da3-7484-41f0-b5c1-bb2c7708182c)
+
+---
 
 # ALL INTERVIEWS  
 
