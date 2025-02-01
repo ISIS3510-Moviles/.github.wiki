@@ -1,5 +1,5 @@
 # INTERESTING PROBLEMS FOR GROUP 35  
-1. **CLOTHES IN BOGOTÁ (REUSE)**  
+## 1. **CLOTHES IN BOGOTÁ (REUSE)**  
 
 ## INTERVIEW WITH MARIANA GUTIERREZ (19 YEARS OLD) (UNDERGRADUATE STUDENT) (DONE BY DAVID ROJAS)  
 
@@ -69,7 +69,7 @@
 
 ---
 
-2. **GASTRONOMIC OFFER**  
+## 2. **GASTRONOMIC OFFER**  
 
 ## INTERVIEW WITH ALEJANDRO JARAMILLO (STUDENT OF THE UNIVERSIDAD DE LOS ANDES) (DONE BY ELKIN CUELLO)  
 
@@ -173,7 +173,7 @@
 
 ---
 
-3. **GASTRONOMIC OFFER**  
+## 3. **GASTRONOMIC OFFER**  
 
 ## INTERVIEW WITH JUAN ESPITIA (20 YEARS OLD) (STUDENT OF NATIONAL UNIVERSITY OF COLOMBIA) (DONE BY DANIEL DIAZ) (TRANSLATE INTERVIEW TO ENGLISH).
 
@@ -272,7 +272,7 @@
 | Need for Time-Specific Menu Information | Students seek information on time-specific menu offerings. | They want to know if certain dishes are only available during specific times of the day. | This information would help them plan their meals better and avoid disappointment. | Students who plan their dining based on specific mealtimes and preferences. |
 ---
 
-4. FOOD WASTE  
+## 4. FOOD WASTE  
 ## INTERVIEW WITH ALEJANDRO DONOSO (UNDERGRADUATE STUDENT)  
 **(DONE BY CARLOS DÍAZ)**  
 
@@ -324,7 +324,7 @@
 | **Frustration with Waste**      | Emotional frustration when discarding food (e.g., post-trip tomatoes).    | Reflects on missed opportunities to repurpose or share food.              | Awareness of waste’s impact creates guilt but no clear path to action.  | Individuals who care about sustainability but face logistical barriers. |
 | **Need for Better Planning and Tools** | Desire to reduce waste through meal planning and storage solutions.       | He identifies gaps in his habits (e.g., freezing food) and access to apps. | Without tools, individuals rely on imperfect personal strategies.        | Students and households seeking practical resources to manage food efficiently. |
 
-5. **STUDENT BRIGADE**  
+## 5. **STUDENT BRIGADE**  
 
 ## INTERVIEW WITH LAURA PARDO (MEMBER OF THE STUDENT BRIGADE) (DONE BY WILMER ARÉVALO)  
 - **Interview Link**: [INTERVIEW WITH LAURA PARDO.m4a](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-2/INTERVIEW%20WITH%20LAURA%20PARDO%20(DONE%20BY%20WILMER%20AREVALO).m4a)  
@@ -417,7 +417,6 @@
 ### INTERVIEW WITH ALEJANDRO JARAMILLO (DONE BY ELKIN CUELLO) + Interview Structure  
 - **PDF File**: [INTERVIEW WITH ALEJANDRO JARAMILLO + Interview Structure.pdf](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-2/INTERVIEW%20WITH%20ALEJANDRO%20JARAMILLO%20(DONE%20BY%20ELKIN%20CUELLO)%20%2B%20interview%20structure.pdf)  
 
-
 ### INTERVIEW WITH JUAN ESPITIA (DONE BY DANIEL DIAZ) (SPANISH)
 - **Audio File**: [INTERVIEW WITH JUAN ESPITIA.mp3](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-2/INTERVIEW%20WITH%20JUAN%20ESPITIA%20(DONE%20BY%20DANIEL%20DIAZ)%20(SPANISH).mp3)  
 
@@ -426,7 +425,7 @@
 
 ## BRAINSTORMING PROCESS  
 
-![image](https://github.com/user-attachments/assets/2bbfe468-149f-4604-b495-6ab516b29b4c)
+![Brainstorming](https://github.com/user-attachments/assets/09ae92ab-7425-4317-90fd-eed2f7ac8e5c)
 
 # BRAINSTORMING PROCESS  
 
