@@ -248,20 +248,22 @@
 
 **I don't think I have any other interesting contribution to the topic.**  
 
-14. Thank you very much, Juan. To conclude, I would like to confirm that you have given your approval to record this call (ask permission).  
+ 
+---
+### End:
+1. Thank you very much, Juan. To conclude, I would like to confirm that you have given your approval to record this call (ask permission).  
 
 **Indeed, I authorize the recording of this call, and there is no problem at all.**  
 
-15. I would also like to confirm that you approve the development of this app and that it would be useful for finding restaurants or similar businesses near the university (clarifying the ideas obtained).  
+2. I would also like to confirm that you approve the development of this app and that it would be useful for finding restaurants or similar businesses near the university (clarifying the ideas obtained).  
 
-**Indeed, I approve the development of the app, and it would help me find several restaurants that I currently don't know about near or inside the university.**  
-
-### End
+**Indeed, I approve the development of the app, and it would help me find several restaurants that I currently don't know about near or inside the university.** 
 Thank you very much for your time.  
 
 **My pleasure.**
 
 ---
+### WHAT? HOW? WHY? WHO?  
 | Situation | What? | How? | Why? | Who? |
 |---|---|---|---|---|
 | Challenges in Discovering New Restaurants | Students find it hard to discover new restaurants near the university. | They use online reviews and recommendations but struggle to find hidden gems without extensive searching. | The absence of a reliable discovery tool limits their ability to find and try new places, affecting their dining experience. | Students interested in exploring new dining options but lack the tools to do so efficiently. |
