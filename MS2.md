@@ -165,6 +165,95 @@
 | **Preference for Specialized Cuisine at Affordable Prices** | Students want more specialized cuisine (e.g., Arabic, Mexican) at affordable prices. | They express frustration that the few specialized options available are expensive and offer small portions. They would like more variety and accessibility in terms of price and cuisine type. | The current food scene lacks diversity in cuisine types, and the available options are not student-friendly in terms of pricing. Students want to explore different cultures through food without breaking the bank. | Students who are food enthusiasts and want to try new cuisines but are limited by budget constraints. |  
 | **Importance of Comfort and Amenities in Dining Spaces** | Students value restaurants that offer comfort, WiFi, and a safe environment. | They recommend places that are good for working or studying, not just eating. They prioritize spaces where they can spend time productively while enjoying a meal. | Students often combine dining with studying or socializing. Restaurants that provide a comfortable environment and amenities like WiFi are more attractive to them. | Students who use dining spaces as multipurpose areas for eating, studying, and socializing. |  
 | **Reliance on Promotions and Advertising for Restaurant Discovery** | Students often rely on promotions and advertising to decide where to eat. | They mention that discounts and ads (e.g., on social media or university confession pages) influence their choices. New restaurants use these methods to attract customers. | Promotions and advertising help students discover new places and make decisions based on affordability. Without these, new restaurants struggle to compete with established ones. | Students who are price-sensitive and actively look for deals or discounts when dining out. |  
+---
+
+3. **GASTRONOMIC OFFER**  
+
+## INTERVIEW WITH Juan ESPITIA (20 YEARS OLD) (STUDENT OF NATIONAL UNIVERSITY OF COLOMBIA) (DONE BY DANIEL DIAZ) 
+
+### Introduction:  
+1. To start, I would like to ask if you have any issues with this meeting being recorded (ask permission)  
+
+**No, I don't have any problem.**  
+
+2. Ok, have you eaten at a restaurant near the university? (ask about their knowledge of the problem)  
+
+**No, I haven't eaten at any restaurant near the university.**  
+
+3. Could you tell me which university you study at and which semester you are in? (get to know the interviewee)  
+
+**I study at the National University of Colombia, and I am currently in my third semester.**  
+
+4. Have you eaten at any place within the university? (ask about their knowledge of the problem)  
+
+**Yes, in fact, every day I go to the university, I eat inside it.**  
+
+---
+### Questions:  
+1. Could you share your habits when it comes to dining near the university or at the university? For example, do you prefer sticking to familiar places, exploring new spots, or choosing based on convenience? (get to know the interviewee)  
+
+**I usually prefer to eat at familiar places since I don't usually have the time to explore new spots, and I don't want to have a bad experience by visiting an unknown place.**  
+
+2. Ok, follow up: Why do you prefer to eat inside the university rather than outside? (get to know the interviewee)  
+
+**I prefer to eat inside the university mainly because of the convenience it offers, as it is closer to me, and I am already familiar with the restaurants inside the university compared to those outside.**  
+
+3. What do you think about the absence of a centralized way to discover the diverse food and drink options near the university? (get more details of the problem that the person is facing)  
+
+**I think it affects the local market near the university since all the people who are in or around the university could try different restaurants that they might like more than the ones they currently go to.**  
+
+4. Follow up: Do you think this lack of information limits your choices? (get more details of the problem that the person is facing)  
+
+**Indeed, I believe that the lack of information about restaurants limits the decisions that can be made and generally worsens the quality of eating.**  
+
+5. Thank you very much. If you were looking for a new place to eat or grab coffee near the university, what steps would you take to find it? Why? Have you ever stumbled upon a hidden gem by accident? What made it stand out? (get to know the interviewee)  
+
+**Well, to find a place to have coffee or something similar, what I would initially do is search online to find places with good reviews. But hidden gems that don't have wide recognition on social media are very hard to find, and it has been purely by chance or luck.**  
+
+6. Follow up: Ok, in general, do you rely more on public reviews online than on recommendations from acquaintances? (get to know the interviewee)  
+
+**In general, yes, although I also often consider the comments from acquaintances since I trust them.**  
+
+7. Ok, thank you very much. If you were interested in exploring more food and drink options near campus, what would make the process easier for you? (get to know the interviewee)  
+
+**Some way to know the restaurants according to the type of food I am looking for, since even if I search on Google or Google Maps, many times some restaurants that sell that type of food are discarded because they don't have a distinctive name that makes them easier to recognize.**  
+
+8. Clarifying: Do current apps not allow you to find restaurants quickly according to the type of food? (get more details of the problem that the person is facing)  
+
+**Exactly.**  
+
+9. Ok, thank you very much. Imagine there’s an app where you can explore all the food and drink options near the university, filter by categories (e.g., coffee, desserts, breakfast), and read user reviews. Would you use it? (get more details about possible solutions)  
+
+**Yes, it would be a very useful app to decide where to go depending on the time of day and the people I am with at that moment.**  
+
+10. Follow up: What features, such as geolocation, promotions, etc., would you find most useful? (get more details about possible solutions)  
+
+**Mainly, I would like it to have geolocation and also to let me know if the restaurant currently has any promotions or if the dishes they offer are time-specific, meaning if a specific dish is only offered in the morning, afternoon, or evening, so I can correctly decide whether to go to that place or not.**  
+
+11. Thank you very much, would you be interested in this app having the option to make reservations at the restaurants? Or would it be enough to know if it is nearby? (get more details about possible solutions)  
+
+**Yes, I would like the app to have the availability or the possibility to make reservations since many times I have wanted to go to a restaurant that doesn't have available spots because they get taken before I arrive.**  
+
+12. Ok, thank you very much. What risks or concerns would you have about using an app like this? (E.g., inaccurate reviews, limited options, technical issues). (get more details about possible solutions)  
+
+**In general, what would concern me the most about an app like this are fake reviews, since a restaurant that wants to attract people could pay for reviews that rate it very highly or the quality of the food it offers might not be as stated in the review.**  
+
+13. Finally, would you like to add anything else on this topic? (ask for extra information)  
+
+**I don't think I have any other interesting contribution to the topic.**  
+
+14. Thank you very much, Juan. To conclude, I would like to confirm that you have given your approval to record this call (ask permission).  
+
+**Indeed, I authorize the recording of this call, and there is no problem at all.**  
+
+15. I would also like to confirm that you approve the development of this app and that it would be useful for finding restaurants or similar businesses near the university (clarifying the ideas obtained).  
+
+**Indeed, I approve the development of the app, and it would help me find several restaurants that I currently don't know about near or inside the university.**  
+
+### End
+Thank you very much for your time.  
+
+**My pleasure.**
 
 ---
 
