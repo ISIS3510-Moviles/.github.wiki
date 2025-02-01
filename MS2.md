@@ -276,59 +276,45 @@
 ## INTERVIEW WITH ALEJANDRO DONOSO (UNDERGRADUATE STUDENT)  
 **(DONE BY CARLOS DÍAZ)**  
 
----
-
 ### May I record this meeting? What's your name?  
 "Sure, you may record this meeting. My name is Alejandro Donoso."  
-
----
 
 ### Could you briefly describe your relationship with food waste?  
 "I actively try to minimize food waste because I dislike contributing to environmental issues. However, I still end up throwing away food occasionally, mostly vegetables that spoil before I can eat them. I almost never waste meat."  
 
----
 
 ### How often do you throw away food at home? What types of food do you usually waste, and why?  
 "I throw away food about once every two weeks. It’s usually vegetables like lettuce, tomatoes, or peppers that go bad because I buy them fresh but don’t use them quickly enough. I never waste meat. I think my habits are somewhat better than others in Bogotá, but many people here probably struggle with fresh produce spoilage too."  
 
----
 
 ### Imagine you have five portions of leftover food in good condition that you can’t consume. What would you do with them?  
 "If I couldn’t eat the leftovers, I’d try to give them to the porters in my building. They sometimes accept food, but it’s not always easy because I don’t have disposable containers to offer it hygienically. I haven’t tried donating formally because I’m unsure where to go, and coordinating feels complicated."  
 
----
 
 ### Describe the last time you had to throw away food.  
 "The last time was after a trip. When I returned, I found some tomatoes in my fridge that had gone soft. I had to toss them. It was frustrating because I could’ve eaten them before leaving or planned better. Maybe freezing or cooking them in advance would’ve helped."  
 
----
 
 ### What do you think about the environmental impact of food waste in Bogotá?  
 "Food waste in Bogotá definitely concerns me, especially since rotting food wastes resources. Vegetables are my main issue, but I know others waste more. Both individuals and businesses should act, but businesses like supermarkets or restaurants could make a bigger dent by redistributing surplus."  
 
----
 
 ### If you wanted to reduce your contribution to food waste, what would you need to achieve it?  
 "I’d need to plan meals better, especially before trips, to avoid buying excess vegetables. Access to reusable or disposable containers would help me share leftovers with porters more easily. Apps to connect with neighbors or food banks would also motivate me."  
 
----
-
 ### Imagine an app to "rescue" leftover food. Would you use it?  
 "I’d use this app! Knowing I’m reducing waste and helping others would motivate me. Geolocation to find nearby drop-off points or shops with surplus food would be key. User reviews to verify safety and notifications for time-sensitive offers would help. The only downside would be if few people in my area used it."  
 
----
 
 ### Is there anything else you'd like to add about food waste in Bogotá?  
 "Bogotá needs more community solutions, like shared containers for food donations in buildings or partnerships with local markets to redistribute unsold produce. Education on preserving vegetables or creative recipes for leftovers could also make a difference."  
 
----
 
 ### How do you decide what to do with food you can’t consume?  
 "When I realize I won’t eat something, I first check if it’s still safe to share. If it’s vegetables, I’ll try offering them to the building porters, but often I lack containers. If not, I toss it. Yes, this process could improve: having a system for reusable containers in my building or a community fridge would make sharing easier. Better meal planning before trips would also reduce waste."  
 
----
 
-## ANALYSIS TABLE  
+### WHAT? HOW? WHY? WHO?  
 
 | **Situation**                   | **What?**                                                                 | **How?**                                                                 | **Why?**                                                                 | **Who?**                                                                 |
 |----------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------------------------|
