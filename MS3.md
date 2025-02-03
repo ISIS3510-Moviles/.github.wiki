@@ -48,7 +48,7 @@ As a team we followed a diverge-converge framework to design a solution for impr
 
 # 2. Explaining the decision process
 
-Following the method, we continue with the converge phase. There we voted and categorize the ideas proposed in the diverge phase. Each team member voted for 3 ideas using sticky notes. Votes were grouped into four categories after a long discuss when each member exposed his arguments to classfy the most voted ideas into the convenient category:
+Following the method, we continue with the converge phase. There we voted and categorize the ideas proposed in the diverge phase. Each team member voted for 3 ideas using sticky notes. Votes were grouped into four categories after a long discuss when each member exposed his arguments to classify the most voted ideas into the according category:
 
 #### **The Rational Choice** (Feasible + Practical) (5 votes)
 **Winner: Crowdsourced Food Map App**  
