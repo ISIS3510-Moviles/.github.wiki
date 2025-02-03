@@ -46,5 +46,46 @@ As a team we followed a diverge-converge framework to design a solution for impr
 20. **Partnership with Delivery Apps**  
     - Aggregate local vendors into a single delivery interface.  
 
+# 2. Explaining the decision process
 
+#### **The Rational Choice** (Feasible + Practical) (5 votes)
+**Winner: Crowdsourced Food Map App**  
+- **Why**: Directly solves the problem with minimal tech complexity. Features align with user needs (filters, reviews, directions).  
+- **Core Features**:  
+  - Search by food type, dietary tags (vegan, gluten-free).  
+  - User reviews and ratings.  
+  - Campus-useful indications to find restaurants.  
+  - Subscription alerts for openings/closures.  
+  - Reservation system and ingredient lists.  
+
+#### **Most Likely to Delight** (User Favorite)  (3 votes)
+**Winner: Gamified Discovery App**  
+- **Why**: Encourages exploration with rewards (e.g., “Coffee Connoisseur” badge for trying 5 cafés). Social competition drives engagement.  
+
+#### **The Darling** (Team’s Passion Project) (4 votes)
+**Winner: AR Navigation**  
+- **Why**: Fun and futuristic—imagine pointing your phone to see a floating taco guiding you to a hidden taqueria.  
+
+#### **Long Shot** (High Risk, High Reward) (4 votes)
+**Winner: VR Food Tours**  
+- **Why**: Requires significant investment in 360° photography and partnerships, but could revolutionize how users explore food spots.  
+
+---
+
+### **BINGO: Prototype Selection**  
+1. **Digital Prototype**:  
+   - Build a clickable mockup of the **Crowdsourced Food Map App** (Rational Choice). Focus on the core flow:  
+     - Search → Filter → Reserve → Navigate. 
+
+---
+
+### **Final Solution**  
+**Selected Idea: CampusBites App**  
+A **crowdsourced food map app** with:  
+- **Search & Filters**: By meal type, dietary needs, price, and distance.  
+- **User Reviews**: Photos, ratings, and comments.  
+- **Reservations & Alerts**: Book tables and subscribe to vendor updates.  
+- **Easy localization**: Efficent indications to find spots on campus.  
+
+**Why This Works**: It’s feasible, addresses all pain points, and has room to scale (e.g., adding AR later). Prototyping the core features first ensures quick validation with users.
 
