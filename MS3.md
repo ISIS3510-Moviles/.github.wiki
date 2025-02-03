@@ -91,3 +91,9 @@ A **crowdsourced food map app** with:
 
 **Why This Works**: It’s feasible, addresses all pain points, and has room to scale (e.g., adding AR later). Prototyping the core features first ensures quick validation with users.
 
+# 3. Empathy maps based on prospective users
+
+### a. First-semester student (Done by David Rojas)
+
+![Empathy map](https://github.com/user-attachments/assets/23b8e52b-c571-410d-866c-1026e683a00f)
+
