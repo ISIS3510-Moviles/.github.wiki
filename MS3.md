@@ -95,5 +95,6 @@ A **crowdsourced food map app** with:
 
 ### a. First-semester student (Done by David Rojas)
 
-![Empathy map](https://github.com/user-attachments/assets/23b8e52b-c571-410d-866c-1026e683a00f)
+![Empathy map](https://github.com/user-attachments/assets/a2a38a88-e9dc-4dc5-8112-70bb52e310a7)
+
 
