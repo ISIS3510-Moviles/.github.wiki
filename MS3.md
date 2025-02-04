@@ -100,6 +100,10 @@ A **crowdsourced food map app** with:
 
 # 4. Personas
 
+### **A. Professor (Done by David Rojas)
+
+![image](https://github.com/user-attachments/assets/be856ac1-c550-4a8b-925c-b05d362758d0)
+
 
 # 5. Solution description
 
