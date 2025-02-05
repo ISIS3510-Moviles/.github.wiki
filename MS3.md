@@ -98,11 +98,17 @@ A **crowdsourced food map app** with:
 ![Empathy map](https://github.com/user-attachments/assets/a2a38a88-e9dc-4dc5-8112-70bb52e310a7)
 
 
+### **B. Diego, a student of last semesters (Done by Sara Cárdenas)**
+
+![Empathy map - Cardenas](https://github.com/user-attachments/assets/cccd4302-b453-403e-be72-4277dd268be7)
+
 # 4. Personas
 
 ### **A. Professor (Done by David Rojas)**
 
 ![Persona (1)](https://github.com/user-attachments/assets/1f508b5c-be25-435e-834a-baba1f22bff2)
+
+### **B. Diego, a student of last semesters (Done by Sara Cárdenas)**
 
 
 
