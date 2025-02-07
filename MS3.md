@@ -102,9 +102,9 @@ A **crowdsourced food map app** with:
 
 ![Empathy map - Cardenas](https://github.com/user-attachments/assets/cccd4302-b453-403e-be72-4277dd268be7)
 
-### **B. Alejandro, Last semester student (Done by Elkin Cuello)**
+### **C. Alejandro, Last semester student (Done by Elkin Cuello)**
 
-![image](https://github.com/user-attachments/assets/232b170f-149c-468b-a04c-fa76a444f2a1)
+![Empathy map - Gastronomic offer - 7th semester student](https://github.com/user-attachments/assets/ad3526dc-e078-4757-975b-0fea7975824a)
 
 
 # 4. Personas
