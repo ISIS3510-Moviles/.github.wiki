@@ -26,8 +26,7 @@ The **Crowdsourced Food Location App** combines **hybrid navigation** (text-base
 | **8. Confusing directions to off-map spots** | Ask strangers or give up. | **Step-by-step text guides** (e.g., “Turn left at the red mural”). |  
 | **9. Fear of allergens in unlisted dishes** | Avoid eating out or risk reactions. | **Allergen flags** in reviews (e.g., “Contains nuts”). |  
 | **10. No way to compare prices quickly** | Visit multiple spots physically. | **Price-range filters** + **menu screenshots** from users. |  
-| **11. Late-night study snacks hard to find** | Settle for vending machines. | **“Open Late” filter** with verified hours. |  
-| **12. Difficulty reserving group meals** | Call ahead or split up. | **Group reservation slots** with pre-order options. |  
+| **11. Late-night study snacks hard to find** | Settle for vending machines. | **“Open Late” filter** with verified hours. |   
 | **13. No feedback loop for vendors** | Complain to friends or leave Google reviews. | **In-app reviews** sent directly to vendors. |  
 | **14. Unreliable Wi-Fi hindering map use** | Print directions or memorize routes. | **Offline access** to text directions + cached photos. |  
 | **15. No way to find local food festivals** | Follow social media or miss events. | **Event calendar** with campus food fairs and pop-ups. |  
