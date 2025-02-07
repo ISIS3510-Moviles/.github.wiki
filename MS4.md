@@ -20,7 +20,7 @@ The **Crowdsourced Food Location App** combines **hybrid navigation** (text-base
 | **2. Uncertainty about dietary-friendly options** | Check multiple websites or ask vendors directly. | **Dietary filters** (vegan, gluten-free) + **user-uploaded ingredient lists**. |  
 | **3. No real-time updates on vendor hours** | Call vendors or risk closures. | **Crowdsourced status alerts** (e.g., “Closed today”) via user updates. |  
 | **4. Long wait times at popular spots** | Arrive early or skip meals. | **Reservation system** to book slots in advance. |  
-| **5. Overwhelming choices with no curation** | Scroll endlessly on Google Maps. | **Tag-based sorting** (e.g., “Student Favorites,” “Under $5”). |  
+| **5. Overwhelming choices with no curation** | Scroll endlessly on Google Maps. | **Tag-based sorting** (e.g., “Student Favorites,” “Under $15.000”). |  
 | **6. Limited visibility for small vendors** | Rely on flyers or word-of-mouth. | **Featured tags** (e.g., “Hidden Gem”) to highlight underrated spots. |  
 | **7. No way to track favorite vendors** | Screenshot menus or save bookmarks. | **Subscription alerts** for updates (e.g., “New menu item!”). |  
 | **8. Confusing directions to off-map spots** | Ask strangers or give up. | **Step-by-step text guides** (e.g., “Turn left at the red mural”). |  
