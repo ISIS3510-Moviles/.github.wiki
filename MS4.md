@@ -27,16 +27,16 @@ The **Crowdsourced Food Location App** combines **hybrid navigation** (text-base
 | **9. Fear of allergens in unlisted dishes** | Avoid eating out or risk reactions. | **Allergen flags** in reviews (e.g., “Contains nuts”). |  
 | **10. No way to compare prices quickly** | Visit multiple spots physically. | **Price-range filters** + **menu screenshots** from users. |  
 | **11. Late-night study snacks hard to find** | Settle for vending machines. | **“Open Late” filter** with verified hours. |   
-| **13. No feedback loop for vendors** | Complain to friends or leave Google reviews. | **In-app reviews** sent directly to vendors. |  
-| **14. Unreliable Wi-Fi hindering map use** | Print directions or memorize routes. | **Offline access** to text directions + cached photos. |  
-| **15. No way to find local food festivals** | Follow social media or miss events. | **Event calendar** with campus food fairs and pop-ups. |  
-| **16. Lack of data to optimize campus dining** | Manually survey students. | **Analytics dashboard** for admins (e.g., peak traffic trends). |  
-| **17. Inability to support small vendors** | Share Instagram posts. | **“Support Local” tag** + promotion alerts. |  
-| **18. No way to report outdated info** | Ignore errors or email admins. | **“Flag this” button** for users to correct listings. |  
-| **19. Budget constraints limit exploration** | Stick to familiar spots. | **“Budget Bites” tag** + student discount filters. |  
-| **20. No integration with campus schedules** | Guess meal times or rush. | **Class schedule sync** to suggest nearby breaks. |  
+| **12. No feedback loop for vendors** | Complain to friends or leave Google reviews. | **In-app reviews** sent directly to vendors. |  
+| **13. Unreliable Wi-Fi hindering map use** | Print directions or memorize routes. | **Offline access** to text directions + cached photos. |  
+| **14. No way to find local food festivals** | Follow social media or miss events. | **Event calendar** with campus food fairs and pop-ups. |  
+| **15. Lack of data to optimize campus dining** | Manually survey students. | **Analytics dashboard** for admins (e.g., peak traffic trends). |  
+| **16. Inability to support small vendors** | Share Instagram posts. | **“Support Local” tag** + promotion alerts. |  
+| **17. No way to report outdated info** | Ignore errors or email admins. | **“Flag this” button** for users to correct listings. |  
+| **18. Budget constraints limit exploration** | Stick to familiar spots. | **“Budget Bites” tag** + student discount filters. |  
+| **19. No integration with campus schedules** | Guess meal times or rush. | **Class schedule sync** to suggest nearby breaks. |  
 
 ### **Key Insights**  
-- **Expressed Needs**: Direct pain points like dietary filters, reservations, and price transparency.  
+- **Expressed Needs**: Direct pain points like dietary filters or price transparency.  
 - **Latent Needs**: Features like offline access, analytics dashboards, and schedule sync address unspoken frustrations (e.g., Wi-Fi gaps, time waste).  
 - **Value Proposition**: The app replaces fragmented, inefficient workarounds with a **centralized, community-driven platform**, improving discovery speed, safety, and equity.
