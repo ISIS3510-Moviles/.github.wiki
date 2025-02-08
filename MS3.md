@@ -72,6 +72,11 @@ Following the method, we continue with the converge phase. There we voted and ca
 **Winner: VR Food Tours**  
 - **Why**: Requires significant investment in 360° photography and partnerships, but could revolutionize how users explore food spots.  
 
+
+### **Extra - Selection of the idea for the semester** 
+
+The other ideas analyzed in MS2 where Clothes in Bogotá, Food waste and Student Brigade. The main reasons of why the first idea was not selected is the existence of other 'refined' alternatives in Colombia like GoTrendier, the logistics of finding great donation centers and the own interests of the group. The third idea was not selected for the reduced scope of the main users, the university members' engagement and the team interests. Finally, the second idea was in second place, but the problems to tackle tended to grow fast and some of the above mentioned circumstances occurred again. 
+
 ---
 
 ### **BINGO: Prototype Selection**  
