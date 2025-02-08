@@ -143,7 +143,13 @@ A **crowdsourced food map app** with:
 ![paulina drawio](https://github.com/user-attachments/assets/9efdc847-dcf1-49e5-bcd2-e68d6c5a5752)
 
 
+### **C. Chef and restaurant manager (Done by Daniel Diaz / Elkin Cuello)**
+
+![Persona_chef](https://github.com/user-attachments/assets/44e223d1-ed55-4a94-b230-25699ea16acb)
+
+
 # 5. Solution description
+
 
 The Crowdsourced Food Location App addresses the fragmentation of gastronomic offerings around the university by creating a centralized, community-driven platform. The app uses text-based location descriptions (e.g., “Next to the red mural behind the engineering building” or “Second floor of the student union, left of the vending machines”) to guide users to food spots efficiently. Users can search for eateries by meal type (breakfast, lunch, snacks), dietary preferences (vegan, gluten-free), price range, and proximity. Each vendor profile includes crowdsourced reviews, photos, ingredient lists, and real-time updates (e.g., “Closed for renovations until Friday” or “New smoothie bowl added!”). Students and staff can subscribe to their favorite spots to receive alerts about special offers, hours, or menu changes, and reservations can be made directly through the app to avoid wait times. By aggregating scattered information into one intuitive interface, the app eliminates the need for word-of-mouth discovery and empowers users to explore diverse options confidently.
 
