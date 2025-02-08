@@ -122,8 +122,8 @@ A **crowdsourced food map app** with:
 ![Empathy Map _ Second-year university student, balancing studies, part-time work, and a social life](https://github.com/user-attachments/assets/53c2a1e4-6e79-433e-8b37-618b299c08a1)
 
 ### **F. José, Associate Professor (Done by Carlos Díaz)**
-[Image link](https://github.com/ISIS3510-Moviles/.github/blob/main/Empathy%20Map%20Carlos%20Díaz.png)
-![Empathy map - Carlos Díaz](https://github.com/ISIS3510-Moviles/.github/blob/main/Empathy%20Map%20Carlos%20Díaz.png)
+[Image link](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-3/Empathy%20Map%20Carlos%20Díaz.png)
+![Empathy map - Carlos Díaz](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-3/Empathy%20Map%20Carlos%20Díaz.png)
 
 # 4. Personas
 
