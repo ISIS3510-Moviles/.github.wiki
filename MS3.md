@@ -115,6 +115,11 @@ A **crowdsourced food map app** with:
 ![Empathy map - Diaz](https://github.com/ISIS3510-Moviles/.github/blob/main/MS3/University%20administrator.png)
 
 
+### **E. Alex, Second-year university student, balancing studies, part-time work, and a social life (Done by Wilmer Arévalo)**
+
+![Empathy Map _ Second-year university student, balancing studies, part-time work, and a social life](https://github.com/user-attachments/assets/53c2a1e4-6e79-433e-8b37-618b299c08a1)
+
+
 # 4. Personas
 
 ### **A. Professor (Done by David Rojas)**
