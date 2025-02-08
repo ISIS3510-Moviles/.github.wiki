@@ -107,6 +107,13 @@ A **crowdsourced food map app** with:
 ![Empathy map - Gastronomic offer - 7th semester student](https://github.com/user-attachments/assets/ad3526dc-e078-4757-975b-0fea7975824a)
 
 
+
+
+### **D. Donald, University administrator (Done by Daniel Diaz)**
+
+![Empathy map - Diaz](https://github.com/ISIS3510-Moviles/.github/blob/main/MS3/University%20administrator.png)
+
+
 # 4. Personas
 
 ### **A. Professor (Done by David Rojas)**
