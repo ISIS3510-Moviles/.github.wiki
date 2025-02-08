@@ -100,6 +100,8 @@ A **crowdsourced food map app** with:
 
 ### **B. Diego, a student of last semesters (Done by Sara Cárdenas)**
 
+[Image link](https://github.com/user-attachments/assets/cccd4302-b453-403e-be72-4277dd268be7)
+
 ![Empathy map - Cardenas](https://github.com/user-attachments/assets/cccd4302-b453-403e-be72-4277dd268be7)
 
 ### **C. Charles, Exchange student (Done by Elkin Cuello)**
@@ -126,8 +128,11 @@ A **crowdsourced food map app** with:
 
 ![Persona (1)](https://github.com/user-attachments/assets/1f508b5c-be25-435e-834a-baba1f22bff2)
 
-### **B. Diego, a student of last semesters (Done by Sara Cárdenas)**
+### **B. Student (Done by Sara Cárdenas)**
 
+[Image link](https://github.com/user-attachments/assets/9efdc847-dcf1-49e5-bcd2-e68d6c5a5752)
+
+![paulina drawio](https://github.com/user-attachments/assets/9efdc847-dcf1-49e5-bcd2-e68d6c5a5752)
 
 
 # 5. Solution description
