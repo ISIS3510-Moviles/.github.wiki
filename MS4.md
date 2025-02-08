@@ -41,7 +41,7 @@ We are CampusBites, developing a crowdsourced app to centralize food discovery f
 - **Latent Needs**: Features like offline access, analytics dashboards, and schedule sync address unspoken frustrations (e.g., Wi-Fi gaps, time waste).  
 - **Value Proposition**: The app replaces fragmented, inefficient workarounds with a **centralized, community-driven platform**, improving discovery speed, safety, and equity.
 
-# 3. Context Canvas
+# 4. Context Canvas
 
 [Link imagen](https://github.com/ISIS3510-Moviles/.github/blob/007fa3cb82395dbe0f24f53b6e64827492b8d277/S1/MS-4/Context%20Canvas.png)
 
