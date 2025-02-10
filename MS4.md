@@ -45,5 +45,6 @@ We are CampusBites, developing a crowdsourced app to centralize food discovery f
 
 [Link imagen](https://github.com/ISIS3510-Moviles/.github/blob/007fa3cb82395dbe0f24f53b6e64827492b8d277/S1/MS-4/Context%20Canvas.png)
 
-![Context Canvas](https://github.com/user-attachments/assets/cd508f84-da46-4ab9-a344-dc769913614f)
+![Context Canvas drawio](https://github.com/user-attachments/assets/b02bb860-6559-40bd-82f0-8b7fb0315e70)
+
 
