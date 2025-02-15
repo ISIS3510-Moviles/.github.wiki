@@ -51,16 +51,16 @@ We are CampusBites, developing a crowdsourced app to centralize food discovery f
 
 | Type | Question |
 |-------|---------------------------------------------------------------------------------|
-| TYPE 1| How much time does it take for the app to display the most visited restaurants?       |
-| TYPE 2| How much time in average do users stay in the recommendations section?                 |
-| TYPE 2| What percentage of users apply filters when searching for restaurants?                 |
-| TYPE 2| How much time in average passes for a user to make a comment about a restaurant?        |
-| TYPE 2| What is the abandonment rate on a restaurant details screen after applying search filters? |
-| TYPE 3| Which reward-based gamification features are most effective in increasing user interaction? |
-| TYPE 3| In the actual market what are the popular functionalities offered by our competitors?   |
-| TYPE 3| Which core functionalities are being used in average less than 5 times in a week?       |
-| TYPE 4| How many times a week does a user make a reservation in a restaurant?                   |
-| TYPE 5| What are the most visited (searched) restaurants?                                      |
+| 1| How much time does it take for the app to display the most visited restaurants?       |
+| 2| How much time in average do users stay in the recommendations section?                 |
+| 2| What percentage of users apply filters when searching for restaurants?                 |
+| 2| How much time in average passes for a user to make a comment about a restaurant?        |
+| 2| What is the abandonment rate on a restaurant details screen after applying search filters? |
+| 3| Which reward-based gamification features are most effective in increasing user interaction? |
+| 3| In the actual market what are the popular functionalities offered by our competitors?   |
+| 3| Which core functionalities are being used in average less than 5 times in a week?       |
+| 4| How many times a week does a user make a reservation in a restaurant?                   |
+| 5| What are the most visited (searched) restaurants?                                      |
 
 # 6. VD Map
 
