@@ -63,4 +63,6 @@ We are CampusBites, developing a crowdsourced app to centralize food discovery f
 | 5| Which are the most visited restaurants?                                      |
 
 # 6. VD Map
+![VD MAP](https://github.com/user-attachments/assets/478663e8-ce28-4506-8976-435c4bb0a022)
+
 
