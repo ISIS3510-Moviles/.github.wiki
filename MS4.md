@@ -51,10 +51,10 @@ We are CampusBites, developing a crowdsourced app to centralize food discovery f
 
 | Type | Question |
 |-------|---------------------------------------------------------------------------------|
-| 1| How much time does it take for the app to display the most visited restaurants?       |
+| 1| How much time does it take in average for the app to display the recommended restaurants to the users?       |
 | 2| How much time in average do users stay in the recommendations section?                 |
 | 2| What percentage of users apply filters when searching for restaurants?                 |
-| 2| How much time in average passes for a user to make a comment about a restaurant?        |
+| 2| How much time in average passes for a user to make a comment about a restaurant after visiting it?        |
 | 2| What is the abandonment rate on a restaurant details screen after applying search filters? |
 | 3| Which reward-based gamification features are most effective in increasing user interaction? |
 | 3| In the current market, what are the most popular functionalities offered by our competitors?   |
