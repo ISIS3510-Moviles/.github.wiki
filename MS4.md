@@ -64,8 +64,8 @@ We are CampusBites, developing a crowdsourced app to centralize food discovery f
 
 # 6. VD Map
 
-[Link](https://github.com/user-attachments/assets/79e3e391-7a6c-4b43-bb12-4f8c63f83277)
+[Link](https://github.com/user-attachments/assets/d1c15115-50b8-454e-a92b-f3f9505de3cb)
 
-![VD Map](https://github.com/user-attachments/assets/79e3e391-7a6c-4b43-bb12-4f8c63f83277)
+![VP Map](https://github.com/user-attachments/assets/d1c15115-50b8-454e-a92b-f3f9505de3cb)
 
 
