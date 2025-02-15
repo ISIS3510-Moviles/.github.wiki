@@ -62,3 +62,5 @@ We are CampusBites, developing a crowdsourced app to centralize food discovery f
 | TYPE 4| How many times a week does a user make a reservation in a restaurant?                   |
 | TYPE 5| What are the most visited (searched) restaurants?                                      |
 
+# 6. VD Map
+
