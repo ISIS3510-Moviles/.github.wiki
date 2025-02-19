@@ -119,7 +119,7 @@ A **crowdsourced food map app** with:
 
 ### **D. Donald, University administrator (Done by Daniel Diaz)**
 
-![Empathy map - Diaz](https://github.com/ISIS3510-Moviles/.github/blob/main/MS3/University%20administrator.png)
+![Empathy map - Diaz](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-3/University%20administrator.png)
 
 
 ### **E. Alex, Second-year university student, balancing studies, part-time work, and a social life (Done by Wilmer Arévalo)**
