@@ -1,5 +1,7 @@
 # 3. Context Canvas
 
+Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5d4ed3d72c98
+
 ![Context Canvas (1)](https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5d4ed3d72c98)
 
 # 8. FS Functional Scenarios
