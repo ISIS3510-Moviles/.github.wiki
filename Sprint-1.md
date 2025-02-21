@@ -33,6 +33,24 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 ![Context Canvas (1)](https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5d4ed3d72c98)
 
+# 4. Personas
+
+### **A. Professor (Done by David Rojas)**
+
+![Persona (1)](https://github.com/user-attachments/assets/1f508b5c-be25-435e-834a-baba1f22bff2)
+
+### **B. Student (Done by Sara Cárdenas)**
+
+[Image link](https://github.com/user-attachments/assets/9efdc847-dcf1-49e5-bcd2-e68d6c5a5752)
+
+![paulina drawio](https://github.com/user-attachments/assets/9efdc847-dcf1-49e5-bcd2-e68d6c5a5752)
+
+
+### **C. Chef and restaurant manager (Done by Daniel Diaz / Elkin Cuello)**
+
+![Persona_chef](https://github.com/user-attachments/assets/44e223d1-ed55-4a94-b230-25699ea16acb)
+
+
 # 8. FS Functional Scenarios
 
 | ScenarioId | Persona             | UserAction                                                                                     | SystemResponse                                                                                                                     | ExecutionContext                                                                                   |
