@@ -1,3 +1,7 @@
+# 3. Context Canvas
+
+![Context Canvas (1)](https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5d4ed3d72c98)
+
 # 8. FS Functional Scenarios
 
 | ScenarioId | Persona             | UserAction                                                                                     | SystemResponse                                                                                                                     | ExecutionContext                                                                                   |
