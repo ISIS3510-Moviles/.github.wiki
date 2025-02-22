@@ -50,7 +50,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 ![Persona_chef](https://github.com/user-attachments/assets/44e223d1-ed55-4a94-b230-25699ea16acb)
 
-### **D. Data analyst (Done by David Rojas)**
+### **D. Bussiness Intelligence Analyst (Done by David Rojas)**
 
 ![Analytics persona](https://github.com/user-attachments/assets/445f3791-d5d5-415c-8aad-ccc1851d0ab9)
 
