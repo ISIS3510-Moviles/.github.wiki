@@ -54,6 +54,30 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 ![Analytics persona](https://github.com/user-attachments/assets/445f3791-d5d5-415c-8aad-ccc1851d0ab9)
 
+# 5. Empathy Maps
+
+### **B. Diego, a student of last semesters (Done by Sara Cárdenas)**
+
+[Image link](https://github.com/user-attachments/assets/cccd4302-b453-403e-be72-4277dd268be7)
+
+![Empathy map - Cardenas](https://github.com/user-attachments/assets/cccd4302-b453-403e-be72-4277dd268be7)
+
+### **C. Charles, Exchange student (Done by Elkin Cuello)**
+
+![Empathy map - Gastronomic offer - exchange student](https://github.com/user-attachments/assets/d73c9742-5cee-4061-8804-4531faae0036)
+
+### **D. Donald, University administrator (Done by Daniel Diaz)**
+
+![Empathy map - Diaz](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-3/University%20administrator.png)
+
+### **E. Alex, Second-year university student, balancing studies, part-time work, and a social life (Done by Wilmer Arévalo)**
+
+![Empathy Map _ Second-year university student, balancing studies, part-time work, and a social life](https://github.com/user-attachments/assets/53c2a1e4-6e79-433e-8b37-618b299c08a1)
+
+### **F. José, Associate Professor (Done by Carlos Díaz)**
+[Image link](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-3/Empathy%20Map%20Carlos%20Díaz.png)
+![Empathy map - Carlos Díaz](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/MS-3/Empathy%20Map%20Carlos%20Díaz.png)
+
 # 8. FS Functional Scenarios
 
 | ScenarioId | Persona             | UserAction                                                                                     | SystemResponse                                                                                                                     | ExecutionContext                                                                                   |
