@@ -56,6 +56,10 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 # 5. Empathy Maps
 
+### **A. First-semester student** (Done by David Rojas)
+
+![Empathy map](https://github.com/user-attachments/assets/a2a38a88-e9dc-4dc5-8112-70bb52e310a7)
+
 ### **B. Diego, a student of last semesters (Done by Sara Cárdenas)**
 
 [Image link](https://github.com/user-attachments/assets/cccd4302-b453-403e-be72-4277dd268be7)
@@ -113,3 +117,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 | QS10: Frequent Restaurant Updates | Scalability, Performance         | Multiple restaurants update their offers and menus simultaneously throughout the day.                                         | High volume of incoming data from restaurants; new items and promos appear in real time.                           | The system handles frequent data writes, maintaining near-real-time updates and preventing performance degradation.                                                     |
 | QS11: User Reviews Spam         | Integrity, Usability    | A user browses restaurant reviews and notices a surge in spam or fake reviews on a popular listing.           | A sudden influx of low-quality reviews skews overall ratings and affects user trust.          | The app employs spam filtering and moderation algorithms to hide suspicious reviews, ensuring the integrity of displayed feedback.                     |
 | QS12: Dynamic Location Adjustment | Accuracy, Usability    | A student is walking through campus and opens the app to view nearby food spots.                           | The student's geolocation shifts as they move between campus areas.         | The app continuously updates the list of nearby offers based on the latest GPS data, ensuring the information remains relevant to the student's current location. |
+
+# Contribution Report
+
+- David Rojas: (PAS Diagram contribution, Context canvas contribution, Persona (Professor), Analytics Persona contribution, Empathy Map (First-semester student), functional scenarios contribution, quality scenarios contribution.
