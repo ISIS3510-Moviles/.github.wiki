@@ -193,7 +193,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 - Collaborate with Wilmer Arevalo defining the revenue model.
 
-- Collaborate with Daniel Diaz on the empathy map for the chef and restaurant manager (pain points, environment).
+- Collaborate with Daniel Diaz on the empathy map for the chef and restaurant manager (Persona description, Persona goals).
 
 - Develop an empathy map for an exchange student (thinks, feels, needs, does).
 
