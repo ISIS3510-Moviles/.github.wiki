@@ -121,6 +121,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 | 20 | How do restaurant ratings fluctuate based on waiting time during peak hours? | 2/3/4 | Helps improve user experience, suggests potential new features like wait-time indicators, and provides data-driven insights for restaurant operations. |
 
 # 7. VD Map
+[Link](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/VD%20MAP.jpg)
 ![VD MAP](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/VD%20MAP.jpg)
 # 8. FS Functional Scenarios
 
