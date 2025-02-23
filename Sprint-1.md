@@ -175,7 +175,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 ## Daniel Diaz's Contributions:
 
-- Implement wireframes for the app design.
+- Collaborate with Carlos Díaz on the wireframes for the app design.
 
 - Define the problem and solution on the context canvas.
 
