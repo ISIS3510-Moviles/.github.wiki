@@ -163,11 +163,13 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 | QS12: Dynamic Location Adjustment | Accuracy, Usability    | A student is walking through campus and opens the app to view nearby food spots.                           | The student's geolocation shifts as they move between campus areas.         | The app continuously updates the list of nearby offers based on the latest GPS data, ensuring the information remains relevant to the student's current location. |
 
 # Contribution Report
+> [!NOTE]  
+> All the members of the group were working together in the development of all artifacts. Some of them were focused on a specific artifact, but everyone had a contribution in each artifact.
 
 ## David Rojas: 
 - (PAS Diagram contribution, Context canvas contribution, Persona (Professor), Analytics Persona contribution, Empathy Map (First-semester student), functional scenarios contribution, quality scenarios contribution.
 
-## Daniel Diaz’s Contributions:
+## Daniel Diaz's Contributions:
 
 - Implement wireframes for the app design.
 
@@ -183,10 +185,18 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 - Conduct the GitHub analysis for the app report.
 
-## Elkin Cuello’s Contributions:
+## Elkin Cuello's Contributions:
 
 - Collaborate with Daniel Diaz on the empathy map for the chef and restaurant manager (pain points, environment).
 
 - Develop an empathy map for an exchange student (thinks, feels, needs, does).
 
 - Defined and collaborated in the formulation of most of business questions
+
+## Wilmer Arévalo's contributions:
+
+- Develop an empathy map for a second year student.
+
+- Define in the formulation of most of business questions
+
+- Define the justification for all business questions
