@@ -178,7 +178,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 - Build a Persona (Professor)
 
-- Build a Analytics Persona (BI Analyst)
+- Build an Analytics Persona (BI Analyst)
 
 - Build an Empathy Map (First-semester student)
 
