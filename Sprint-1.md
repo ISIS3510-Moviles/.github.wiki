@@ -238,7 +238,9 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 - Compilation of the App Report's app (kotlin).
 
-- Participate in the brainstorming process, prototype video and ethics video
+- Participate in the brainstorming process, prototype video and ethics video.
+
+- Plan and do the interview about food waste
 
 ## Wilmer Arévalo's contributions:
 
