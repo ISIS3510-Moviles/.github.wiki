@@ -12,6 +12,8 @@ The app fosters a sustainable ecosystem by prioritizing community collaboration.
 
 - Revenue model: 
 
+CampusBites operates on a freemium model, ensuring accessibility for all students and staff while offering value-added services for vendors. Small vendors can create free listings, benefiting from increased visibility, while premium features such as enhanced placement in search results, promotional banners, and targeted discount campaigns are available through a subscription model. Additionally, the platform generates revenue through in-app advertising, allowing businesses to reach a highly engaged audience with relevant promotions and offers. A commission-based model is applied to in-app reservations and exclusive vendor deals, ensuring sustainable monetization without compromising the platform’s community-driven ethos.
+
 - Value proposal: 
 
 CampusBites transforms the way students and staff navigate campus dining by centralizing food discovery into a single, user-driven platform. By leveraging real-time updates, crowdsourced reviews, and text-based location descriptions, the app eliminates the frustration of outdated or incomplete information, making it easier to find meals that match dietary needs, budgets, and schedules. Unlike conventional food discovery platforms, CampusBites prioritizes hidden vendors and equitable visibility, ensuring that small businesses receive the same exposure as well-known eateries. With features like allergen filters, wait-time estimates, and offline accessibility, the platform enhances efficiency, inclusivity, and transparency, ultimately creating a seamless and informed dining experience for the entire university community.
