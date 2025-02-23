@@ -1,6 +1,9 @@
 # 1. Description of the problem, solution, revenue model and value proposal
 -Problem description: 
 
+Uniandes campus often suffer from fragmented and inconsistent food information, making it difficult for students and staff to discover dining options efficiently. Many eateries lack online visibility, relying on word-of-mouth or outdated listings, leading to missed opportunities for both vendors and consumers. Limited ingredient transparency poses risks for individuals with dietary restrictions, while high foot traffic at popular spots results in long wait times. Additionally, small or lesser-known vendors struggle to attract customers due to prime-location bias and costly advertising. Without a centralized, community-driven solution, campus dining remains inefficient, inequitable, and difficult to navigate.
+
+
 -Solution description
 
 The Campus Bites App addresses the fragmentation of gastronomic offerings around the university by creating a centralized, community-driven platform. The app uses text-based location descriptions (e.g., “Next to the red mural behind the engineering building” or “Second floor of the student union, left of the vending machines”) to guide users to food spots efficiently. Users can search for eateries by meal type (breakfast, lunch, snacks), dietary preferences (vegan, gluten-free), price range, and proximity. Each vendor profile includes crowdsourced reviews, photos, ingredient lists, and real-time updates (e.g., “Closed for renovations until Friday” or “New smoothie bowl added!”). Students and staff can subscribe to their favorite spots to receive alerts about special offers, hours, or menu changes, and reservations can be made directly through the app to avoid wait times. By aggregating scattered information into one intuitive interface, the app eliminates the need for word-of-mouth discovery and empowers users to explore diverse options confidently.
