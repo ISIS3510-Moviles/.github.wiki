@@ -160,4 +160,21 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 # Contribution Report
 
-- David Rojas: (PAS Diagram contribution, Context canvas contribution, Persona (Professor), Analytics Persona contribution, Empathy Map (First-semester student), functional scenarios contribution, quality scenarios contribution.
+## David Rojas: 
+- (PAS Diagram contribution, Context canvas contribution, Persona (Professor), Analytics Persona contribution, Empathy Map (First-semester student), functional scenarios contribution, quality scenarios contribution.
+
+## Daniel Diaz’s Contributions:
+
+- Implement wireframes for the app design.
+
+- Define the problem and solution on the context canvas.
+
+- Develop an empathy map for the university administrator (thinks, feels, needs, does).
+
+- Collaborate with Elkin Cuello on the empathy map for the chef and restaurant manager (pain points, environment).
+
+- Formulate the first three business questions.
+
+- Collaborate with Sara Cárdenas on the VD map.
+
+- Conduct the GitHub analysis for the app report.
