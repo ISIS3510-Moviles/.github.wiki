@@ -191,11 +191,17 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 ## Elkin Cuello's Contributions:
 
+- Collaborate with Wilmer Arevalo defining the revenue model.
+
 - Collaborate with Daniel Diaz on the empathy map for the chef and restaurant manager (pain points, environment).
 
 - Develop an empathy map for an exchange student (thinks, feels, needs, does).
 
 - Defined and collaborated in the formulation of most of business questions
+
+- Collaborate with Wilmer Arevalo defining the value proposal.
+
+- Collaborated in the description and detail of the App Report's app (Kotlin) and its functionalities, revenue model, and download analysis.
 
 ## Wilmer Arévalo's contributions:
 
