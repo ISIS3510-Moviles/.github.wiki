@@ -14,6 +14,8 @@ The app fosters a sustainable ecosystem by prioritizing community collaboration.
 
 - Value proposal: 
 
+CampusBites transforms the way students and staff navigate campus dining by centralizing food discovery into a single, user-driven platform. By leveraging real-time updates, crowdsourced reviews, and text-based location descriptions, the app eliminates the frustration of outdated or incomplete information, making it easier to find meals that match dietary needs, budgets, and schedules. Unlike conventional food discovery platforms, CampusBites prioritizes hidden vendors and equitable visibility, ensuring that small businesses receive the same exposure as well-known eateries. With features like allergen filters, wait-time estimates, and offline accessibility, the platform enhances efficiency, inclusivity, and transparency, ultimately creating a seamless and informed dining experience for the entire university community.
+
 
 # 2. Problems-Alternative-Solutions (PAS) Diagram
 
@@ -203,4 +205,8 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 - Described and detailed the App Report's app and its functionalities, revenue model, and download analysis.
 
-- Compilation of the App Report's App
+- Collaborate with Elkin Cuello defining the revenue model.
+
+- Collaborate with Elkin Cuello defining the value proposal.
+
+- Compilation of the App Report's app.
