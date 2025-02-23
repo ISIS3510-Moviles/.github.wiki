@@ -144,7 +144,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 | FS7        | Student (Ana)       | Ana uses map navigation: the 'hidden juice bar is pointed in the app map.'     | Overlays a floating pin and text: 'Behind the fountain, 50m ahead.'                                                              | Bright sunlight.                                                         |
 | FS8        | Professor (Carlos)  | Carlos bookmarks 'Quick Bites' for his weekly department meetings.                            | Saves 5 spots with pre-cached directions. Sends a reminder 15 mins before his next meeting.                                        | Device storage near 100MB limit; app deletes oldest cache automatically.                          |
 | FS9        | Student (Ana)       | Ana flags a closed food truck listed as open.                                                 | App prompts: 'Confirm closure?' and updates status after 3 user verifications.                                                     | No network; submission queues until connectivity resumes.                                         |
-| FS10       | Analytics (Alex)    | Alex filters dashboard data to compare vegan searches in dorms vs. academic buildings.       | Visualizes a heatmap showing 70% of vegan searches originate near users' dorms after 7 AM.                                               | GCP BigQuery costs spike; app throttles queries to $200/month.                                    |
+| FS10       | Analytics (Alex)    | Alex filters dashboard data to compare vegan searches in dorms vs. academic buildings.       | Visualizes a heatmap showing 70% of vegan searches originate around university buildings' streets between 7 and 10 AM.                                               | GCP BigQuery costs spike; app throttles queries to $200/month.                                    |
 | FS11       | Student (Ana)       | Ana shares a café’s profile via WhatsApp: 'Check out this place!'                             | Generates a deep link with text directions and a preview photo.                                                                    | Recipient’s phone is iOS; app converts Android-specific cues.                                     |
 | FS12       | Professor (Carlos)  | Carlos syncs his class schedule to get lunch suggestions between lectures.                    | Recommends a salad bar (5-min walk) with a 10-minute estimated wait.                                                               | Lecture hall changes last-minute; app recalculates using real-time location.                     |
 
@@ -172,19 +172,19 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 ## David Rojas' Contributions: 
 
-- PAS Diagram contribution 
+- Design the PAS Diagram
 
-- Context canvas contribution
+- Design the Context canvas
 
-- Persona (Professor)
+- Build a Persona (Professor)
 
-- Analytics Persona contribution
+- Build a Analytics Persona (BI Analyst)
 
-- Empathy Map (First-semester student)
+- Build an Empathy Map (First-semester student)
 
-- Functional scenarios contribution
+- Add Functional scenarios
 
-- Quality scenarios contribution.
+- Add Quality scenarios
 
 ## Daniel Diaz's Contributions:
 
@@ -210,7 +210,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 - Participate in the brainstorming process, prototype video and ethics video
 
-- Build a empathy map for a student of last semesters
+- Build an empathy map for a student of last semesters
 
 - Build a persona for an arts student
 
