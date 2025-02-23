@@ -188,9 +188,11 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 ## Daniel Diaz's Contributions:
 
-- Collaborate with Carlos Díaz on the wireframes for the app design.
+- Plan and do the interview about gastronomic offer.
 
-- Define the problem and solution on the context canvas.
+- Participate in the brainstorming process, prototype video and ethics video.
+
+- Collaborate with Carlos Díaz on the wireframes for the app design.
 
 - Develop an empathy map for the university administrator (thinks, feels, needs, does).
 
