@@ -130,36 +130,36 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 # 7. VD Map
 [Link](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/VD%20MAP.jpg)
 ![VD MAP](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/VD%20MAP.jpg)
+
 # 8. FS Functional Scenarios
 
 | ScenarioId | Persona             | UserAction                                                                                     | SystemResponse                                                                                                                     | ExecutionContext                                                                                   |
 |------------|---------------------|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
-| FS1        | Student (Ana)       | Ana opens the app, taps the vegan filter, and searches for snacks under $10.000 near her 2 PM lecture hall. | Displays 3 options with text directions (e.g., 'Smoothie cart: 100m left of Hall B, blue umbrella'). Highlights a $6.000 vegan brownie tagged 'Student Favorite.' | Low connectivity in the lecture basement; app uses cached data from earlier.                      |
+| FS1        | Student (Ana)       | Ana opens the app, taps the vegan filter, and searches for snacks under $10.000 near her 2 PM lecture hall. | Displays 3 options with text directions (e.g., 'Smoothie cart: 100m left of Hall B, there is a umbrella'). Highlights a $6.000 vegan brownie tagged 'Student Favorite.' | Low connectivity in the lecture basement; app uses cached data from earlier.                      |
 | FS2        | Professor (Carlos)  | Carlos uses voice command: 'Find a vegetarian wrap under 10 minutes near the engineering building.' | Lists two spots with wait times (e.g., 'Café Green: 5 mins, 300m east'). Shows ingredient list: 'No dairy, gluten-free wrap available.' | Noisy hallway; app prioritizes text over voice feedback.                                          |
 | FS3        | Student (Ana)       | Ana checks if the library coffee cart is open during finals week at 8 PM.                     | Displays a crowdsourced alert: 'Extended hours: open until 10 PM!' with a photo of the updated hours sign.                        | Dark campus path; app switches to dark mode.                                                      |
-| FS4        | Professor (Carlos)  | Carlos filters by 'high-protein meals' and sorts by distance during his 30-minute break.      | Shows a quinoa bowl vendor (200m away) with 20g protein. Text direction: 'Behind the gym, red truck.'                              | GPS drift near the gym; app defaults to text guidance.                                            |
+| FS4        | Professor (Carlos)  | Carlos filters by 'high-protein meals' and sorts by distance during his 30-minute break.      | Shows a quinoa bowl vendor (200m away) with 20g protein. Text direction: 'Behind the gym, there is a awning.'                              | GPS drift near the gym; app defaults to text guidance.                                            |
 | FS5        | Student (Ana)       | Ana submits a review: 'Best vegan tacos! Directions were spot-on.' with a photo of her meal.  | App awards her a 'Food Explorer' badge and shares her review to the vendor’s page.                                                | Crowded cafeteria; app uploads photo when Wi-Fi connects.                                         |
 | FS6        | Analytics (Alex)    | Alex exports a CSV of peak search times for gluten-free options last month.                   | Generates a report: '12–1 PM peak demand; recommend adding a gluten-free pop-up near the library.'                                 | Uses Google BigQuery via GCP credits; report delayed by 2 mins due to query limits.               |
 | FS7        | Student (Ana)       | Ana uses map navigation: the 'hidden juice bar is pointed in the app map.'     | Overlays a floating pin and text: 'Behind the fountain, 50m ahead.'                                                              | Bright sunlight.                                                         |
 | FS8        | Professor (Carlos)  | Carlos bookmarks 'Quick Bites' for his weekly department meetings.                            | Saves 5 spots with pre-cached directions. Sends a reminder 15 mins before his next meeting.                                        | Device storage near 100MB limit; app deletes oldest cache automatically.                          |
 | FS9        | Student (Ana)       | Ana flags a closed food truck listed as open.                                                 | App prompts: 'Confirm closure?' and updates status after 3 user verifications.                                                     | No network; submission queues until connectivity resumes.                                         |
-| FS10       | Analytics (Alex)    | Alex filters dashboard data to compare vegan searches in dorms vs. academic buildings.       | Visualizes a heatmap showing 70% of vegan searches originate near dorms after 7 PM.                                               | GCP BigQuery costs spike; app throttles queries to $200/month.                                    |
+| FS10       | Analytics (Alex)    | Alex filters dashboard data to compare vegan searches in dorms vs. academic buildings.       | Visualizes a heatmap showing 70% of vegan searches originate near users' dorms after 7 AM.                                               | GCP BigQuery costs spike; app throttles queries to $200/month.                                    |
 | FS11       | Student (Ana)       | Ana shares a café’s profile via WhatsApp: 'Check out this place!'                             | Generates a deep link with text directions and a preview photo.                                                                    | Recipient’s phone is iOS; app converts Android-specific cues.                                     |
 | FS12       | Professor (Carlos)  | Carlos syncs his class schedule to get lunch suggestions between lectures.                    | Recommends a salad bar (5-min walk) with a 10-minute estimated wait.                                                               | Lecture hall changes last-minute; app recalculates using real-time location.                     |
-
 
 
 # 9. QS Quality Scenarios
 
 | Scenario Name                        | Quality attributes               | App status and context                                                                                                         | Changes in the context                                                                                          | System reaction                                                                                                                                                         |
 |--------------------------------------|----------------------------------|--------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| QS1: Peak Hour Concurrency    | Scalability, Performance         | Many students open the app simultaneously to check lunch offers around the university.                                        | Traffic spikes from 200 concurrent users to over 1,000 during lunch hour.                                       | The system automatically scales resources or employs load balancing. The UI remains responsive and continues fetching data with minimal latency.                     |
-| QS2: Large Media Content       | Performance, User Experience     | Restaurant owners upload high-resolution photos of their menus. The app must display these images.                            | A restaurant updates its listing with 20 new large images.                                                     | The app compresses images, implements lazy loading, and optimizes memory usage to maintain smooth performance.                                                          |
+| QS1: Peak Hour Concurrency    | Scalability, Performance         | Many students (five hundred) open the app simultaneously to check lunch offers around the university.                                        | Traffic spikes from 100 concurrent users to over 500 during lunch hour.                                       | The system automatically scales resources or employs load balancing. The UI remains responsive and continues fetching data with minimal latency (less than 3 seconds).                     |
+| QS2: Large Media Content       | Performance, User Experience     | Restaurant owners upload high-resolution photos (more than 40 MB) of their menus. The app must display these images.                            | A restaurant updates its listing with 20 new large images.                                                     | The app compresses images, implements lazy loading, and optimizes memory usage to maintain smooth performance.                                                          |
 | QS3: Location Services Denied  | Functionality, Resilience        | The user opens the app to find offers near campus, but denies location permissions.                                           | The user continues navigating the app with no location data available.                                          | The app gracefully falls back to manual location entry or uses a default location. Key features remain accessible.                                                      |
 | QS4: Offline Usage             | Availability, Resilience         | The user is exploring offers while traveling in an area with poor or no internet connection.                                   | The phone goes into airplane mode or loses network signal entirely.                                             | The app loads cached data and queues any actions (e.g., saving favorites) for later upload when the connection is restored.                                               |
 | QS5: Inaccurate Geolocation Data | Accuracy, Robustness   | A student opens the app expecting to see nearby offers, but the app displays locations that seem off.      | Environmental factors cause imprecise GPS readings, leading to location inaccuracies. | The app prompts the user to manually adjust or confirm their location and uses additional data (e.g., Wi-Fi triangulation) to improve accuracy.                                    | The app notifies the user about the downtime, logs the transaction request, and retries automatically when the gateway is back online.                                  |
 | QS6: Unauthorized Access Attempt | Security, Reliability            | A suspicious login attempt is detected from an unrecognized device/location.                                                  | The system notices an unusual login pattern (e.g., different country or device).                                 | The app triggers a second authentication factor (e.g., one-time code), alerts the user, and logs the attempt.                                                             |
-| QS7: Push Notification Overload  | Performance, Usability           | The user receives multiple notifications about new offers from various campus restaurants.                                    | Rapid spikes in notifications could overwhelm the user or device.                                               | The app aggregates or throttles push alerts, enabling a 'quiet hours' or 'summary' feature to avoid overload.                                                             |
+| QS7: Push Notification Overload  | Performance, Usability           | The user receives multiple notifications (more than seven) about new offers from various campus restaurants.                                    | Rapid spikes in notifications could overwhelm the user or device.                                               | The app aggregates or throttles push alerts, enabling a 'quiet hours' or 'summary' feature to avoid overload.                                                             |
 | QS8: User Profile Customization   | Maintainability, Usability       | The user updates dietary preferences (e.g., vegan, nut-free), contact info, etc.                                             | Changes in user profile require consistent updates across all relevant features (search, recommendations).         | The app updates personalized recommendations, ensures data consistency, and re-filters offers based on new user preferences.                                             |
 | QS9: Multilingual Support        | Internationalization, Usability  | Foreign exchange students switch the app language to English/Spanish.                                                        | The user’s device locale changes or the user manually selects a different language in settings.                   | The app switches UI text, currency formats, and date/time displays seamlessly to the selected language.                                                                 |
 | QS10: Frequent Restaurant Updates | Scalability, Performance         | Multiple restaurants update their offers and menus simultaneously throughout the day.                                         | High volume of incoming data from restaurants; new items and promos appear in real time.                           | The system handles frequent data writes, maintaining near-real-time updates and preventing performance degradation.                                                     |
@@ -170,8 +170,21 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 > [!NOTE]  
 > All the members of the group were working together in the development of all artifacts. Some of them were focused on a specific artifact, but everyone had a contribution in each artifact.
 
-## David Rojas: 
-- (PAS Diagram contribution, Context canvas contribution, Persona (Professor), Analytics Persona contribution, Empathy Map (First-semester student), functional scenarios contribution, quality scenarios contribution.
+## David Rojas' Contributions: 
+
+- PAS Diagram contribution 
+
+- Context canvas contribution
+
+- Persona (Professor)
+
+- Analytics Persona contribution
+
+- Empathy Map (First-semester student)
+
+- Functional scenarios contribution
+
+- Quality scenarios contribution.
 
 ## Daniel Diaz's Contributions:
 
@@ -189,6 +202,23 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 - Conduct the GitHub analysis for the Flutter app report.
 
+## Sara Cárdenas' Contributions:
+
+- Plan and do the interview about food waste 
+
+- Participate in the brainstorming process, prototype video and ethics video
+
+- Build a empathy map for a student of last semesters
+
+- Build a persona for an arts student
+
+- Collaborate with Daniel Diaz on the VD map.
+
+- Ideate the business questions for the app report.
+
+- Create milestones and organize issues in GitHub projects to match a template
+
+- Review functional and quality scenarios
 
 ## Elkin Cuello's Contributions:
 
