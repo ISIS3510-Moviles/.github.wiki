@@ -166,7 +166,8 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 | QS11: User Reviews Spam         | Integrity, Usability    | A user browses restaurant reviews and notices a surge in spam or fake reviews on a popular listing.           | A sudden influx of low-quality reviews skews overall ratings and affects user trust.          | The app employs spam filtering and moderation algorithms to hide suspicious reviews, ensuring the integrity of displayed feedback.                     |
 | QS12: Dynamic Location Adjustment | Accuracy, Usability    | A student is walking through campus and opens the app to view nearby food spots.                           | The student's geolocation shifts as they move between campus areas.         | The app continuously updates the list of nearby offers based on the latest GPS data, ensuring the information remains relevant to the student's current location. |
 # 10. Video
-[Link](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/Sprint%201.mp4)
+[Link mp3](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/Sprint%201.mp4)
+[Link canva](https://www.canva.com/design/DAGfj2mZxes/8okaWs6wOdUbUVUxD_D_qA/watch?utlId=h1db7fb81d8)
 
 # Contribution Report
 > [!NOTE]  
