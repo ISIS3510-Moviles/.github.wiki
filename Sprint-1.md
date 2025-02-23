@@ -210,3 +210,16 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 - Collaborate with Elkin Cuello defining the value proposal.
 
 - Compilation of the App Report's app.
+
+
+## Carlos Díaz's contributions:
+
+- Develop an empathy map.
+
+- Define in the formulation of a few business questions
+
+- Define the quality scenarios
+
+- Define the problem and solution.
+
+- Define one of the personas
