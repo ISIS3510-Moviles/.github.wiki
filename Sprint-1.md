@@ -182,3 +182,11 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 - Collaborate with Sara Cárdenas on the VD map.
 
 - Conduct the GitHub analysis for the app report.
+
+## Elkin Cuello’s Contributions:
+
+- Collaborate with Daniel Diaz on the empathy map for the chef and restaurant manager (pain points, environment).
+
+- Develop an empathy map for an exchange student (thinks, feels, needs, does).
+
+- Defined and collaborated in the formulation of most of business questions
