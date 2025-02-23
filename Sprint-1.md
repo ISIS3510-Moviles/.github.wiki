@@ -197,6 +197,8 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 ## Wilmer Arévalo's contributions:
 
+- Collaborate with Elkin Cuello defining the revenue model.
+
 - Develop an empathy map for a second year student.
 
 - Define in the formulation of most of business questions
@@ -204,8 +206,6 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 - Define the justification for all business questions
 
 - Described and detailed the App Report's app and its functionalities, revenue model, and download analysis.
-
-- Collaborate with Elkin Cuello defining the revenue model.
 
 - Collaborate with Elkin Cuello defining the value proposal.
 
