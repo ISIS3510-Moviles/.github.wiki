@@ -185,7 +185,10 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 - Collaborate with Sara Cárdenas on the VD map.
 
-- Conduct the GitHub analysis for the app report.
+- Selection of the Flutter app report's app.
+
+- Conduct the GitHub analysis for the Flutter app report.
+
 
 ## Elkin Cuello's Contributions:
 
