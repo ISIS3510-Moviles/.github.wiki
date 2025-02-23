@@ -270,3 +270,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 - Help making the corresponding wireframes for the app.
 
 - Help making the app report for Kotlin team.
+
+- Plan and do the interview about food waste
+
+- Participate in the brainstorming process, prototype video and ethics video
