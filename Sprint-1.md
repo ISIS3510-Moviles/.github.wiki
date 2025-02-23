@@ -120,7 +120,7 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 | 19 | Which in-app restaurant discovery method (search, recommendations, maps) leads to the most reservations? | 1/2/4 | Tracks app performance, user behavior with discovery tools, and overall business impact on restaurant reservations. |
 | 20 | How do restaurant ratings fluctuate based on waiting time during peak hours? | 2/3/4 | Helps improve user experience, suggests potential new features like wait-time indicators, and provides data-driven insights for restaurant operations. |
 
-# 6. VD Map
+# 7. VD Map
 ![VD MAP](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/VD%20MAP.jpg)
 # 8. FS Functional Scenarios
 
