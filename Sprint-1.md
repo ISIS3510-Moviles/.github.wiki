@@ -236,8 +236,6 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 
 - Collaborated in the description and detail of the App Report's app (Kotlin) and its functionalities, revenue model, and download analysis.
 
-- Compilation of the App Report's app (kotlin).
-
 - Participate in the brainstorming process, prototype video and ethics video.
 
 - Plan and do the interview about food waste
