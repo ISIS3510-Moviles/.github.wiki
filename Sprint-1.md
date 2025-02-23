@@ -165,6 +165,8 @@ Image link: https://github.com/user-attachments/assets/e723d22b-201d-4ac2-bff6-5
 | QS10: Frequent Restaurant Updates | Scalability, Performance         | Multiple restaurants update their offers and menus simultaneously throughout the day.                                         | High volume of incoming data from restaurants; new items and promos appear in real time.                           | The system handles frequent data writes, maintaining near-real-time updates and preventing performance degradation.                                                     |
 | QS11: User Reviews Spam         | Integrity, Usability    | A user browses restaurant reviews and notices a surge in spam or fake reviews on a popular listing.           | A sudden influx of low-quality reviews skews overall ratings and affects user trust.          | The app employs spam filtering and moderation algorithms to hide suspicious reviews, ensuring the integrity of displayed feedback.                     |
 | QS12: Dynamic Location Adjustment | Accuracy, Usability    | A student is walking through campus and opens the app to view nearby food spots.                           | The student's geolocation shifts as they move between campus areas.         | The app continuously updates the list of nearby offers based on the latest GPS data, ensuring the information remains relevant to the student's current location. |
+# 10. Video
+[Link](https://github.com/ISIS3510-Moviles/.github/blob/main/S1/Sprint%201.mp4)
 
 # Contribution Report
 > [!NOTE]  
