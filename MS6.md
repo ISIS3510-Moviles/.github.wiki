@@ -72,10 +72,9 @@ The **icons** are from Material Design 3. They were selected for their relations
 
 The **images** are realistic, because we are going to show real dishes offered by the restaurants. However, we are also going to display the restaurants logotypes, and they are usually animated in 2D
 
-<div style="display:flex; justify-content:center; align-items:center; height:100vh;">
-  <img src="https://github.com/user-attachments/assets/8f5113ca-13b7-4fe2-90fd-ed7bf20b5d4c" alt="image">
-  <img src="https://github.com/user-attachments/assets/22539a74-2309-4217-a3dd-85330ca6bb1d" alt="image">
-</div>
+![image](https://github.com/user-attachments/assets/22539a74-2309-4217-a3dd-85330ca6bb1d)
+
+![image](https://github.com/user-attachments/assets/8f5113ca-13b7-4fe2-90fd-ed7bf20b5d4c)
 
 ## 2.4. UI prototype
 
