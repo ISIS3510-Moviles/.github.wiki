@@ -6,7 +6,7 @@ CampusBites transforms the way students and staff navigate campus dining by cent
 
 ## 2.1. Color palette and its rationale
 
-**Approximate name of the colors:** Orange Pantone, Orange web, Dark spring green, White smoke, Oxford blue
+**Approximate name of the colors:** Orange Pantone (#f46417), Orange web (#f9a825), Dark spring green (#277a46), White smoke (#f5f5f5), Oxford blue (#11203a)
 
 ![image](https://github.com/user-attachments/assets/de1caafb-f8b1-4a87-9d4a-4272cdf77c61)
 
@@ -50,15 +50,37 @@ Orange Pantone - Orange web: 1.59:1
 
 ## 2.2. Fonts
 
+**[Inter](https://fonts.google.com/specimen/Inter/about?query=inter):** For display and titles. It is a variable font family carefully crafted & designed for screens. Inter features a tall x-height to aid in readability of mixed-case and lower-case text. Several OpenType features are provided as well, like contextual alternates that adjusts punctuation depending on the shape of surrounding glyphs, slashed zero for when you need to disambiguate "0" from "o", tabular numbers, among others.
 
+**[DM Sans](https://fonts.google.com/specimen/DM+Sans/about):** For paragraphs. It is a low-contrast geometric sans serif design, intended for use at smaller text sizes. DM Sans supports a Latin Extended glyph set, enabling typesetting for English and other Western European languages.
+
+**Example:**
+
+![image](https://github.com/user-attachments/assets/0bc610b8-1b15-4de7-8173-393adddc0b3c)
+
+![image](https://github.com/user-attachments/assets/9c4dd4f6-b838-47d9-a0e7-e2efe0e3c5de)
 
 ## 2.3. Icons and image
 
+The proposed **logotype** is the following. It displays the name of the app, as well as a 'fast Mexican taco'. It represents food, the variety of the campus gastronomical offer and the dynamism that we want to offer to our users.
 
+![image](https://github.com/user-attachments/assets/0ab65934-0030-4314-95cc-1e835dec8e04)
+
+The **icons** are from Material Design 3. They were selected for their relationship with Android, their consistency and belonging to a well-known standard. The selected icons are not full, they have an empty fill.
+
+![image](https://github.com/user-attachments/assets/024ffbc0-3ec3-4e7a-a87c-2bd269d98e76)
+
+The **images** are realistic, because we are going to show real dishes offered by the restaurants. However, we are also going to display the restaurants logotypes, and they are usually animated in 2D
+
+<div style="display:flex; justify-content:center; align-items:center; height:100vh;">
+  <img src="https://github.com/user-attachments/assets/8f5113ca-13b7-4fe2-90fd-ed7bf20b5d4c" alt="image">
+  <img src="https://github.com/user-attachments/assets/22539a74-2309-4217-a3dd-85330ca6bb1d" alt="image">
+</div>
 
 ## 2.4. UI prototype
 
-
+[Link prototype](https://www.figma.com/proto/CCEovG9sfTX0uWewEOfsPA/ISIS3510-Gastronomic-Offer?node-id=86-2&t=bzO0i3sldtkr8ozQ-1)
 
 ## 2.5. Navigational patterns
 
+The notifications, home link and pull to refresh navigational patterns are used. As for the content patterns, there is a consistent use of tags, cards, categorization, carousels and continuous scrolling as patterns. Finally, there is a top navbar. 
