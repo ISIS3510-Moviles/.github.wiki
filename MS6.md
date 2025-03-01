@@ -2,6 +2,8 @@
 
 CampusBites transforms the way students and staff navigate campus dining by centralizing food discovery into a single, user-driven platform. By leveraging real-time updates, crowdsourced reviews, and text-based location descriptions, the app eliminates the frustration of outdated or incomplete information, making it easier to find meals that match dietary needs, budgets, and schedules. Unlike conventional food discovery platforms, CampusBites prioritizes hidden vendors and equitable visibility, ensuring that small businesses receive the same exposure as well-known eateries. With features like allergen filters, wait-time estimates, and offline accessibility, the platform enhances efficiency, inclusivity, and transparency, ultimately creating a seamless and informed dining experience for the entire university community.
 
+There are several **differences with existing solutions**. Google Maps lacks campus specific filters and locations. Yelp has no directions for hidden spots, and no information about hidden gems. Instagram relies on hashtags, and does not have structured data for the user. Therefore, the app differentiates with hybrid navigation, equity focused tagging and focus on the university niche.
+
 # 2. UI/UX design
 
 ## 2.1. Color palette and its rationale
