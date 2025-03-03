@@ -42,3 +42,7 @@
 | Google Maps | No campus-specific context adaptation (e.g., indoor text guidance). |
 | Yelp        | Static data; lacks real-time, sensor-driven updates. |
 | Instagram   | Passive discovery vs. proactive, context-aware recommendations. |
+
+# 2. Applying UI/UX Concepts to Prototype
+
+
