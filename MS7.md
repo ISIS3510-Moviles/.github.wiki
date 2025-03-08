@@ -173,15 +173,18 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ## 3.1. Architectural design
 
+### Class - domain diagram
+
+[Link](https://github.com/user-attachments/assets/e3bfc98c-d5dc-45df-b50e-ed7bf53f92ba)
+
+![CampusBites Domain](https://github.com/user-attachments/assets/e3bfc98c-d5dc-45df-b50e-ed7bf53f92ba)
+
+
 ### Components diagram
 
 
 
 ### Deployment diagram
-
-
-
-### Class diagram
 
 
 
