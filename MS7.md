@@ -192,7 +192,9 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ### Rationale behind the decisions
 
+The choice of Firebase Firestore is based on the need for a highly scalable and managed NoSQL database service, which also integrates natively with other services such as Firebase Analytics, Crashlytics, and Performance. By taking advantage of this integration, benefits are obtained in the automatic collection of usage metrics, error tracking, and performance measurements, without the need to maintain additional infrastructure. The use of NestJS for the backend responds to its modular architecture and its native support for TypeScript, which facilitates the organization and maintenance of the code, as well as communication with the Firebase database for CRUD operations. This combination of services allows the Android application to communicate with a reliable platform that simplifies administration and ensures efficiency in both reading/writing and capturing telemetry data.
 
+On the other hand, BigQuery is chosen to centralize and process large volumes of data from Firebase's analytical services, allowing for advanced queries and deep analysis of the information collected. This analytical layer is further enhanced by the Analytical Backend (or analysis logic), which integrates with BigQuery to generate aggregates and prepare data for the Analytical Dashboard. In this way, business teams or application managers can access processed and visualized information in near real time, enabling more agile, data-driven decision making. The architecture as a whole allows for seamless scaling as the user base grows and analysis requirements become more complex.
 
 
 ## 3.2. Architectural pattern
