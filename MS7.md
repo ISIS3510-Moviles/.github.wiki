@@ -202,14 +202,11 @@ The Publisher-Subscriber pattern is suited best for dealing with real-time updat
 
 ### Kotlin
 
-Strategy:
-In CampusBites, the Strategy pattern is used to dynamically choose the best restaurant recommendation algorithm. Different strategies, such as sorting by distance, cuisine type, or user ratings, are encapsulated in separate classes. This allows the application to switch between recommendation algorithms effortlessly based on user preferences. If the recommendation logic ever needs to change, you only have to update or add the relevant strategy, ensuring minimal disruption to the rest of the system.
+- Strategy: In CampusBites, the Strategy pattern is used to dynamically choose the best restaurant recommendation algorithm. Different strategies, such as sorting by distance, cuisine type, or user ratings, are encapsulated in separate classes. This allows the application to switch between recommendation algorithms effortlessly based on user preferences. If the recommendation logic ever needs to change, you only have to update or add the relevant strategy, ensuring minimal disruption to the rest of the system.
 
-Decorator:
-The Decorator pattern in CampusBites enhances menu items by adding extra features like promotions, discounts, or seasonal specialties. Instead of modifying the core menu item class, decorators wrap around these objects, enriching them with additional behaviors or attributes. This modular approach keeps the base code intact while allowing for flexible enhancements, making it easier to introduce new features without a major refactor.
+- Decorator: The Decorator pattern in CampusBites enhances menu items by adding extra features like promotions, discounts, or seasonal specialties. Instead of modifying the core menu item class, decorators wrap around these objects, enriching them with additional behaviors or attributes. This modular approach keeps the base code intact while allowing for flexible enhancements, making it easier to introduce new features without a major refactor.
 
-Command:
-CampusBites leverages the Command pattern to encapsulate user actions such as placing an order, canceling a reservation, or modifying a booking. Each action is represented as a command object that contains all the necessary data to perform the operation. This design simplifies the management of user interactions by enabling features like action history, undo/redo functionality, and centralized command processing, ultimately resulting in a more modular and maintainable codebase.
+- Command: CampusBites leverages the Command pattern to encapsulate user actions such as placing an order, canceling a reservation, or modifying a booking. Each action is represented as a command object that contains all the necessary data to perform the operation. This design simplifies the management of user interactions by enabling features like action history, undo/redo functionality, and centralized command processing, ultimately resulting in a more modular and maintainable codebase.
 
 
 
