@@ -184,6 +184,22 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 
 
-## 3.2. Architectural pattern for each platform
+## 3.2. Architectural pattern
+
+### MVVM (Model-View-ViewModel)
+The MVVM pattern is ideal for CampusBites app since it separates concerns into Model (business rules and data), View (UI), and ViewModel (middleman between Model and View). With this structure, there is support for a reactive UI, real-time updates, and easier testing. MVVM is especially suitable in Android app development since it is the one advised by Google, supported by APIs like LiveData and ViewModel.
+
+### Publisher-Subscriber
+The Publisher-Subscriber pattern is suited best for dealing with real-time updates and notifications in CampusBites. Publishers (restaurants) generate events like schedule changes, and Subscribers (users) react to events by displaying notifications or changing the UI. The pattern decouples the components, makes it more efficient, and is suitable for asynchronous communication, so it scales well with heavy event loads. 
+
+## 3.3. Design patterns for each platform
 
 ### Flutter
+
+- Facade: In CampusBites, the Facade pattern is useful to simplify working with third-party APIs like Google Maps. Instead of dealing with the intricacies of the APIs themselves, we use a Facade to provide a simple and uniform interface. For example, when retrieving nearby restaurants or displaying their locations, the Facade takes care of all the heavy lifting so that the code is more manageable and less prone to bugs. If the API should ever change, we simply need to update the Facade with little disruption to the rest of the application.
+
+- Singleton: The Singleton pattern is central to CampusBites' database call and service call centralization. Through the provision of a single instance of a database manager or a service handler, we do away with inconsistencies and resource conflicts. For instance, when calling for restaurant data or when changing reservation status, the Singleton ensures that all operations are consistent and effective. It improves performance and dependability, especially as the application expands.
+
+- State: The State pattern is essential in handling the lifecycles of reservations in CampusBites. Reservations can be in states like pending, confirmed, or canceled, and the State pattern packages up the behavior for each state. This allows easy management of transitions, such as when a user confirms or cancels the reservation, and enables the app to react appropriately. For example, confirmation of a reservation can trigger notifications and live updates to restaurant availability. This ensures the code is scalable and neat as we add more features.
+
+
