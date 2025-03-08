@@ -80,7 +80,7 @@ The **images** are realistic, because we are going to show real dishes offered b
 
 ## 2.4. UI prototype
 
-[Link prototype](https://www.figma.com/proto/CCEovG9sfTX0uWewEOfsPA/ISIS3510-Gastronomic-Offer?node-id=86-2&t=bzO0i3sldtkr8ozQ-1)
+[Link prototype](https://www.figma.com/design/CCEovG9sfTX0uWewEOfsPA/ISIS3510-Gastronomic-Offer?node-id=219-1050&t=m9LG1zVqNEN2Gm93-1)
 
 ## 2.5. Navigational patterns
 
