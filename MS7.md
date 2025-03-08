@@ -179,18 +179,25 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ![CampusBites Domain](https://github.com/user-attachments/assets/e3bfc98c-d5dc-45df-b50e-ed7bf53f92ba)
 
-
 ### Components diagram
+
+[Link](https://github.com/user-attachments/assets/99fff4b4-58a6-4ec1-bf9d-35f147db7c96)
 
 ![Diagrams - Mobile App Development - Components Diagram](https://github.com/user-attachments/assets/99fff4b4-58a6-4ec1-bf9d-35f147db7c96)
 
 
 ### Deployment diagram
 
+[Link](https://github.com/user-attachments/assets/066dead5-2cef-4342-8bb0-928fb054ceb5)
+
 ![Diagrams - Mobile App Development - Deployment diagram](https://github.com/user-attachments/assets/066dead5-2cef-4342-8bb0-928fb054ceb5)
 
 
 ### Rationale behind the decisions
+
+We favored the construction of diagrams around real-world objects that are mapped in the application and their relationships as seen from the user's perspective. Elements such as abstract classes, inheritance, compositions, various roles for associations, among others, were used.
+
+Regarding the other diagrams, we aimed to group similar functionalities or business objects, as well as specify all the useful technologies or tools that will later be implemented. These tools were chosen based on their functionalities, adaptability, and ease of integration without leading to overly burdensome implementations for the purposes of the course and the app.
 
 The choice of Firebase Firestore is based on the need for a highly scalable and managed NoSQL database service, which also integrates natively with other services such as Firebase Analytics, Crashlytics, and Performance. By taking advantage of this integration, benefits are obtained in the automatic collection of usage metrics, error tracking, and performance measurements, without the need to maintain additional infrastructure. The use of NestJS for the backend responds to its modular architecture and its native support for TypeScript, which facilitates the organization and maintenance of the code, as well as communication with the Firebase database for CRUD operations. This combination of services allows the Android application to communicate with a reliable platform that simplifies administration and ensures efficiency in both reading/writing and capturing telemetry data.
 
