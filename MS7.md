@@ -182,10 +182,12 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ### Components diagram
 
+![Diagrams - Mobile App Development - Components Diagram](https://github.com/user-attachments/assets/99fff4b4-58a6-4ec1-bf9d-35f147db7c96)
 
 
 ### Deployment diagram
 
+![Diagrams - Mobile App Development - Deployment diagram](https://github.com/user-attachments/assets/066dead5-2cef-4342-8bb0-928fb054ceb5)
 
 
 ### Rationale behind the decisions
