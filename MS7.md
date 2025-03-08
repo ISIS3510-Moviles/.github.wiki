@@ -45,4 +45,46 @@
 
 # 2. Applying UI/UX Concepts to Prototype
 
+## 2.1. Color palette and its rationale
 
+### Rationale
+
+### Contrast checks
+
+## 2.2. Fonts
+
+## 2.3. Icons
+
+## 2.4. Images and illustrations
+
+## 2.5. UI prototype
+
+[Link prototype](https://www.figma.com/design/CCEovG9sfTX0uWewEOfsPA/ISIS3510-Gastronomic-Offer?node-id=219-1050&t=m9LG1zVqNEN2Gm93-1)
+
+## 2.6. Navigational patterns
+
+
+# 3. Other deliverables
+
+## 3.1. Architectural design
+
+### Components diagram
+
+
+
+### Deployment diagram
+
+
+
+### Class diagram
+
+
+
+### Rationale behind the decisions
+
+
+
+
+## 3.2. Architectural pattern for each platform
+
+### Flutter
