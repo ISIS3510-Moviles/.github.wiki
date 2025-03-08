@@ -83,9 +83,9 @@ It was also selected for the success color, because this status its typically re
 
 ### Contrast checks
 
-The stardard was more or equal to 4.5:1 for accessibility.
+The standard was more or equal to 4.5:1 for accessibility.
 
-**Appropiate for text and background**
+**Appropriate for text and background**
 
 White smoke - Oxford blue: 14.91:1
 
@@ -97,7 +97,7 @@ Dark spring green - White smoke: 4.87:1
 
 Crimson - White smoke: 4.58:1
 
-**Not appropiate for text and background**
+**Not appropriate for text and background**
 
 Crimson - Oxford blue: 3.26:1
 
@@ -121,15 +121,13 @@ Crimson - Dark spring green: 1.06:1
 
 ## 2.2. Fonts
 
-**[Inter](https://fonts.google.com/specimen/Inter/about?query=inter):** For display and titles. It is a variable font family carefully crafted & designed for screens. Inter features a tall x-height to aid in readability of mixed-case and lower-case text. Several OpenType features are provided as well, like contextual alternates that adjusts punctuation depending on the shape of surrounding glyphs, slashed zero for when you need to disambiguate "0" from "o", tabular numbers, among others.
+The selected font was [DM Sans](https://fonts.google.com/specimen/DM+Sans/about). It is a low-contrast geometric sans serif design, intended for use at smaller text sizes. DM Sans supports a Latin Extended glyph set, enabling typesetting for English and other Western European languages.
 
-**[DM Sans](https://fonts.google.com/specimen/DM+Sans/about):** For paragraphs. It is a low-contrast geometric sans serif design, intended for use at smaller text sizes. DM Sans supports a Latin Extended glyph set, enabling typesetting for English and other Western European languages.
+For titles, subtitles and bold text, we will use the Bold (600) weight. For paragraphs, we will use Regular (400).
 
 **Example:**
 
-![image](https://github.com/user-attachments/assets/0bc610b8-1b15-4de7-8173-393adddc0b3c)
-
-![image](https://github.com/user-attachments/assets/9c4dd4f6-b838-47d9-a0e7-e2efe0e3c5de)
+![image](https://github.com/user-attachments/assets/e8094363-9301-4e9e-82aa-4f9e23191043)
 
 ## 2.3. Icons
 
