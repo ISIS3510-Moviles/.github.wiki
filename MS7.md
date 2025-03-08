@@ -1,5 +1,9 @@
 # 1. Complementing Value Proposition (Smart Features/CAS features)
 
+### Value proposition
+
+CampusBites transforms the way students and staff navigate campus dining by centralizing food discovery into a single, user-driven platform. By leveraging real-time updates, crowdsourced reviews, and text-based location descriptions, the app eliminates the frustration of outdated or incomplete information, making it easier to find meals that match dietary needs, budgets, and schedules. Unlike conventional food discovery platforms, CampusBites prioritizes hidden vendors and equitable visibility, ensuring that small businesses receive the same exposure as well-known eateries. With features like allergen filters, wait-time estimates, and offline accessibility, the platform enhances efficiency, inclusivity, and transparency, ultimately creating a seamless and informed dining experience for the entire university community.
+
 ### Smart Features
 
 | Feature                     | Description                                                                                                                               | Value Generated                                                                                    |
@@ -12,8 +16,9 @@
 
 | Feature               | Description                                                                                                           | Value Generated                                                          |
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| Adaptive Navigation   | Uses GPS, ambient light sensors, and Wi-Fi signals to switch between GPS maps (outdoor) and text directions (indoor/low signal). Example: "Switch to text guidance?" | Ensures reliability in diverse environments, reducing frustration and misdirection. |
-| Contextual Notifications | Triggers alerts based on time, location, and user habits. Example: "The smoothie cart you love is 100m away and closes in 20 mins!" | Drives spontaneous visits, supports vendors, and reduces FOMO. |
+| Adaptive Navigation   | Uses GPS, ambient light sensors, and Wi-Fi signals to switch between GPS maps (outdoor) and text directions (indoor/low signal). After being outdoors with GPS and adapting automatically to text directions, there is still an option to "Go back to GPS guidance?" for error handling | Ensures reliability in diverse environments, reducing frustration and misdirection. |
+| Adaptive Screen Brightness  | Uses ambient light sensors to increase or decrease screen brightness almost automatically. After being indoors and adapting to more brightness outdoors, there is still an option to "Undo increase in screen brightness?" for error handling and personal preferences. There is also a way to disable this feature in order to avoid confronting with user preferences or habits | Ensures easy visualization of the app outdoors, reduces eye fatigue. |
+| Contextual Notifications | Triggers alerts based on time, location, and user habits. Example: "The smoothie cart you love is 100m away and closes in 20 mins!" | Drives spontaneous visits, supports vendors, and reduces FOMO (fear of missing out). |
 
 ### CAS Components
 
@@ -29,19 +34,22 @@
 |-------------------------------------------|-------------------------------------------------------------------------|
 | ML Model (TensorFlow Lite)                | Predicts meal preferences and vendor popularity trends.                 |
 | NLP Engine (Google Cloud Natural Language) | Extracts allergens/keywords from user reviews and menus.                 |
+| Raw data processing | Allows temporal changes in the GUI based on the sensors' signals |
 
 #### Actuators
-- Push notifications  
-- AR overlays  
-- Dynamic UI adjustments  
+- Push notifications
+- In-app alerts
+- Dynamic UI adjustments (Floating dialogs or buttons, overall visualization)
 
 ### Differentiation From Competitors
 
+Broadly speaking, the app differentiates with hybrid navigation, equity focused tagging and focus on the university niche.
+
 | Competitor   | Limitation |
 |-------------|------------|
-| Google Maps | No campus-specific context adaptation (e.g., indoor text guidance). |
-| Yelp        | Static data; lacks real-time, sensor-driven updates. |
-| Instagram   | Passive discovery vs. proactive, context-aware recommendations. |
+| Google Maps | No campus-specific context adaptation (e.g., indoor text guidance). It also lacks campus specific filters and locations |
+| Yelp        | It has static data. It has no information nor directions for hidden sports or gems. It also lacks real-time, sensor-driven updates. |
+| Instagram   | It relies on hashtags because it does not have structured data from the user nor restaurants. It is focused on passive discovery, not on proactive exploration. It lacks context-aware recommendations concentrated in the problem too. |
 
 # 2. Applying UI/UX Concepts to Prototype
 
