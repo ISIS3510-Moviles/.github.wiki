@@ -22,3 +22,126 @@
 | 18 | How does the frequency of user-generated reviews correlate with restaurant popularity trends? | 2/3/4 | Combines user interaction data, feature evaluation, and business insights to determine if an increase in reviews translates into higher traffic for certain restaurants. |
 | 19 | Which in-app restaurant discovery method (search, recommendations, maps) leads to the most reservations? | 1/2/4 | Tracks app performance, user behavior with discovery tools, and overall business impact on restaurant reservations. |
 | 20 | How do restaurant ratings fluctuate based on waiting time during peak hours? | 2/3/4 | Helps improve user experience, suggests potential new features like wait-time indicators, and provides data-driven insights for restaurant operations. |
+
+# 2. Analytics pipeline (AP)
+
+# 3. Architectural design (AD)
+
+---
+
+## Kotlin
+
+### a. Architecture design: Clean Architecture
+
+This diagram illustrates the three main layers:
+
+- Presentation: Handles the UI (Jetpack Compose screens) and ViewModels.
+- Domain: Contains use cases and domain models.
+- Data: Consists of repositories and data sources (such as APIs and location services).
+
+```mermaid
+graph TD
+    subgraph Presentation Layer
+      A[UI: Jetpack Compose (e.g., HomeScreen)]
+      B[ViewModels: HomeViewModel, LocationViewModel]
+    end
+    subgraph Domain Layer
+      C[Use Cases: GetRestaurantsUseCase, GetUserByIdUseCase, GetUserLocationUseCase]
+      D[Domain Models: UserDomain, RestaurantDomain, etc.]
+    end
+    subgraph Data Layer
+      E[Repositories: UserRepositoryImpl, LocationRepositoryImpl, etc.]
+      F[Data Sources: Remote API, Local Storage, Location Services]
+    end
+
+    A --> B
+    B --> C
+    C --> E
+    E --> F
+```
+
+**Rationale**
+
+- **Separation of Concerns:** Each layer is responsible for a distinct aspect of the application. The Presentation layer focuses on the UI and user interactions; the Domain layer encapsulates business rules and use cases; and the Data layer manages external data access. This separation makes the system easier to maintain and test.
+
+- **Flexibility & Scalability:** Changes in data sources (e.g., switching an API or adding local caching) will not affect the business logic or UI, as long as the contracts between layers remain intact.
+
+### b. MVVM Pattern (Model-View-ViewModel)
+
+This diagram shows how data flows within the Presentation layer using the MVVM pattern.
+
+```mermaid
+graph TD
+    A[View: HomeScreen (Jetpack Compose)]
+    B[ViewModel: HomeViewModel]
+    C[Use Case: GetRestaurantsUseCase]
+    D[Repository: RestaurantRepositoryImpl]
+
+    A --> B
+    B --> C
+    C --> D
+```
+
+**Rationale**
+
+- **Decoupling:** The MVVM pattern decouples the UI (View) from the business logic (ViewModel). The ViewModel exposes observable data (using StateFlow or LiveData) that the UI reacts to, ensuring a clean separation between presentation and logic.
+
+- **Testability:** With business logic in the ViewModel and use cases, unit testing becomes easier since UI components are not tightly coupled with the logic.
+
+### c. Dependency Injection with Hilt
+
+This diagram shows how Hilt is used to manage dependencies across the application.
+
+```mermaid
+graph TD
+    A[AppModule (Hilt)]
+    B[HomeViewModel]
+    C[Use Cases: GetRestaurantsUseCase, GetUserByIdUseCase, etc.]
+    D[Repositories: UserRepositoryImpl, LocationRepositoryImpl, etc.]
+    E[Remote Data Source: ApiService]
+    F[Location Provider: FusedLocationProviderClient]
+
+    A --> B
+    A --> C
+    A --> D
+    A --> E
+    A --> F
+```
+
+**Rationale**
+
+- **Reduced Coupling:** Hilt provides a centralized way to create and manage dependencies, which minimizes coupling between components and makes testing simpler by allowing easy substitution of dependencies.
+
+- **Centralized Configuration:** All dependency configurations (such as network clients and repositories) are managed in one place (AppModule), enhancing maintainability and clarity.
+
+### d. Tactic: Fallback Mechanism for Location Acquisition
+
+In `LocationRepositoryImpl`, a fallback tactic is applied: the repository first attempts to obtain the last known location; if this value is null, it requests an immediate location update. This ensures that the application always has valid location data.
+
+```mermaid
+graph TD
+    A[LocationRepositoryImpl.getCurrentLocation()]
+    B[Attempt to obtain last known location]
+    C{Is location available?}
+    D[Return last known location]
+    E[Request location update]
+    F[Receive updated location]
+    G[Return updated location]
+
+    A --> B
+    B --> C
+    C -- Yes --> D
+    C -- No --> E
+    E --> F
+    F --> G
+```
+
+**Rationale**
+
+- **Problem Addressed:** In mobile environments, the last known location might be unavailable due to device inactivity or network issues.
+
+- **Solution Implemented:** The fallback mechanism ensures that if the last known location is null, the system proactively requests a new location update, enhancing the reliability of location-dependent features.
+
+- **Advantages:** Resilience (Ensures that a valid location is eventually returned.), User Experience (Reduces errors and improves the responsiveness of location-based features.)
+
+- **Considerations:** Resource Usage (Requesting location updates can increase battery consumption. It’s important to balance update frequency with resource constraints), Error Handling (Robust error handling must be in place to manage cases where even the update fails.)
