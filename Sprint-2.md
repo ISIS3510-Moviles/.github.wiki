@@ -42,7 +42,7 @@ This diagram illustrates the three main layers:
 ```mermaid
 graph TD
     subgraph Presentation Layer
-      A[UI: Jetpack Compose (e.g., HomeScreen)]
+      A[UI: Jetpack Compose e.g., HomeScreen]
       B[ViewModels: HomeViewModel, LocationViewModel]
     end
     subgraph Domain Layer
@@ -72,7 +72,7 @@ This diagram shows how data flows within the Presentation layer using the MVVM p
 
 ```mermaid
 graph TD
-    A[View: HomeScreen (Jetpack Compose)]
+    A[View: HomeScreen Jetpack Compose]
     B[ViewModel: HomeViewModel]
     C[Use Case: GetRestaurantsUseCase]
     D[Repository: RestaurantRepositoryImpl]
@@ -94,7 +94,7 @@ This diagram shows how Hilt is used to manage dependencies across the applicatio
 
 ```mermaid
 graph TD
-    A[AppModule (Hilt)]
+    A[AppModule Hilt]
     B[HomeViewModel]
     C[Use Cases: GetRestaurantsUseCase, GetUserByIdUseCase, etc.]
     D[Repositories: UserRepositoryImpl, LocationRepositoryImpl, etc.]
@@ -120,7 +120,7 @@ In `LocationRepositoryImpl`, a fallback tactic is applied: the repository first 
 
 ```mermaid
 graph TD
-    A[LocationRepositoryImpl.getCurrentLocation()]
+    A[LocationRepositoryImpl.getCurrentLocation]
     B[Attempt to obtain last known location]
     C{Is location available?}
     D[Return last known location]
