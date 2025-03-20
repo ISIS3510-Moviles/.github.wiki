@@ -204,36 +204,51 @@ The choice of Firebase Firestore is based on the need for a highly scalable and 
 On the other hand, BigQuery is chosen to centralize and process large volumes of data from Firebase's analytical services, allowing for advanced queries and deep analysis of the information collected. This analytical layer is further enhanced by the Analytical Backend (or analysis logic), which integrates with BigQuery to generate aggregates and prepare data for the Analytical Dashboard. In this way, business teams or application managers can access processed and visualized information in near real time, enabling more agile, data-driven decision making. The architecture as a whole allows for seamless scaling as the user base grows and analysis requirements become more complex.
 
 
-## 3.2. Architectural pattern
+## 3.2. Architectural styles
 
-### MVVM (Model-View-ViewModel)
-The MVVM pattern is ideal for CampusBites app since it separates concerns into Model (business rules and data), View (UI), and ViewModel (middleman between Model and View). With this structure, there is support for a reactive UI, real-time updates, and easier testing. MVVM is especially suitable in Android app development since it is the one advised by Google, supported by APIs like LiveData and ViewModel.
+The following items were classified as styles in accordance with the book and its linked video [Types of Architectural Styles - Georgia Tech - Software Development Process](https://www.youtube.com/watch?v=JLbo9Lvvy5M)
 
-### Publisher-Subscriber
-The Publisher-Subscriber pattern is suited best for dealing with real-time updates and notifications in CampusBites. Publishers (restaurants) generate events like schedule changes, and Subscribers (users) react to events by displaying notifications or changing the UI. The pattern decouples the components, makes it more efficient, and is suitable for asynchronous communication, so it scales well with heavy event loads. 
+### 3.2.1. Architectural styles
+
+#### Pipes-and-filter 
+
+It is from the data-flow family. This style is ideal for the analytics pipeline, so it is going to be used for the data extraction, transformation and presentation on dashboards. This is done with the objective of answering the business questions for the analytics persona in a graphic way.
+
+#### Client - server
+
+It is from the call-return family. This style is ideal for the backend engine, because it is going to manage the mobile and desktop clients' requests by exposing services and resources.
+
+#### REST (Representational State Transfer)
+
+It is from the event-based and call-return families. This style is ideal for the backend engine, because it is going to fulfil the mobile and desktop clients' requests. This will be done by exposing endpoints that make us of HTTP verbs.
+
+#### Publish-Subscribe
+
+It is from the event-based family. This style is suitable for dealing with real-time updates and notifications in CampusBites. Publishers (restaurants) generate events like schedule changes or new products, and Subscribers (users) react to events by displaying notifications or changing the UI. The pattern decouples the components, makes it more efficient, and is suitable for asynchronous communication, so it scales well with heavy event loads. 
+
+### 3.2.2. Architectural patterns
+
+#### MVVM (Model-View-ViewModel)
+
+It correspond with the multi-tier style and call-return family. The MVVM pattern is ideal for CampusBites app since it separates concerns into Model (business rules and data), View (UI), and ViewModel (middleman between Model and View). With this structure, there is support for a reactive UI, real-time updates, and easier testing. MVVM is especially suitable in Android app development since it is the one advised by Google, supported by APIs like LiveData and ViewModel.
+
 
 ## 3.3. Design patterns for each platform
 
 ### Flutter
 
-- Facade: In CampusBites, the Facade pattern is useful to simplify working with third-party APIs like Google Maps. Instead of dealing with the intricacies of the APIs themselves, we use a Facade to provide a simple and uniform interface. For example, when retrieving nearby restaurants or displaying their locations, the Facade takes care of all the heavy lifting so that the code is more manageable and less prone to bugs. If the API should ever change, we simply need to update the Facade with little disruption to the rest of the application.
+We used as reference [Refactoring Guru - Design patterns](https://refactoring.guru/design-patterns)
 
-- Singleton: The Singleton pattern is central to CampusBites' database call and service call centralization. Through the provision of a single instance of a database manager or a service handler, we do away with inconsistencies and resource conflicts. For instance, when calling for restaurant data or when changing reservation status, the Singleton ensures that all operations are consistent and effective. It improves performance and dependability, especially as the application expands.
+- **Facade:** It is is a structural pattern that provides a simplified interface to a library, a framework or any other complex set of classes. In CampusBites, the Facade pattern is useful to simplify working with third-party APIs like Google Maps. Instead of dealing with the intricacies of the APIs themselves, we use a Facade to provide a simple and uniform interface. For example, when retrieving nearby restaurants or displaying their locations, the Facade takes care of all the heavy lifting so that the code is more manageable and less prone to bugs. If the API should ever change, we simply need to update the Facade with little disruption to the rest of the application.
 
-- State: The State pattern is essential in handling the lifecycles of reservations in CampusBites. Reservations can be in states like pending, confirmed, or canceled, and the State pattern packages up the behavior for each state. This allows easy management of transitions, such as when a user confirms or cancels the reservation, and enables the app to react appropriately. For example, confirmation of a reservation can trigger notifications and live updates to restaurant availability. This ensures the code is scalable and neat as we add more features.
+- **Singleton:** It is a creational pattern that ensures that a class has only one instance, while providing a global access point to this instance. The Singleton pattern is central to CampusBites' database call and service call centralization. Through the provision of a single instance of a database manager or a service handler, we do away with inconsistencies and resource conflicts. For instance, when calling for restaurant data or when changing reservation status, the Singleton ensures that all operations are consistent and effective. It improves performance and dependability, especially as the application expands.
+
+- **State:** It is a behavioral pattern that lets an object alter its behavior when its internal state changes, so it appears as if the object changed its class. The State pattern is essential in handling the lifecycles of reservations in CampusBites. Reservations can be in states like pending, confirmed, or canceled, and the State pattern packages up the behavior for each state. This allows easy management of transitions, such as when a user confirms or cancels the reservation, and enables the app to react appropriately. For example, confirmation of a reservation can trigger notifications and live updates to restaurant availability. This ensures the code is scalable and neat as we add more features.
 
 ### Kotlin
 
-- Strategy: In CampusBites, the Strategy pattern is used to dynamically choose the best restaurant recommendation algorithm. Different strategies, such as sorting by distance, cuisine type, or user ratings, are encapsulated in separate classes. This allows the application to switch between recommendation algorithms effortlessly based on user preferences. If the recommendation logic ever needs to change, you only have to update or add the relevant strategy, ensuring minimal disruption to the rest of the system.
+- **Strategy:** It is a behavioral pattern that defines a family of algorithms, puts each of them into a separate class and makes their objects interchangeable. In CampusBites, the Strategy pattern is used to dynamically choose the best restaurant recommendation algorithm. Different strategies, such as sorting by distance, cuisine type, or user ratings, are encapsulated in separate classes. This allows the application to switch between recommendation algorithms effortlessly based on user preferences. If the recommendation logic ever needs to change, you only have to update or add the relevant strategy, ensuring minimal disruption to the rest of the system.
 
-- Decorator: The Decorator pattern in CampusBites enhances menu items by adding extra features like promotions, discounts, or seasonal specialties. Instead of modifying the core menu item class, decorators wrap around these objects, enriching them with additional behaviors or attributes. This modular approach keeps the base code intact while allowing for flexible enhancements, making it easier to introduce new features without a major refactor.
+- **Decorator:** It is a structural pattern that attaches new behaviors to objects by placing these objects inside special wrapper objects that contain the behaviors. The Decorator pattern in CampusBites enhances menu items by adding extra features like promotions, discounts, or seasonal specialties. Instead of modifying the core menu item class, decorators wrap around these objects, enriching them with additional behaviors or attributes. This modular approach keeps the base code intact while allowing for flexible enhancements, making it easier to introduce new features without a major refactor.
 
-- Command: CampusBites leverages the Command pattern to encapsulate user actions such as placing an order, canceling a reservation, or modifying a booking. Each action is represented as a command object that contains all the necessary data to perform the operation. This design simplifies the management of user interactions by enabling features like action history, undo/redo functionality, and centralized command processing, ultimately resulting in a more modular and maintainable codebase.
-
-
-
-
-
-
-
-
+- **Command:** It is a behavioral pattern that turns a request into a stand-alone object that contains all information about the request. CampusBites leverages the Command pattern to encapsulate user actions such as placing an order, canceling a reservation, or modifying a booking. Each action is represented as a command object that contains all the necessary data to perform the operation. This design simplifies the management of user interactions by enabling features like action history, undo/redo functionality, and centralized command processing, ultimately resulting in a more modular and maintainable codebase.
