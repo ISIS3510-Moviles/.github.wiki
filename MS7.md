@@ -206,7 +206,9 @@ On the other hand, BigQuery is chosen to centralize and process large volumes of
 
 ## 3.2. Architectural styles
 
-The following items were classified as styles in accordance with the book and its linked video [Types of Architectural Styles - Georgia Tech - Software Development Process](https://www.youtube.com/watch?v=JLbo9Lvvy5M)
+The following items were classified as styles in accordance with the [course book](https://se4ma.gitbook.io/book/chapter7/architects-golden-gun-styles-and-patterns) and its linked video [Types of Architectural Styles - Georgia Tech - Software Development Process](https://www.youtube.com/watch?v=JLbo9Lvvy5M)
+
+However, it was also found in different credible sources that pub-sub is also considered ab architectural pattern, so this model was added in two sections. [Geeks for geeks](https://www.geeksforgeeks.org/what-is-pub-sub/) [Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber) [Dev.to](https://dev.to/nilebits/design-pattern-publisher-subscriber-5136) [Baeldung](https://www.baeldung.com/cs/publisher-subscriber-model)
 
 ### 3.2.1. Architectural styles
 
@@ -224,20 +226,24 @@ It is from the event-based and call-return families. This style is ideal for the
 
 #### Publish-Subscribe
 
-It is from the event-based family. This style is suitable for dealing with real-time updates and notifications in CampusBites. Publishers (restaurants) generate events like schedule changes or new products, and Subscribers (users) react to events by displaying notifications or changing the UI. The pattern decouples the components, makes it more efficient, and is suitable for asynchronous communication, so it scales well with heavy event loads. 
+It is from the event-based family. This style is suitable for dealing with real-time updates and notifications in CampusBites. Publishers (restaurants) generate events like schedule changes or new products, and Subscribers (users) react to events by displaying notifications or changing the UI. 
 
 ### 3.2.2. Architectural patterns
 
 #### MVVM (Model-View-ViewModel)
 
-It correspond with the multi-tier style and call-return family. The MVVM pattern is ideal for CampusBites app since it separates concerns into Model (business rules and data), View (UI), and ViewModel (middleman between Model and View). With this structure, there is support for a reactive UI, real-time updates, and easier testing. MVVM is especially suitable in Android app development since it is the one advised by Google, supported by APIs like LiveData and ViewModel.
+It corresponds with the multi-tier style and call-return family. The MVVM pattern is ideal for CampusBites app since it separates concerns into Model (business rules and data), View (UI), and ViewModel (middleman between Model and View). With this structure, there is support for a reactive UI, real-time updates, and easier testing. MVVM is especially suitable in Android app development since it is the one advised by Google, supported by APIs like LiveData and ViewModel.
+
+#### Publish-Subscribe pattern implemented with a message queue
+
+It is an asynchronous messaging pattern. This pattern is suitable for dealing with real-time updates and notifications in the app. Publishers (restaurants) generate events like schedule changes or new products and wrap them as messages, and Subscribers (users) react to events by displaying notifications. The pattern decouples the components, makes it more efficient, and is suitable for asynchronous communication, so it scales well with heavy event loads. 
 
 
 ## 3.3. Design patterns for each platform
 
-### Flutter
-
 We used as reference [Refactoring Guru - Design patterns](https://refactoring.guru/design-patterns)
+
+### Flutter
 
 - **Facade:** It is is a structural pattern that provides a simplified interface to a library, a framework or any other complex set of classes. In CampusBites, the Facade pattern is useful to simplify working with third-party APIs like Google Maps. Instead of dealing with the intricacies of the APIs themselves, we use a Facade to provide a simple and uniform interface. For example, when retrieving nearby restaurants or displaying their locations, the Facade takes care of all the heavy lifting so that the code is more manageable and less prone to bugs. If the API should ever change, we simply need to update the Facade with little disruption to the rest of the application.
 
