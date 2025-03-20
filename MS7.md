@@ -173,6 +173,14 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ## 3.1. Architectural design
 
+[Diagrams Link](https://lucid.app/lucidchart/1cc946af-2d64-4458-b1b8-871201cacfcc/edit?viewport_loc=-1167%2C-119%2C3924%2C1476%2Czv.2EQKVmOOp&invitationId=inv_c9478924-b6c5-4897-94db-dbe35fd522f9)
+
+### Context diagram
+
+[Link](https://github.com/user-attachments/assets/379f0619-4ca9-4178-b5c4-39345f683d6f)
+
+![image](https://github.com/user-attachments/assets/379f0619-4ca9-4178-b5c4-39345f683d6f)
+
 ### Class - domain diagram
 
 [Link](https://github.com/user-attachments/assets/598c59bf-20f9-40b0-834b-a4d5bee510d7)
