@@ -243,11 +243,13 @@ It is an asynchronous messaging pattern. This pattern is suitable for dealing wi
 
 We used as reference [Refactoring Guru - Design patterns](https://refactoring.guru/design-patterns)
 
+For the repository pattern, we used [Geeks for geeks](https://www.geeksforgeeks.org/repository-design-pattern/) and a [DhiWise article](https://www.dhiwise.com/post/the-complete-guide-to-the-repository-pattern-in-flutter)
+
 ### Flutter
 
 - **Facade:** It is is a structural pattern that provides a simplified interface to a library, a framework or any other complex set of classes. In CampusBites, the Facade pattern is useful to simplify working with third-party APIs like Google Maps. Instead of dealing with the intricacies of the APIs themselves, we use a Facade to provide a simple and uniform interface. For example, when retrieving nearby restaurants or displaying their locations, the Facade takes care of all the heavy lifting so that the code is more manageable and less prone to bugs. If the API should ever change, we simply need to update the Facade with little disruption to the rest of the application.
 
-- **Singleton:** It is a creational pattern that ensures that a class has only one instance, while providing a global access point to this instance. The Singleton pattern is central to CampusBites' database call and service call centralization. Through the provision of a single instance of a database manager or a service handler, we do away with inconsistencies and resource conflicts. For instance, when calling for restaurant data or when changing reservation status, the Singleton ensures that all operations are consistent and effective. It improves performance and dependability, especially as the application expands.
+- **Repository:** It is a structural pattern that abstracts data access, providing a centralized way to manage data operations. By separating the data layer from business logic, it favors code maintainability, testability, flexibility and separation of concerns. This facilitates working with various data sources in the application. This pattern requires three components: the model, a repository class that serves as an intermediary, and the data provider. It is worth noting that this pattern should be used exclusively for operations related to persistence. 
 
 - **State:** It is a behavioral pattern that lets an object alter its behavior when its internal state changes, so it appears as if the object changed its class. The State pattern is essential in handling the lifecycles of reservations in CampusBites. Reservations can be in states like pending, confirmed, or canceled, and the State pattern packages up the behavior for each state. This allows easy management of transitions, such as when a user confirms or cancels the reservation, and enables the app to react appropriately. For example, confirmation of a reservation can trigger notifications and live updates to restaurant availability. This ensures the code is scalable and neat as we add more features.
 
@@ -258,3 +260,13 @@ We used as reference [Refactoring Guru - Design patterns](https://refactoring.gu
 - **Decorator:** It is a structural pattern that attaches new behaviors to objects by placing these objects inside special wrapper objects that contain the behaviors. The Decorator pattern in CampusBites enhances menu items by adding extra features like promotions, discounts, or seasonal specialties. Instead of modifying the core menu item class, decorators wrap around these objects, enriching them with additional behaviors or attributes. This modular approach keeps the base code intact while allowing for flexible enhancements, making it easier to introduce new features without a major refactor.
 
 - **Command:** It is a behavioral pattern that turns a request into a stand-alone object that contains all information about the request. CampusBites leverages the Command pattern to encapsulate user actions such as placing an order, canceling a reservation, or modifying a booking. Each action is represented as a command object that contains all the necessary data to perform the operation. This design simplifies the management of user interactions by enabling features like action history, undo/redo functionality, and centralized command processing, ultimately resulting in a more modular and maintainable codebase.
+
+## 3.4. Tactics
+
+- **Caching:** It is the process of storing copies of files in a cache, or temporary storage location, so that they can be accessed more quickly. The rationale behind this is that caching is a powerful technique for solving some scalability and performance issues. 
+
+- **Remove unused resources:** This data and resourses removal tactic is vital for achieving adequate performance. The rationale behind this tactic is that this good practice is is one of the must-do micro-optimizations for mobile apps.
+
+- **Component-based architecture**: The selected development platforms encourage breaking the UI into reusable, self-contained components (called widgets in the case of Flutter), and we followed this good practice. These building blocks can be composed to create more complex UIs. This tactic promotes modularity and separation of concerns. For these reasons, it benefits maintainability, reusability and composability quality attributes.
+
+- **Color Contrast and Visual Design:** We designed the mockups thinking about ensuring sufficient color contrast between text and background to make content readable for users with low vision. In addition, we avoided relying solely on color to convey information, so we used text labels and icons in addition to color. These tactics are useful for improving accessibility
