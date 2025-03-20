@@ -175,9 +175,9 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ### Class - domain diagram
 
-[Link](https://github.com/user-attachments/assets/e3bfc98c-d5dc-45df-b50e-ed7bf53f92ba)
+[Link](https://github.com/user-attachments/assets/598c59bf-20f9-40b0-834b-a4d5bee510d7)
 
-![CampusBites Domain](https://github.com/user-attachments/assets/e3bfc98c-d5dc-45df-b50e-ed7bf53f92ba)
+![image](https://github.com/user-attachments/assets/598c59bf-20f9-40b0-834b-a4d5bee510d7)
 
 ### Components diagram
 
