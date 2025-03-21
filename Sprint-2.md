@@ -225,9 +225,23 @@ graph TD
 
 ## Elkin Cuello's Contributions:
 
-- 
-
 - Make the context, components and deployment diagrams with Sara Cárdenas
+
+- Review and correct the app report
+
+- Implement one bussiness question (What is the average load time of the restaurant details screen?)
+
+- Implement the analytics pipeline
+
+- Collected and corrected BQ for final implementation
+
+- Made and refine the architectural styles, architectural patterns, tactics and rationales with other members.
+
+- Implement Alerts screen and user profile screen
+
+- Implement repository pattern
+
+- Record ethics video
 
 ## Wilmer Arévalo's contributions:
 
