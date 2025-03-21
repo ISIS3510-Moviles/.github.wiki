@@ -183,22 +183,30 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ### Class - domain diagram
 
-[Link](https://github.com/user-attachments/assets/598c59bf-20f9-40b0-834b-a4d5bee510d7)
+[Link](https://github.com/user-attachments/assets/23cd3468-45b1-4a61-bae7-d071e89583f0)
 
-![image](https://github.com/user-attachments/assets/598c59bf-20f9-40b0-834b-a4d5bee510d7)
+![image](https://github.com/user-attachments/assets/23cd3468-45b1-4a61-bae7-d071e89583f0)
+
+**Separation of the domain diagram** This is done to have an idea to form the components, used later.
+
+There are two components, the User (blue) and the Restaurant(orange), for the UI and backend
+
+[Link](https://github.com/user-attachments/assets/ffc50fa0-686d-4600-ad22-ac1de1fba4a3)
+
+![image](https://github.com/user-attachments/assets/ffc50fa0-686d-4600-ad22-ac1de1fba4a3)
 
 ### Components diagram
 
-[Link](https://github.com/user-attachments/assets/c7a2ce76-df0e-42f0-a173-a004cc81539c)
+[Link](https://github.com/user-attachments/assets/92edd7ff-18ad-4b2b-bfe8-a9d6f75fbaf2)
 
-![image](https://github.com/user-attachments/assets/c7a2ce76-df0e-42f0-a173-a004cc81539c)
+![image](https://github.com/user-attachments/assets/92edd7ff-18ad-4b2b-bfe8-a9d6f75fbaf2)
 
 
 ### Deployment diagram
 
-[Link](https://github.com/user-attachments/assets/066dead5-2cef-4342-8bb0-928fb054ceb5)
+[Link](https://github.com/user-attachments/assets/be6500cc-75a1-46be-bb9e-aa0551af16e3)
 
-![Diagrams - Mobile App Development - Deployment diagram](https://github.com/user-attachments/assets/066dead5-2cef-4342-8bb0-928fb054ceb5)
+![image](https://github.com/user-attachments/assets/be6500cc-75a1-46be-bb9e-aa0551af16e3)
 
 
 ### Rationale behind the decisions
