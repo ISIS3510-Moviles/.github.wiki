@@ -162,20 +162,47 @@ graph TD
 > All the members of the group were working together in the development of all artifacts. Some of them were focused on a specific artifact, but everyone had a contribution in each artifact.
 
 ## David Rojas' Contributions: 
-
 - 
+
+- Make the domain diagram with Sara Cárdenas
 
 ## Daniel Diaz's Contributions:
 
-- 
+-
+
+- Refine and apply concepts to the prototype with Sara Cárdenas
 
 ## Sara Cárdenas' Contributions:
 
-- 
+- Define and refine important aspects of the UI/UX design (color palette, rationales, fonts, icons and images and navigational patterns)
+
+- Refine and apply concepts to the prototype with Daniel Diaz 
+
+- Do the UI/UX section of the app report
+
+- Adapt and enhance the business questions
+
+- Make and refine the domain diagram with David Rojas
+
+- Make and refine the context, components and deployment diagrams with Elkin Cuello
+
+- Make and refine the architectural styles, architectural patterns, tactics and rationales with other members
+
+- Make Flutter's architectural diagrams
+
+- Collect functionalities - features for planning and this wiki
+
+- Implement a business question
+
+- Implement four Flutter views - screens (product detail, book a table, food tab, reviews)
+
+- Prepare the ethics video script and record my speech 
 
 ## Elkin Cuello's Contributions:
 
 - 
+
+- Make the context, components and deployment diagrams with Sara Cárdenas
 
 ## Wilmer Arévalo's contributions:
 
