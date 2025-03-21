@@ -168,9 +168,26 @@ graph TD
 > All the members of the group were working together in the development of all artifacts. Some of them were focused on a specific artifact, but everyone had a contribution in each artifact.
 
 ## David Rojas' Contributions: 
-- 
 
-- Make the domain diagram with Sara Cárdenas
+- Implement and export material design components from material builder. Shared material design to Flutter and Kotlin according to defined aspects.
+
+- Made corrections in the last app report according to feedback.
+
+- Made the domain diagram with Sara Cárdenas.
+
+- Made and refine the architectural styles, architectural patterns, tactics and rationales with other members.
+
+- Made Kotlin architectural diagrams and rationales.
+
+- Collected and corrected BQ for final implementation.
+
+- Implement a BQ (reviews-screen-times)
+
+- Implement a tactic (Fallback Mechanism for Location Acquisition)
+
+- Implement 4 Kotlin Jetpack-compose-composables (RestaurantListRow, RestaurantCard, ProductListRow, ProductCard)
+
+- Implement Kotlin HomeScreen and defined Kotlin Clean Arquitecture.
 
 ## Daniel Diaz's Contributions:
 
