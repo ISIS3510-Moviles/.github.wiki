@@ -177,9 +177,9 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ### Context diagram
 
-[Link](https://github.com/user-attachments/assets/379f0619-4ca9-4178-b5c4-39345f683d6f)
+[Link](https://github.com/user-attachments/assets/7635033f-81d4-46d6-a612-157513746d93)
 
-![image](https://github.com/user-attachments/assets/379f0619-4ca9-4178-b5c4-39345f683d6f)
+![image](https://github.com/user-attachments/assets/7635033f-81d4-46d6-a612-157513746d93)
 
 ### Class - domain diagram
 
@@ -189,9 +189,9 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ### Components diagram
 
-[Link](https://github.com/user-attachments/assets/99fff4b4-58a6-4ec1-bf9d-35f147db7c96)
+[Link](https://github.com/user-attachments/assets/c7a2ce76-df0e-42f0-a173-a004cc81539c)
 
-![Diagrams - Mobile App Development - Components Diagram](https://github.com/user-attachments/assets/99fff4b4-58a6-4ec1-bf9d-35f147db7c96)
+![image](https://github.com/user-attachments/assets/c7a2ce76-df0e-42f0-a173-a004cc81539c)
 
 
 ### Deployment diagram
