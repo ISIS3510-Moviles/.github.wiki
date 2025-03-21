@@ -180,7 +180,7 @@ graph TD
 
 - Do the UI/UX section of the app report
 
-- Adapt and enhance the business questions
+- Adapt and enhance the business questions from Sprint 1
 
 - Make and refine the domain diagram with David Rojas
 
@@ -193,6 +193,8 @@ graph TD
 - Collect functionalities - features for planning and this wiki
 
 - Implement a business question
+
+- Implement a design pattern (State)
 
 - Implement four Flutter views - screens (product detail, book a table, food tab, reviews)
 
