@@ -181,26 +181,41 @@ The notifications, home link and pull to refresh navigational patterns are used.
 
 ![image](https://github.com/user-attachments/assets/7635033f-81d4-46d6-a612-157513746d93)
 
+#### Rationale
+
+This diagram is based on the Context canvas of the previous sprint. It represents the users, the clients (mobile and desktop apps), and the services (backend, analytics and persistence). We selected Nest.js for the previous experience of our members, its speed and ease of implementation, and its robustness. We also selected GCP services because of previous knowledge of all members, low costs, broad customization and the multiple integrated tools that Google Cloud provides. We also chose Firebase for its multiple services, in particular the analytic ones that integrate easily with the apps. Finally, we selected a NoSQL database to simplify operations, improve the connectivity with Firebase and reduce overhead.
+
 ### Class - domain diagram
 
-[Link](https://github.com/user-attachments/assets/23cd3468-45b1-4a61-bae7-d071e89583f0)
+[Link](https://github.com/user-attachments/assets/f6a6ac99-c028-40e3-afe2-c5f68172ce87)
 
-![image](https://github.com/user-attachments/assets/23cd3468-45b1-4a61-bae7-d071e89583f0)
+![image](https://github.com/user-attachments/assets/f6a6ac99-c028-40e3-afe2-c5f68172ce87)
 
 **Separation of the domain diagram** This is done to have an idea to form the components, used later.
 
-There are two components, the User (blue) and the Restaurant(orange), for the UI and backend
+There are two components, the User (blue) and the Restaurant (orange), for the UI and backend
 
 [Link](https://github.com/user-attachments/assets/ffc50fa0-686d-4600-ad22-ac1de1fba4a3)
 
 ![image](https://github.com/user-attachments/assets/ffc50fa0-686d-4600-ad22-ac1de1fba4a3)
 
+#### Rationale
+
+We favored the construction of diagrams around real-world objects that are mapped in the application and their relationships as seen from the users' perspective. First, we used the context diagram and the last sprint artifacts to ideate. Later, from the proposed point of view, a user has a role, makes part of an institution, has food schedules, has some dietary preferences or needs, and has some badges too. A user interacts with a restaurant through visits, comments about a food item, published alerts of a restaurant and reservations.
+
+On the other hand, a restaurant is recognized by some tags or value proposals; and has its own information, products, reviews, visits and alerts. Each product has some ingredients and/or discounts. Lastly, some the aforementioned real-life elements have an appearance and can be photographed, in order to differentiate and attract the public.
+
+It should be noted that in that abstraction process, elements such as abstract classes, inheritance, compositions, various roles for associations, among others, were used. 
+
 ### Components diagram
 
-[Link](https://github.com/user-attachments/assets/92edd7ff-18ad-4b2b-bfe8-a9d6f75fbaf2)
+[Link](https://github.com/user-attachments/assets/28153c67-5baf-4278-a00e-45f3e9881c99)
 
-![image](https://github.com/user-attachments/assets/92edd7ff-18ad-4b2b-bfe8-a9d6f75fbaf2)
+![image](https://github.com/user-attachments/assets/28153c67-5baf-4278-a00e-45f3e9881c99)
 
+#### Rationale
+
+We used the context and domain diagram to find segments that could be grouped together, to form cohesive and semantic components. We decided to go for two components, that represented the 'client' and the 'server' of the food business environment: Users and Restaurants. Later, we defined other ways to cluster components, by the way they operate or in which device they should be. By doing this, we can break down high level components as Firebase or Google Cloud in its services. Finally, we added components that specialize in additional services for the features (maps and authentication) or that provided an implementation of a pattern for both platforms (publisher-subscriber)
 
 ### Deployment diagram
 
@@ -208,16 +223,15 @@ There are two components, the User (blue) and the Restaurant(orange), for the UI
 
 ![image](https://github.com/user-attachments/assets/be6500cc-75a1-46be-bb9e-aa0551af16e3)
 
+Finally, we used the components diagram as a base to arrange them in different 'client' and 'server' devices or machines. Some of them are on the cloud for scalability and ease of implementation. They interact by using multiple protocols in different layers, but we showed only the main protocol, that was a REST API in most of the cases. We decided to show two mobile clients in this diagram, one using the Flutter app and other using the Kotlin one. This was done for generalization purposes, and by the fact that a real user only should only have one version of the app.
 
-### Rationale behind the decisions
+### Rationale behind the software tools
 
-We favored the construction of diagrams around real-world objects that are mapped in the application and their relationships as seen from the user's perspective. Elements such as abstract classes, inheritance, compositions, various roles for associations, among others, were used.
-
-Regarding the other diagrams, we aimed to group similar functionalities or business objects, as well as specify all the useful technologies or tools that will later be implemented. These tools were chosen based on their functionalities, adaptability, and ease of integration without leading to overly burdensome implementations for the purposes of the course and the app.
+The following tools were chosen based on their functionalities, adaptability, and ease of integration without leading to overly burdensome implementations for the purposes of the course and the app.
 
 The choice of Firebase Firestore is based on the need for a highly scalable and managed NoSQL database service, which also integrates natively with other services such as Firebase Analytics, Crashlytics, and Performance. By taking advantage of this integration, benefits are obtained in the automatic collection of usage metrics, error tracking, and performance measurements, without the need to maintain additional infrastructure. The use of NestJS for the backend responds to its modular architecture and its native support for TypeScript, which facilitates the organization and maintenance of the code, as well as communication with the Firebase database for CRUD operations. This combination of services allows the Android application to communicate with a reliable platform that simplifies administration and ensures efficiency in both reading/writing and capturing telemetry data.
 
-On the other hand, BigQuery is chosen to centralize and process large volumes of data from Firebase's analytical services, allowing for advanced queries and deep analysis of the information collected. This analytical layer is further enhanced by the Analytical Backend (or analysis logic), which integrates with BigQuery to generate aggregates and prepare data for the Analytical Dashboard. In this way, business teams or application managers can access processed and visualized information in near real time, enabling more agile, data-driven decision making. The architecture as a whole allows for seamless scaling as the user base grows and analysis requirements become more complex.
+On the other hand, BigQuery is chosen to centralize and process large volumes of data from Firebase's analytical services, allowing for advanced queries and deep analysis of the information collected. This analytical layer is further enhanced by the Analytical Backend (or analysis logic), which integrates with BigQuery to generate aggregates and prepare data for the Analytical Dashboard. In this way, business teams or application managers can access processed and visualized information in near real time, enabling more agile, data-driven decision making. The architecture as a whole allows for seamless scaling as the user base grows and analysis requirements become more complex. Lastly, Looker was the preferred option for the dashboard, given the ease of integration with Google Cloud services and its compelling graphics, which are very suitable for our business questions.
 
 
 ## 3.2. Architectural styles
