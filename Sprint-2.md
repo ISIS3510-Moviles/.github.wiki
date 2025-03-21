@@ -153,3 +153,34 @@ graph TD
 
 # 4. List of implemented features (IF)
 
+# 7. Video
+[Link mp4]()
+[Link canva](https://www.canva.com/design/DAGiYH4NiO4/50SMfDmwtYmG22K_QSd87A/edit?utm_content=DAGiYH4NiO4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
+# 8. Contribution Report
+> [!NOTE]  
+> All the members of the group were working together in the development of all artifacts. Some of them were focused on a specific artifact, but everyone had a contribution in each artifact.
+
+## David Rojas' Contributions: 
+
+- 
+
+## Daniel Diaz's Contributions:
+
+- 
+
+## Sara Cárdenas' Contributions:
+
+- 
+
+## Elkin Cuello's Contributions:
+
+- 
+
+## Wilmer Arévalo's contributions:
+
+- 
+
+## Carlos Díaz's contributions:
+
+- 
