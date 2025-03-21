@@ -157,6 +157,46 @@ graph TD
 
 ## Flutter
 
+### a. Architecture pattern: MVVM Pattern (Model-View-ViewModel)
+
+This diagram how data flows using the MVVM pattern. This diagram was adapted considering the book and the [Guides of Flutter Architecture](https://docs.flutter.dev/app-architecture/guide)
+
+![MVVM](https://github.com/user-attachments/assets/5fe154a7-7195-4d5f-8d7b-4c0239c7e768)
+
+#### Rationale
+
+This pattern is convenient because it separates the UI logic from the business logic, making apps easier to scale, test, and maintain. The view (UI) is responsible for rendering widgets and handling user interactions, while the view-model manages the state and logic, transforming data from the model (repositories and services) into a format suitable for the UI. Repositories act as the source of truth, fetching and caching data, while services interact with external APIs or platforms. To implement this, we created Views (Flutter widgets), ViewModels (state management logic), and Models, ensuring that the ViewModels mediates between the View and the Model for clean, reusable code.
+
+### b. Architecture design: Clean Architecture
+
+All the following diagrams and informations are based on the following [Medium article](https://medium.com/@DrunknCode/clean-architecture-simplified-and-in-depth-guide-026333c54454)
+
+The following is a high-level diagram of the Clean Architecture software design philosophy that emphasizes separation of concerns, making code easier to understand, maintain, and test. 
+
+![image](https://github.com/user-attachments/assets/b66ff346-879e-498a-b6a9-abbd43b43d67)
+
+The following is a diagram of the layers that compose this philosophy and that can be directly implemented with Flutter
+
+![image](https://github.com/user-attachments/assets/adfc13b9-71f5-4a6f-9b1b-ec5296fc0c50)
+
+#### Rationale
+
+We selected to implement this philosophy because it is highly useful for our complex aplication. It promotes a clear separation of concerns, making software systems easier to understand, maintain, and scale. By isolating core business logic from external frameworks and UI, it ensures that changes in one layer (e.g., switching databases or updating the UI) do not ripple through the entire system. This independence enhances testability, flexibility, and long-term maintainability, making it ideal for complex applications that need to evolve over time.
+
+To implement Clean Architecture, the system is divided into distinct layers, each with specific responsibilities. We implemented the following layers:  
+
+- **Data Layer**: Handles data access and includes Data Sources (e.g., APIs, databases), Models (data structures), and Repositories (abstraction for data management).  
+- **Domain Layer**: Contains the core business logic, including Entities (business objects), Use Cases (application-specific rules), and Repository Interfaces (decoupling from data sources).  
+- **Presentation Layer**: Manages the user interface, comprising BLoCs (state and logic management), Pages (screens or views), Widgets (reusable UI components), and UI Controllers (for input handling).  
+
+### c. Design Patterns
+
+**Facade**
+
+**Repository**
+
+**State**
+
 # 4. List of implemented features (IF)
 
 # 7. Video
