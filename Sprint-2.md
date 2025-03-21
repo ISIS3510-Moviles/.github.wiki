@@ -24,6 +24,12 @@
 | 20 | Which in-app restaurant discovery method (e.g., search, recommendations, proximity) leads to the most reservations? | 2/3/4 | Assess user behavior with different discovery tools, as well as overall business impact on restaurant reservations. It is also useful to identify the relevance of the offered discovery functionalities in order to make changes that improve user experience. |
 | 21 | How do restaurant ratings correlate with waiting times during peak hours? | 2/3/4 | Helps improve user experience, assess the usefulness of waiting time functionalities according to the users, and provides data-driven insights for restaurant operations. |
 
+## IDs Implemented BQs
+
+**Kotlin:** 5, 1, 10
+
+**Flutter:** 6, 2, 3, (14)
+
 # 2. Analytics pipeline (AP)
 
 # 3. Architectural design (AD)
