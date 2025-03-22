@@ -32,7 +32,140 @@
 
 # 2. Analytics pipeline (AP)
 
-# 3. Architectural design (AD)
+
+
+# 3. General Architectural design (AD)
+
+[Diagrams Link](https://lucid.app/lucidchart/1cc946af-2d64-4458-b1b8-871201cacfcc/edit?viewport_loc=-1167%2C-119%2C3924%2C1476%2Czv.2EQKVmOOp&invitationId=inv_c9478924-b6c5-4897-94db-dbe35fd522f9)
+
+### Context diagram
+
+[Link](https://github.com/user-attachments/assets/7635033f-81d4-46d6-a612-157513746d93)
+
+![image](https://github.com/user-attachments/assets/7635033f-81d4-46d6-a612-157513746d93)
+
+#### Rationale
+
+This diagram is based on the Context canvas of the previous sprint. It represents the users, the clients (mobile and desktop apps), and the services (backend, analytics and persistence). We selected Nest.js for the previous experience of our members, its speed and ease of implementation, and its robustness. We also selected GCP services because of previous knowledge of all members, low costs, broad customization and the multiple integrated tools that Google Cloud provides. We also chose Firebase for its multiple services, in particular the analytic ones that integrate easily with the apps. Finally, we selected a NoSQL database to simplify operations, improve the connectivity with Firebase and reduce overhead.
+
+### Class - domain diagram
+
+[Link](https://github.com/user-attachments/assets/f6a6ac99-c028-40e3-afe2-c5f68172ce87)
+
+![image](https://github.com/user-attachments/assets/f6a6ac99-c028-40e3-afe2-c5f68172ce87)
+
+**Separation of the domain diagram** This is done to have an idea to form the components, used later.
+
+There are two components, the User (blue) and the Restaurant (orange), for the UI and backend
+
+[Link](https://github.com/user-attachments/assets/ffc50fa0-686d-4600-ad22-ac1de1fba4a3)
+
+![image](https://github.com/user-attachments/assets/ffc50fa0-686d-4600-ad22-ac1de1fba4a3)
+
+#### Rationale
+
+We favored the construction of diagrams around real-world objects that are mapped in the application and their relationships as seen from the users' perspective. First, we used the context diagram and the last sprint artifacts to ideate. Later, from the proposed point of view, a user has a role, makes part of an institution, has food schedules, has some dietary preferences or needs, and has some badges too. A user interacts with a restaurant through visits, comments about a food item, published alerts of a restaurant and reservations.
+
+On the other hand, a restaurant is recognized by some tags or value proposals; and has its own information, products, reviews, visits and alerts. Each product has some ingredients and/or discounts. Lastly, some the aforementioned real-life elements have an appearance and can be photographed, in order to differentiate and attract the public.
+
+It should be noted that in that abstraction process, elements such as abstract classes, inheritance, compositions, various roles for associations, among others, were used. 
+
+### Components diagram
+
+[Link](https://github.com/user-attachments/assets/28153c67-5baf-4278-a00e-45f3e9881c99)
+
+![image](https://github.com/user-attachments/assets/28153c67-5baf-4278-a00e-45f3e9881c99)
+
+#### Rationale
+
+We used the context and domain diagram to find segments that could be grouped together, to form cohesive and semantic components. We decided to go for two components, that represented the 'client' and the 'server' of the food business environment: Users and Restaurants. Later, we defined other ways to cluster components, by the way they operate or in which device they should be. By doing this, we can break down high level components as Firebase or Google Cloud in its services. Finally, we added components that specialize in additional services for the features (maps and authentication) or that provided an implementation of a pattern for both platforms (publisher-subscriber)
+
+### Deployment diagram
+
+[Link](https://github.com/user-attachments/assets/be6500cc-75a1-46be-bb9e-aa0551af16e3)
+
+![image](https://github.com/user-attachments/assets/be6500cc-75a1-46be-bb9e-aa0551af16e3)
+
+Finally, we used the components diagram as a base to arrange them in different 'client' and 'server' devices or machines. Some of them are on the cloud for scalability and ease of implementation. They interact by using multiple protocols in different layers, but we showed only the main protocol, that was a REST API in most of the cases. We decided to show two mobile clients in this diagram, one using the Flutter app and other using the Kotlin one. This was done for generalization purposes, and by the fact that a real user only should only have one version of the app.
+
+### Rationale behind the software tools
+
+The following tools were chosen based on their functionalities, adaptability, and ease of integration without leading to overly burdensome implementations for the purposes of the course and the app.
+
+The choice of Firebase Firestore is based on the need for a highly scalable and managed NoSQL database service, which also integrates natively with other services such as Firebase Analytics, Crashlytics, and Performance. By taking advantage of this integration, benefits are obtained in the automatic collection of usage metrics, error tracking, and performance measurements, without the need to maintain additional infrastructure. The use of NestJS for the backend responds to its modular architecture and its native support for TypeScript, which facilitates the organization and maintenance of the code, as well as communication with the Firebase database for CRUD operations. This combination of services allows the Android application to communicate with a reliable platform that simplifies administration and ensures efficiency in both reading/writing and capturing telemetry data.
+
+On the other hand, BigQuery is chosen to centralize and process large volumes of data from Firebase's analytical services, allowing for advanced queries and deep analysis of the information collected. This analytical layer is further enhanced by the Analytical Backend (or analysis logic), which integrates with BigQuery to generate aggregates and prepare data for the Analytical Dashboard. In this way, business teams or application managers can access processed and visualized information in near real time, enabling more agile, data-driven decision making. The architecture as a whole allows for seamless scaling as the user base grows and analysis requirements become more complex. Lastly, Looker was the preferred option for the dashboard, given the ease of integration with Google Cloud services and its compelling graphics, which are very suitable for our business questions.
+
+
+## 3.2. Architectural styles
+
+The following items were classified as styles in accordance with the [course book](https://se4ma.gitbook.io/book/chapter7/architects-golden-gun-styles-and-patterns) and its linked video [Types of Architectural Styles - Georgia Tech - Software Development Process](https://www.youtube.com/watch?v=JLbo9Lvvy5M)
+
+However, it was also found in different credible sources that pub-sub is also considered ab architectural pattern, so this model was added in two sections. [Geeks for geeks](https://www.geeksforgeeks.org/what-is-pub-sub/) [Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/patterns/publisher-subscriber) [Dev.to](https://dev.to/nilebits/design-pattern-publisher-subscriber-5136) [Baeldung](https://www.baeldung.com/cs/publisher-subscriber-model)
+
+### 3.2.1. Architectural styles
+
+#### Pipes-and-filter 
+
+It is from the data-flow family. This style is ideal for the analytics pipeline, so it is going to be used for the data extraction, transformation and presentation on dashboards. This is done with the objective of answering the business questions for the analytics persona in a graphic way.
+
+#### Client - server
+
+It is from the call-return family. This style is ideal for the backend engine, because it is going to manage the mobile and desktop clients' requests by exposing services and resources.
+
+#### REST (Representational State Transfer)
+
+It is from the event-based and call-return families. This style is ideal for the backend engine, because it is going to fulfil the mobile and desktop clients' requests. This will be done by exposing endpoints that make us of HTTP verbs.
+
+#### Publish-Subscribe
+
+It is from the event-based family. This style is suitable for dealing with real-time updates and notifications in CampusBites. Publishers (restaurants) generate events like schedule changes or new products, and Subscribers (users) react to events by displaying notifications or changing the UI. 
+
+### 3.2.2. Architectural patterns
+
+#### MVVM (Model-View-ViewModel)
+
+It corresponds with the multi-tier style and call-return family. The MVVM pattern is ideal for CampusBites app since it separates concerns into Model (business rules and data), View (UI), and ViewModel (middleman between Model and View). With this structure, there is support for a reactive UI, real-time updates, and easier testing. MVVM is especially suitable in Android app development since it is the one advised by Google, supported by APIs like LiveData and ViewModel.
+
+#### Publish-Subscribe pattern implemented with a message queue
+
+It is an asynchronous messaging pattern. This pattern is suitable for dealing with real-time updates and notifications in the app. Publishers (restaurants) generate events like schedule changes or new products and wrap them as messages, and Subscribers (users) react to events by displaying notifications. The pattern decouples the components, makes it more efficient, and is suitable for asynchronous communication, so it scales well with heavy event loads. 
+
+
+## 3.3. Design patterns for each platform
+
+We used as reference [Refactoring Guru - Design patterns](https://refactoring.guru/design-patterns)
+
+For the repository pattern, we used [Geeks for geeks](https://www.geeksforgeeks.org/repository-design-pattern/) and a [DhiWise article](https://www.dhiwise.com/post/the-complete-guide-to-the-repository-pattern-in-flutter)
+
+### Flutter
+
+- **Facade:** It is is a structural pattern that provides a simplified interface to a library, a framework or any other complex set of classes. In CampusBites, the Facade pattern is useful to simplify working with third-party APIs like Google Maps. Instead of dealing with the intricacies of the APIs themselves, we use a Facade to provide a simple and uniform interface. For example, when retrieving nearby restaurants or displaying their locations, the Facade takes care of all the heavy lifting so that the code is more manageable and less prone to bugs. If the API should ever change, we simply need to update the Facade with little disruption to the rest of the application.
+
+- **Repository:** It is a structural pattern that abstracts data access, providing a centralized way to manage data operations. By separating the data layer from business logic, it favors code maintainability, testability, flexibility and separation of concerns. This facilitates working with various data sources in the application. This pattern requires three components: the model, a repository class that serves as an intermediary, and the data provider. It is worth noting that this pattern should be used exclusively for operations related to persistence. 
+
+- **State:** It is a behavioral pattern that lets an object alter its behavior when its internal state changes, so it appears as if the object changed its class. The State pattern is essential in handling the lifecycles of reservations in CampusBites. Reservations can be in states like pending, confirmed, or canceled, and the State pattern packages up the behavior for each state. This allows easy management of transitions, such as when a user confirms or cancels the reservation, and enables the app to react appropriately. For example, confirmation of a reservation can trigger notifications and live updates to restaurant availability. This ensures the code is scalable and neat as we add more features.
+
+### Kotlin
+
+- **Strategy:** It is a behavioral pattern that defines a family of algorithms, puts each of them into a separate class and makes their objects interchangeable. In CampusBites, the Strategy pattern is used to dynamically choose the best restaurant recommendation algorithm. Different strategies, such as sorting by distance, cuisine type, or user ratings, are encapsulated in separate classes. This allows the application to switch between recommendation algorithms effortlessly based on user preferences. If the recommendation logic ever needs to change, you only have to update or add the relevant strategy, ensuring minimal disruption to the rest of the system.
+
+- **Decorator:** It is a structural pattern that attaches new behaviors to objects by placing these objects inside special wrapper objects that contain the behaviors. The Decorator pattern in CampusBites enhances menu items by adding extra features like promotions, discounts, or seasonal specialties. Instead of modifying the core menu item class, decorators wrap around these objects, enriching them with additional behaviors or attributes. This modular approach keeps the base code intact while allowing for flexible enhancements, making it easier to introduce new features without a major refactor.
+
+- **Command:** It is a behavioral pattern that turns a request into a stand-alone object that contains all information about the request. CampusBites leverages the Command pattern to encapsulate user actions such as placing an order, canceling a reservation, or modifying a booking. Each action is represented as a command object that contains all the necessary data to perform the operation. This design simplifies the management of user interactions by enabling features like action history, undo/redo functionality, and centralized command processing, ultimately resulting in a more modular and maintainable codebase.
+
+## 3.4. Tactics
+
+- **Caching:** It is the process of storing copies of files in a cache, or temporary storage location, so that they can be accessed more quickly. The rationale behind this is that caching is a powerful technique for solving some scalability and performance issues. 
+
+- **Remove unused resources:** This data and resourses removal tactic is vital for achieving adequate performance. The rationale behind this tactic is that this good practice is is one of the must-do micro-optimizations for mobile apps.
+
+- **Component-based architecture**: The selected development platforms encourage breaking the UI into reusable, self-contained components (called widgets in the case of Flutter), and we followed this good practice. These building blocks can be composed to create more complex UIs. This tactic promotes modularity and separation of concerns. For these reasons, it benefits maintainability, reusability and composability quality attributes.
+
+- **Color Contrast and Visual Design:** We designed the mockups thinking about ensuring sufficient color contrast between text and background to make content readable for users with low vision. In addition, we avoided relying solely on color to convey information, so we used text labels and icons in addition to color. These tactics are useful for improving accessibility
+
+
+# 4. Architectural design (AD) for each platform
 
 ---
 
@@ -215,13 +348,13 @@ The following diagram show a high-level implementation of the State design patte
 
 The rationale is found in a previous Flutter section
 
-# 4. List of implemented features (IF)
+# 5. List of implemented features (IF)
 
-# 7. Video
+# 6. Video
 [Link mp4]()
 [Link canva](https://www.canva.com/design/DAGiYH4NiO4/50SMfDmwtYmG22K_QSd87A/edit?utm_content=DAGiYH4NiO4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-# 8. Contribution Report
+# 7. Contribution Report
 > [!NOTE]  
 > All the members of the group were working together in the development of all artifacts. Some of them were focused on a specific artifact, but everyone had a contribution in each artifact.
 
