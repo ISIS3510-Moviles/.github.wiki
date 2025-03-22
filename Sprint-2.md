@@ -32,6 +32,7 @@
 
 # 2. Analytics pipeline (AP)
 
+![Analytics pipeline](https://github.com/user-attachments/assets/4f51d9e7-8411-42ed-b4a8-7f0d9c10d493)
 
 
 # 3. General Architectural design (AD)
