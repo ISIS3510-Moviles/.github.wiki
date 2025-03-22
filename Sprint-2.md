@@ -191,11 +191,29 @@ To implement Clean Architecture, the system is divided into distinct layers, eac
 
 ### c. Design Patterns
 
-**Facade**
+#### Facade
 
-**Repository**
+The following diagram show a high-level implementation of the Facade design pattern
 
-**State**
+![img](https://github.com/user-attachments/assets/d1c5ec89-9bdf-432b-8c9b-93ded2ff9383)
+
+The rationale is found in a previous Flutter section
+
+#### Repository
+
+The following diagram show a high-level implementation of the Repository design pattern in Android. This image is from a [Medium Article](https://proandroiddev.com/the-real-repository-pattern-in-android-efba8662b754)
+
+![image](https://github.com/user-attachments/assets/9d684e4f-a6f3-4064-961a-cac632a29946)
+
+In particular, this pattern uses business logic components, repositories, data sources and data mappers, with a communication with domain models and DTOs. The full rationale is found in a previous Flutter section.
+
+#### State
+
+The following diagram show a high-level implementation of the State design pattern
+
+![img](https://github.com/user-attachments/assets/54a2d80e-98d8-4dfd-a16d-3adb3c73e746)
+
+The rationale is found in a previous Flutter section
 
 # 4. List of implemented features (IF)
 
