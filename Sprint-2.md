@@ -563,7 +563,35 @@ f. External services (One functionality different form authentication should be 
 
 ## Wilmer Arévalo's contributions:
 
-- 
+- Build code templates for the Flutter Screens
+
+- Create the Flutter project and implement the global configuration such as Color Palette, Typography, and Clean Architecture Structure
+
+- Create the initial screen of the Flutter App, implementing the Routing Configuration and initial structure
+
+- Connect the Google Maps API, and set it up available for Android, iOS, and Web devices
+
+- Approve first and suggest changes about the UI/UX propositions of MS6 and MS7
+
+- Do the Dependencies section of the app report
+
+- Implement the template for Tab views in Flutter in the detail of a restaurant
+
+- Implement the Flutter's AppBar and the correct Scroll behavior
+
+- Implement one Flutter view related with restaurants (Home Screen)
+
+- Implement two Flutter views related with restaurant attributes (description restaurant tab, arrive restaurant tab)
+
+- Implement one Flutter views related with filters (Drawer of filters for restaurants in the Home Screen)
+
+- Connect the Flutter application with Firebase for Google Authentication
+
+- Refine and apply concepts to the prototype with Daniel Diaz
+
+- Implement the Repository pattern to decoupling responsibilities between logic layer and datasource layer
+
+- Record ethics video
 
 ## Carlos Díaz's contributions:
 
