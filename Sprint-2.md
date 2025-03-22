@@ -449,6 +449,10 @@ f. External services (One functionality different form authentication should be 
 
 - Refine and apply concepts to the prototype with Sara Cárdenas
 
+- Implement the Facade pattern to simplify the Authentication logic
+
+- Record ethics video
+
 ## Sara Cárdenas' Contributions:
 
 - Define and refine important aspects of the UI/UX design (color palette, rationales, fonts, icons and images and navigational patterns)
