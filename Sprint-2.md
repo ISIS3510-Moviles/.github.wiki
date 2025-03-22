@@ -35,9 +35,9 @@
 ![Analytics pipeline](https://github.com/user-attachments/assets/4f51d9e7-8411-42ed-b4a8-7f0d9c10d493)
 
 
-## Analytics Pipeline Description for CampisBites
+## Analytics Pipeline Description for CampusBites
 
-### **1. Data Source: CampisBites App**
+### **1. Data Source: CampusBites App**
 - The primary source of user interaction data.
 - Captures key user actions, app performance metrics, errors, and behavioral patterns through custom events.
 - Utilizes Firebase SDKs to transmit data in real-time to the cloud.
@@ -73,7 +73,7 @@
 ### **Component Interactions**
 
 #### **App → Firebase**
-- The CampisBites app integrates Firebase SDKs to send event data in real-time.
+- The CampusBites app integrates Firebase SDKs to send event data in real-time.
 - Events are automatically labeled and categorized.
 - Firebase processes incoming events, enriching them with metadata and contextual information.
 
@@ -87,6 +87,13 @@
 - Queries are executed directly within BigQuery, leveraging its robust processing power.
 - Looker’s data modeling layer transforms raw tables into user-friendly structures tailored for business analysis.
 
+---
+
+## Rationale for CampusBites Analytics Pipeline Design
+
+The CampusBites analytics pipeline leverages Firebase as the data collection layer due to its mobile-first approach, minimal implementation overhead, and unified platform for analytics, crash reporting, and performance monitoring. This feeds into BigQuery, selected for its seamless Firebase integration, scalability, and powerful SQL-based analysis capabilities that balance cost efficiency with processing power for growing datasets.
+
+The pipeline culminates with Looker for visualization, chosen for its direct BigQuery connection that maintains data freshness, self-service analytics capabilities for non-technical stakeholders, and enterprise-grade security features. This three-tier architecture minimizes data latency through direct connections between components, reduces engineering burden by utilizing managed services, and provides a future-proof foundation that can scale independently as CampusBites grows while maintaining compliance and data lineage requirements.
 
 # 3. General Architectural design (AD)
 
