@@ -351,7 +351,52 @@ The rationale is found in a previous Flutter section
 
 # 5. List of implemented features (IF)
 
-# 6. Video
+[Link prototype](https://www.figma.com/design/CCEovG9sfTX0uWewEOfsPA/ISIS3510-Gastronomic-Offer?node-id=219-1050&t=m9LG1zVqNEN2Gm93-1)
+
+**List of Special features**
+
+a. Sensor
+
+b. Answers type 2 questions
+
+c. Context aware
+
+d. Smart features
+
+e. Authentication
+
+f. External services (One functionality different form authentication should be connected to the backend)
+
+**Features**
+
+| ID  | Feature                                             | Special feature                                      |
+|-----|-----------------------------------------------------|------------------------------------------------------|
+| 01  | Log in with Google                                  | Authentication                                       |
+| 02  | View User Profile                                   |                                                      |
+| 03  | Edit User Profile                                   |                                                      |
+| 04  | View saved restaurants                              |                                                      |
+| 05  | View the detail of a food product                  | Smart feature - Dynamic Dietary Alerts - Optional    |
+| 06  | View home page (search bar, food categories, restaurant recommendations) | Smart feature - Personalized recommendations |
+| 07  | Seach food items                                    |                                                      |
+| 08  | Search restaurants                                  |                                                      |
+| 09  | Apply filters (food and preferences)                |                                                      |
+| 10  | View the food items of a category                  |                                                      |
+| 11  | View the restaurants of a category                 |                                                      |
+| 12  | View the general information of a restaurant       | Smart feature - Predictive Wait Times - Optional     |
+| 13  | View the food items of a restaurant                |                                                      |
+| 14  | Book a restaurant's table or spot                  |                                                      |
+| 15  | View the restaurant's location with Google Maps and route indications | External services - Google Maps                    |
+| 16  | View the reviews of a restaurant                   |                                                      |
+| 17  | Write / Reply to a review                          |                                                      |
+| 18  | View the alerts of saved restaurants               |                                                      |
+| 19  | View and vote an alter of a saved restaurant       |                                                      |
+| 20  | Report a review                                     |                                                      |
+| 21  | Receive notifications                              | Answers type 2 questions<br>Context aware - Contextual Notifications |
+| 22  | Adapt navigation feature                           | Sensors<br>Context aware - Adaptive Navigation - Optional |
+| 23  | Adapt screen brightess                             | Sensors<br>Context aware - Adaptive Screen Brightness - Optional |
+
+# 6. Ethics Video
+
 [Link mp4]()
 [Link canva](https://www.canva.com/design/DAGiYH4NiO4/50SMfDmwtYmG22K_QSd87A/edit?utm_content=DAGiYH4NiO4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
