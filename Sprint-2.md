@@ -249,7 +249,23 @@ The rationale is found in a previous Flutter section
 
 ## Daniel Diaz's Contributions:
 
--
+- Build code templates for the backend and Flutter repositories
+
+- Implement entities, controllers and services in Nest.js backend with SQLite temporarily
+
+- Refine and apply concepts to the prototype with Sara Cárdenas
+
+- Approve first and suggest changes about the UI/UX propositions of MS6 and MS7
+
+- Do the Architecture section of the app report
+
+- Implement two Flutter views related with users (authentication screen, user screen)
+
+- Implement two Flutter views related with food and restaurants (general restaurant tab, general food tab)
+
+- Implement one Flutter views related with reservations (list of reservations screen)
+
+- Connect the Flutter application with Firebase for Google Authentication
 
 - Refine and apply concepts to the prototype with Sara Cárdenas
 
