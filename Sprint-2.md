@@ -568,3 +568,7 @@ f. External services (One functionality different form authentication should be 
 ## Carlos Díaz's contributions:
 
 - 
+
+# Video
+[Canva](https://www.canva.com/design/DAGiYH4NiO4/50SMfDmwtYmG22K_QSd87A/edit?utm_content=DAGiYH4NiO4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[Github](https://github.com/ISIS3510-Moviles/.github/blob/main/S2/Ethical%20reflection%20-%20Sprint%202.mp4)
