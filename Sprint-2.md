@@ -26,9 +26,9 @@
 
 ## IDs Implemented BQs
 
-**Kotlin:** 5, 1, 10
+**Kotlin:** 6, 2, 3
 
-**Flutter:** 2, 3, 11
+**Flutter:** 5, 1, 11
 
 # 2. Analytics pipeline (AP)
 
