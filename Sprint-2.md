@@ -35,6 +35,59 @@
 ![Analytics pipeline](https://github.com/user-attachments/assets/4f51d9e7-8411-42ed-b4a8-7f0d9c10d493)
 
 
+## Analytics Pipeline Description for CampisBites
+
+### **1. Data Source: CampisBites App**
+- The primary source of user interaction data.
+- Captures key user actions, app performance metrics, errors, and behavioral patterns through custom events.
+- Utilizes Firebase SDKs to transmit data in real-time to the cloud.
+
+---
+
+### **2. Data Collection: Firebase**
+- **Firebase Analytics**: Tracks standard events such as installations, sessions, and user interactions, along with custom-defined events.
+- **Firebase Crashlytics**: Records detailed crash reports, including stack traces and contextual information.
+- **Firebase Performance Monitoring**: Measures performance-related metrics like loading times and resource usage.
+- Aggregates and prepares the collected data for export to downstream systems.
+
+---
+
+### **3. Data Storage: BigQuery**
+- Automatically imports data exported from Firebase.
+- Stores structured data in optimized tables for analytical querying.
+- Enables execution of complex SQL queries for in-depth analysis.
+- Transforms raw data into meaningful business models.
+- Acts as a centralized repository for feeding visualization tools.
+
+---
+
+### **4. Data Visualization: Looker**
+- Connects directly to BigQuery to access processed and transformed data.
+- Empowers users to create interactive dashboards and custom visualizations.
+- Facilitates the definition and tracking of KPIs and business metrics.
+- Provides collaboration tools to share insights across teams.
+- Supports the configuration of alerts based on critical metric thresholds.
+
+---
+
+### **Component Interactions**
+
+#### **App → Firebase**
+- The CampisBites app integrates Firebase SDKs to send event data in real-time.
+- Events are automatically labeled and categorized.
+- Firebase processes incoming events, enriching them with metadata and contextual information.
+
+#### **Firebase → BigQuery**
+- Firebase configures automated daily exports to BigQuery.
+- Data is organized into specific tables based on type (e.g., analytics, crash reports, performance metrics).
+- Ensures the integrity and traceability of the original data throughout the transfer process.
+
+#### **BigQuery → Looker**
+- Looker connects to BigQuery using native integration capabilities.
+- Queries are executed directly within BigQuery, leveraging its robust processing power.
+- Looker’s data modeling layer transforms raw tables into user-friendly structures tailored for business analysis.
+
+
 # 3. General Architectural design (AD)
 
 [Diagrams Link](https://lucid.app/lucidchart/1cc946af-2d64-4458-b1b8-871201cacfcc/edit?viewport_loc=-1167%2C-119%2C3924%2C1476%2Czv.2EQKVmOOp&invitationId=inv_c9478924-b6c5-4897-94db-dbe35fd522f9)
