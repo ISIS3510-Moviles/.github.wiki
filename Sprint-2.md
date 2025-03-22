@@ -28,7 +28,7 @@
 
 **Kotlin:** 5, 1, 10
 
-**Flutter:** 6, 2, 3, (14)
+**Flutter:** 2, 3, 11
 
 # 2. Analytics pipeline (AP)
 
