@@ -595,4 +595,27 @@ f. External services (One functionality different form authentication should be 
 
 ## Carlos Díaz's contributions:
 
-- 
+- Implement Facade Pattern
+
+- Record my speech for the ethics video
+
+- Implement BQ question functionality (Related to crashes)
+
+- Implement user synchronization with the app
+
+- Implement map feature in the app
+
+- Implement context aware feature (get distance between the user and a restaurant)
+
+- Implement Restaurant Detail Screen
+
+- Implement Search Screen for products and restaurants
+
+- Switch the backend to Firebase and implement authentication
+
+- Import some logos for the app
+
+- Deploy the backend in gcp
+
+- Make the backend service, certified in a public domain (https://mobiledev.chickenkiller.com)
+
