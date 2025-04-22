@@ -10,4 +10,4 @@ Welcome to the Team 35 wiki!
 - [MS6](https://github.com/ISIS3510-Moviles/.github/wiki/MS6)
 - [MS7](https://github.com/ISIS3510-Moviles/.github/wiki/MS7)
 
-## [Sprint 3]()
+## [Sprint 3](https://github.com/ISIS3510-Moviles/.github/wiki/Sprint-3)
