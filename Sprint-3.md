@@ -1,4 +1,4 @@
-# Eventual Connectivity Scenarios Descriptions
+# Sprint 3
 
 ## 1. Implemented Features (IF)
 
