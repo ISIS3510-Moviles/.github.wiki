@@ -1,7 +1,5 @@
 # Eventual Connectivity Scenarios Descriptions
 
-# Functionalities List
-
 ## 1. Implemented Features (IF)
 
 
@@ -10,20 +8,50 @@
 
 
 
-## 3. Eventual Connectivity Strategies
+## 3. Eventual Connectivity strategies
+
+### 3.1. Design
+
+
+
+### 3.2. Implementation
+
+#### 3.2.1. Flutter
+
+
+
+#### 3.2.2. Kotlin
 
 
 
 
-## 4. Multi-threading / Concurrency Strategies
+## 4. Multi-threading / Concurrency strategies
+
+### 4.1. Flutter
 
 
 
-## 5. Local Storage Strategies
+### 4.2. Kotlin
 
 
 
-## 6. Caching Strategies
+## 5. Local Storage strategies
+
+### 4.1. Flutter
+
+
+
+### 4.2. Kotlin
+
+
+
+## 6. Caching strategies
+
+### 4.1. Flutter
+
+
+
+### 4.2. Kotlin
 
 
 
@@ -35,7 +63,9 @@
 
 ## 8. Invitation to the app
 
+Firebase APK for Flutter [EMPTY LINK]()
 
+Firebase APK for Kotlin [EMPTY LINK]()
 
 ## 9. Contribution Report
 
