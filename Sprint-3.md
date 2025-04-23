@@ -1,8 +1,8 @@
 # Sprint 3
 
-## 1. Implemented Features (IF)
+# 1. Implemented Features (IF)
 
-### 1.1. List of Special features
+## 1.1. List of Special features
 
 a. Sensors
 
@@ -16,7 +16,7 @@ e. Authentication
 
 f. External services
 
-### 1.2. Features
+## 1.2. Features
 
 | ID | Feature | Special feature |
 |---|---|---|
@@ -42,7 +42,7 @@ f. External services
 | 20 | Report a review |  |
 | 21 | Receive notifications | Answers type 2 questions - BQ 7<br>Context aware - Contextual Notifications |
 
-## 2. Business questions (BQs)
+# 2. Business questions (BQs)
 
 | #  | Question | Type | Justification | When it was implemented? | Who implemented it? |
 |----|----------|------|--------------|---------------------------|---------------------|
@@ -69,66 +69,155 @@ f. External services
 | 21 | How do restaurant ratings correlate with waiting times during peak hours? | 2/3/4 | Helps improve user experience, assess the usefulness of waiting time functionalities according to the users, and provides data-driven insights for restaurant operations. |  |  |
 | 22 | How far away are the restaurants of the user's area? | 2 | Helps improve user experience, because the app can prioritize the restaurants that are closer and that are highly recommendable to the user, so it helps the user deciding. It is also useful for having filter such as 'Near to you' | Sprint 2 | Carlos Díaz and Sara Cárdenas |
 
-## 3. Eventual Connectivity strategies
+# 3. Eventual Connectivity strategies
 
-### 3.1. Design
+## 3.1. Design
 
+### 3.1.1. Strategies 
 
+#### Data caching + retrieving 
 
-### 3.2. Implementation
+* **Offline first:** content is queried first locally, and then from internet if not available local
 
-#### 3.2.1. Flutter
+#### Specific Data caching + retrieving strategies
 
+* **Cache, falling back to network:** The app always retrieves data from cache/local storage, but if there is a miss, then it asks for the data to the backend services. 
 
+* **Generic fallback:** If the app fails to serve something from the cache and/or network it provides a generic fallback according to the type of content (image, text, functional widget, among others)
 
-#### 3.2.2. Kotlin
+#### Data fetching 
 
+* **Pull (on user demand):** the data is retrieved from the network with a user command.
 
+* _**At launch time (background fetch):** the data is updated by using a background worker._
 
+### 3.1.2. Scenarios
 
-## 4. Multi-threading / Concurrency strategies
+There is a scenario for each single point of failure (SPoF)
 
-### 4.1. Flutter
+| ID | 1 |
+|---|---|
+| **Title** |  |
+| **Event description** |  |
+| **System response** |  |
+| **Possible antipatterns** |  |
+| **Caching and retrieving strategy** |  |
+| **Storage type** |  |
+| **Stored data type** |  |
 
-
-
-### 4.2. Kotlin
-
-
-
-## 5. Local Storage strategies
-
-### 4.1. Flutter
-
-
-
-### 4.2. Kotlin
-
-
-
-## 6. Caching strategies
-
-### 4.1. Flutter
+### 3.1.3. Eventual connectivity diagrams
 
 
 
-### 4.2. Kotlin
+
+## 3.2. Implementation
+
+### 3.2.1. Flutter
+
+**Check network connection:** connectivity package
+
+### 3.2.2. Kotlin
 
 
 
-## 7. Ethics Video
+
+# 4. Multi-threading / Concurrency strategies
+
+## 4.1. Flutter
+
+
+
+## 4.2. Kotlin
+
+
+
+# 5. Local Storage strategies
+
+## 4.1. Strategies
+
+### 4.1.1. Flutter
+
+| What is saved? | Why is it saved? | Where is it saved? |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+### 4.1.2. Kotlin
+
+| What is saved? | Why is it saved? | Where is it saved? |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+## 4.2. Implementation
+
+### 4.2.1. Flutter
+
+
+
+### 4.2.2. Kotlin
+
+
+
+# 6. Caching strategies
+
+## 6.1. Strategies
+
+### 6.1.1. Flutter
+
+#### Type of cache
+
+* **Temporal:** 
+
+* **Permanent:** 
+
+#### Data structures and their data types
+
+
+
+### 6.1.2. Kotlin
+
+
+
+## 6.2. Implementation
+
+### 6.2.1. Flutter
+
+* **Offline caching (Cache Manager):** flutter_cache_manager
+
+* **Image offline caching:** cached_network_image package
+
+* **Shared preferences:** shared_preferences package
+
+### 6.2.2. Kotlin
+
+
+
+# 7. Ethics Video
 
 [Link video]()
 
 [Link Canvas]()
 
-## 8. Invitation to the app
+# 8. Invitation to the app
 
 Firebase APK for Flutter [EMPTY LINK]()
 
 Firebase APK for Kotlin [EMPTY LINK]()
 
-## 9. Contribution Report
+# 9. Contribution Report
 
 > [!NOTE]  
 > All the members of the group were working together in the development of all artifacts. Some of them were focused on a specific artifact, but everyone had a contribution in each artifact.
