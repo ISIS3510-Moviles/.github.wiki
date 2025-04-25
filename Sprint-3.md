@@ -95,7 +95,17 @@ f. External services
 
 There is a scenario for each single point of failure (SPoF)
 
-| ID | 1 |
+| ID | 01 |
+|---|---|
+| **Title** | Login |
+| **Event description** |  |
+| **System response** |  |
+| **Possible antipatterns** |  |
+| **Caching and retrieving strategy** |  |
+| **Storage type** |  |
+| **Stored data type** |  
+
+| ID | 02 |
 |---|---|
 | **Title** |  |
 | **Event description** |  |
@@ -103,7 +113,58 @@ There is a scenario for each single point of failure (SPoF)
 | **Possible antipatterns** |  |
 | **Caching and retrieving strategy** |  |
 | **Storage type** |  |
+| **Stored data type** |  
+
+| ID | 03 |
+|---|---|
+| **Title** | Create a reservation |
+| **Event description** | The user does not have internet, and tries to reserve a table in a restaurant |
+| **System response** | If the reservation is within the next 6 hours, the reservation is not done and a friendly message is shown to the user about the impossibility to reserve so at such a close time without internet.<br> Otherwise, the reservation is persisted and enqueued locally, so when the connection arrives, the system checks if the reservation is still available (nobody else has taken it). If it is still available, the reservation is done successfully. If not, the system notifies the user about the inability to reserve for that time, inviting to reserve another at another time.   |
+| **Possible antipatterns** |  |
+| **Caching and retrieving strategy** |  |
+| **Storage type** |  |
 | **Stored data type** |  |
+
+| ID | 01 |
+|---|---|
+| **Title** |  |
+| **Event description** |  |
+| **System response** |  |
+| **Possible antipatterns** |  |
+| **Caching and retrieving strategy** |  |
+| **Storage type** |  |
+| **Stored data type** |  
+
+| ID | 01 |
+|---|---|
+| **Title** |  |
+| **Event description** |  |
+| **System response** |  |
+| **Possible antipatterns** |  |
+| **Caching and retrieving strategy** |  |
+| **Storage type** |  |
+| **Stored data type** |  
+
+| ID | 01 |
+|---|---|
+| **Title** |  |
+| **Event description** |  |
+| **System response** |  |
+| **Possible antipatterns** |  |
+| **Caching and retrieving strategy** |  |
+| **Storage type** |  |
+| **Stored data type** |  
+
+| ID | 01 |
+|---|---|
+| **Title** |  |
+| **Event description** |  |
+| **System response** |  |
+| **Possible antipatterns** |  |
+| **Caching and retrieving strategy** |  |
+| **Storage type** |  |
+| **Stored data type** |  
+
 
 ### 3.1.3. Eventual connectivity diagrams
 
