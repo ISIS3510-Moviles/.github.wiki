@@ -6,7 +6,7 @@
 | 2  | What is the average load time of the restaurant details screen? | 1 | Measuring response time allows for backend optimizations, ensuring search filters function smoothly. |
 | 3  | How frequently does the app experience crashes when users navigate through restaurant listings? | 1 | Identifies performance issues to improve system stability and user satisfaction. |
 | 4  | What percentage of restaurant images fail to load properly within the app? | 1 | While primarily a performance issue, image loading also affects user experience and data-driven content display. |
-| 5  | How much time on average do users stay in the recommendations section (main screen)? | 2 | Measures user engagement and interaction with the recommendation feature, allowing optimizations for better usability. |
+| 5  | How much time on average do users stay in the recommendations section (main screen)? | 3 | Measures user engagement and interaction with the recommendation feature, allowing optimizations for better usability. |
 | 6  | How often do users check restaurant reviews before making a dining decision? | 2 | Analyzes user behavior to determine the influence of reviews on restaurant selection. This question is also related with the recommendations or default sorts by relevance of the reviews. |
 | 7  | What is the average daily reservation cancellation rate? | 3/4 | This metric is highly useful for understanding user behavior and identifying potential issues. A high cancellation rate could indicate problems with the booking process, service quality, pricing, or external factors. Tracking this allows for targeted improvements and resource allocation. Can also be helpful for creating new features such as cancelling a reservation in just one click|
 | 8  | What is the abandonment rate of a restaurant's details screen after applying search filters? | 2/3 | Evaluates user behavior and identifies potential usability issues, such as ineffective filtering or poor restaurant descriptions. |
@@ -23,6 +23,7 @@
 | 19 | What types of cuisine receive the highest ratings from users? | 4/2 | Identifies demand trends to improve food variety and vendor offerings. The ratings are correlated with user satisfaction, and these cuisines can be recommended in a higher degree to improve user experience. |
 | 20 | Which in-app restaurant discovery method (e.g., search, recommendations, proximity) leads to the most reservations? | 2/3/4 | Assess user behavior with different discovery tools, as well as overall business impact on restaurant reservations. It is also useful to identify the relevance of the offered discovery functionalities in order to make changes that improve user experience. |
 | 21 | How do restaurant ratings correlate with waiting times during peak hours? | 2/3/4 | Helps improve user experience, assess the usefulness of waiting time functionalities according to the users, and provides data-driven insights for restaurant operations. |
+| 22 | How far away are the restaurants of the user's area? | 2 | Helps improve user experience, because the app can prioritize the restaurants that are closer and that are highly recommendable to the user, so it helps the user deciding. It is also useful for having filter such as 'Near to you' |
 
 ## IDs Implemented BQs
 
