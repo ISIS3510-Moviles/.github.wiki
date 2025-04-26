@@ -239,16 +239,15 @@ Dispatchers control which thread a coroutine runs on:
 
 - **Dispatchers.Main**:  
   Used to interact with the UI (updating `StateFlow` in the ViewModel, launching UI-related coroutines).  
-  Usage example: `withContext(Dispatchers.Main)` to switch to the main thread.
+  Usage example in the application code: `withContext(Dispatchers.Main)` to switch to the main thread.
 
 - **Dispatchers.IO**:  
   Used for blocking I/O operations (API calls with Retrofit, accessing DataStore, database operations).  
   It is the default dispatcher for `repositoryScope`.  
-  Usage example: `launch(Dispatchers.IO)` or `withContext(Dispatchers.IO)`.
+  Usage example in the application code: `launch(Dispatchers.IO)` or `withContext(Dispatchers.IO)`.
 
 - **Dispatchers.Default**:  
   Used for CPU-intensive tasks (filtering, mapping, sorting large lists).  
-  Usage example: `CoroutineScope(Dispatchers.Default)` for application-level scopes.
 
 ### Coroutine Scopes
 Scopes define the lifecycle of coroutines:
