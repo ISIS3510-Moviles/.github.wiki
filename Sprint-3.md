@@ -291,9 +291,29 @@ Firebase APK for Kotlin [EMPTY LINK]()
 
 ## Daniel Diaz's Contributions:
 
-- a
+- Write about Caching and Multi-threading for the App report
+
+- Do some code fixes, creates and improvements (extended backend endpoints, Flutter features)
+
+- Extend completely queries, GET, POST and PUT backend connections for Flutter
+
+- Implement search bar and filters
+
+- Implement Eventual connectivity Strategy (Futures with try catch)
+
+- Implement reservation creation and queue for notifications with Hive
+
+- Implement LRU cache
+
+- Implement permanent login with local storage and log-out feature
+
+- Implement business question #10
+
+- Plan and distribute Flutter strategies
 
 - Record ethics video
+
+- Write my contribution report
 
 ## Sara Cárdenas' Contributions:
 
