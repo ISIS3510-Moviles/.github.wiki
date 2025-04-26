@@ -523,6 +523,18 @@ Firebase APK for Kotlin [EMPTY LINK]()
 
 ## Carlos Díaz's contributions:
 
-- a
+- Extend backend endpoints
+
+- Implement multithreading strategy
+
+- Implement caching strategy for alerts
+
+- Implement local storage strategy in homepage
+
+- Force login to use the app
+
+- Implement BQ question functionality
+
+- Implement eventual connectivity in some screens
 
 - Record ethics video
