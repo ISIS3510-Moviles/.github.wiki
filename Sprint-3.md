@@ -400,7 +400,13 @@ Offline synchronization is handled by observing network status and coordinating 
 
 ### 4.2.1. Flutter
 
+The following tools will be explained in the next section, but were used in almost all views and pages.
 
+* **Image offline caching:** cached_network_image package
+
+* **Shared preferences:** shared_preferences package. 
+
+* **Databases and data structures:** lru_cache, isar and hive packages
 
 ### 4.2.2. Kotlin
 
