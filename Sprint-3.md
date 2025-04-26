@@ -474,7 +474,7 @@ Offline synchronization is handled by observing network status and coordinating 
 | Pending cancel reservation operations     | To persist pending reservation cancellation operations to retry them later if the app is offline. | Room database (pending_cancel_reservation_ops table) |
 | User session data (UserDomain)            | To persist the currently logged-in user info (such as ID, email) for authentication/session management without re-login. | DataStore (user_session)                       |
 | Cached home screen data (future extension)| (Planned) To store UI-related cached data to improve home screen loading performance.             | DataStore (home_data_cache)                    |
-| Last draft alert created timestamp        | Implicitly stored via createdAt field to sort and retrieve recent drafts.                        | Room database (draft_alerts table)             |
+| Last draft alert created timestamp        | Implicitly stored via createdAt field to sort and retrieve recent drafts.                        | RealmDB (draft_alerts table)             |
 | Reservation completion or cancellation status | To track whether a reservation has been completed or cancelled without requiring server calls every time. | Room database (reservations table)             |
 | Local error handling for session loading  | To prevent app crashes or bugs if user data is corrupted or unreadable.                          | DataStore error fallback to emptyPreferences    |
 
