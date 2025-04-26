@@ -345,9 +345,25 @@ Firebase APK for Kotlin [EMPTY LINK]()
 
 ## Wilmer Arévalo's contributions:
 
-- a
+- ⁠Write about Memory management for the App report
+
+- ⁠Enhance and fix various Flutter features
+
+- Do some code fixes related to iOS integration
+
+- ⁠Implement cache for images
+
+- Implement Eventual connectivity Strategy (Futures with try catch)
+
+- Implement Isar database for main screen, recommendations and tags
+
+- Enhance reservations screen by organizing by date with Hive
+
+- Implement business question #14
 
 - Record ethics video
+
+- Write my contribution report
 
 ## Carlos Díaz's contributions:
 
