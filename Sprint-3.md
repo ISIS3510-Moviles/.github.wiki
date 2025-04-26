@@ -641,7 +641,11 @@ Firebase APK for Kotlin [EMPTY LINK]()
 
 - Implement BQ #12
 
+- Fixed dependency injection bugs
+
 - Write about Local Storage (Kotlin) in the wiki.
+
+- Explained Local Storage Implementation
 
 - Fix some UI errors and minor bugs
 
