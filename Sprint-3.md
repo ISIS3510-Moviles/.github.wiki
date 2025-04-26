@@ -652,7 +652,23 @@ Firebase APK for Kotlin [EMPTY LINK]()
 
 ## Elkin Cuello's Contributions:
 
-- a
+- Fix alerts screen and user profile screen bugs
+
+- Implement RealmDB local storage
+
+- Implement bussiness question # 17
+
+- Implement create reviews feature
+
+- Fix rating stars
+
+- Implement pull to refresh in alerts screen
+
+- Complete the analytical dashboard
+
+- Implement eventual conectivity in the creation of alerts
+
+- Implement notification system and conectivity monitor
 
 - Record ethics video
 
