@@ -278,7 +278,7 @@ This approach improves the robustness of the app, particularly in asynchronous o
 
 Using `async` and `await` enhances code readability and maintains a sequential flow of logic, which is easier to understand and maintain. It’s particularly useful for startup procedures and service initialization in the main function, where the execution order matters. In datasources, it allows asynchronous code to resemble synchronous logic, making it easier to implement and debug complex data flows.
 
-* **Stream:** There is a stream to vigilate the position of the user for the context-aware and 'answers type 2 BQs'. This is done to update the distance between the user and the restaurant when the user navigates, views the restaurant list or detail. To achieve this, a StreamSubscription of dart:async is needed to update the Position (and therefore the distance) when there is a location change that exceeds five meters. 
+* **Stream:** There is a stream to vigilate the position of the user for the context-aware and 'answers type 2 BQs' feature. This is done to update the distance between the user and the restaurant when the user navigates, views the restaurant list or detail. To achieve this, a StreamSubscription of dart:async is needed to update the Position (and therefore the distance) when there is a location change that exceeds five meters. 
 
 The rationale is that streams are ideal for handling continuous flows of data like location updates, and using a threshold (e.g., 5 meters) reduces unnecessary updates, conserving battery and processing power while still delivering relevant, timely information to the user.
 
