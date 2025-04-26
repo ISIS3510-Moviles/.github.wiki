@@ -72,6 +72,9 @@ f. External services
 
 # 3. Eventual Connectivity strategies
 
+> [!NOTE]  
+> This section is separated by platform, because the scenarios and strategies are almost the same because there is a shared rationale consented by the whole team, but the implementation is different enough.
+
 ## 3.1. Design
 
 ## 3.1.1. Flutter
