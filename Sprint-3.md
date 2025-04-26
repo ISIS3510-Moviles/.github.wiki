@@ -230,6 +230,84 @@ There is a scenario for each single point of failure (SPoF)
 
 ### 4.2.2. Kotlin
 
+The code primarily uses **Kotlin Coroutines** for concurrency and multithreading.
+
+## Key Strategies and Implementation Details
+
+### Dispatchers
+Dispatchers control which thread a coroutine runs on:
+
+- **Dispatchers.Main**:  
+  Used to interact with the UI (updating `StateFlow` in the ViewModel, launching UI-related coroutines).  
+  Usage example: `withContext(Dispatchers.Main)` to switch to the main thread.
+
+- **Dispatchers.IO**:  
+  Used for blocking I/O operations (API calls with Retrofit, accessing DataStore, database operations).  
+  It is the default dispatcher for `repositoryScope`.  
+  Usage example: `launch(Dispatchers.IO)` or `withContext(Dispatchers.IO)`.
+
+- **Dispatchers.Default**:  
+  Used for CPU-intensive tasks (filtering, mapping, sorting large lists).  
+  Usage example: `CoroutineScope(Dispatchers.Default)` for application-level scopes.
+
+### Coroutine Scopes
+Scopes define the lifecycle of coroutines:
+
+- **viewModelScope**:  
+  Used inside ViewModels. Coroutines launched here are automatically canceled when the ViewModel is destroyed.
+
+- **repositoryScope**:  
+  A custom `CoroutineScope` (using `Dispatchers.IO` and `SupervisorJob`) in singletons (such as repositories and caches) for background tasks that live as long as the singleton exists.
+
+- **applicationScope**:  
+  An injected `CoroutineScope` (using `Dispatchers.Default` or `Dispatchers.IO` and `SupervisorJob`) for application-level singletons (like caches), for tasks that live as long as the application is active.
+
+### Flow and StateFlow
+Used to handle asynchronous, reactive data streams:
+
+- **Flow**:  
+  Represents a stream of values emitted over time. Used for dynamic data (e.g., reviews, online status).
+
+- **StateFlow**:  
+  A special type of `Flow` that always holds a current value. Used in ViewModels and caches to expose observable state to the UI.
+
+#### Common Flow Operators:
+- **collect**:  
+  Consumes the values emitted by a Flow.
+
+- **collectLatest**:  
+  Cancels the previous collection if a new value is emitted.
+
+- **map**:  
+  Transforms the values emitted by a Flow.
+
+- **combine**:  
+  Combines values from multiple Flows.
+
+- **stateIn**:  
+  Converts a Flow into a StateFlow.
+
+- **callbackFlow**:  
+  Bridges callback-based APIs (like `ConnectivityManager.NetworkCallback`) into a Flow.
+
+- **firstOrNull**:  
+  Retrieves the first emitted value and then cancels the collection.
+
+## Synchronization and Offline Handling
+
+- **Mutex**:  
+  Used in `CommentRepositoryImpl` to ensure that critical operations (such as synchronization and remote fetching) are not executed concurrently, avoiding race conditions.
+
+- **Pending Queue (`_pendingReviews`)**:  
+  A `MutableStateFlow` used to store reviews created offline, which are synchronized when the connection is restored (`isOnline` Flow).
+
+- **Source Combination**:  
+  `combine(cachedReviewsFlow, _pendingReviews)` is used to immediately show pending reviews alongside cached ones, even before remote synchronization occurs.
+
+## Summary
+
+The code uses a **Coroutine and Flow-based** approach to handle asynchronous operations (network, cache, database) on appropriate threads (`Dispatchers.IO`), update the UI on the main thread (`Dispatchers.Main`), and manage task lifecycles with different `CoroutineScopes`.  
+Offline synchronization is handled by observing network status and coordinating upload/download operations using a **Mutex** and a **pending reviews queue**.
 
 
 # 6. Caching strategies
