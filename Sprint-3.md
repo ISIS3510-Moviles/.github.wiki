@@ -270,7 +270,7 @@ There is a scenario for each single point of failure (SPoF)
 
 [Link video]()
 
-[Link Canvas]()
+[Link Canvas Video](https://www.canva.com/design/DAGlq-zOzQU/ocU1u_kkz5-mQaSwWBu4sA/edit?utm_content=DAGlq-zOzQU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 # 8. Invitation to the app
 
