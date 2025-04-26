@@ -470,7 +470,7 @@ Offline synchronization is handled by observing network status and coordinating 
 | What is saved?                            | Why is it saved?                                                                                  | Where is it saved?                              |
 |-------------------------------------------|---------------------------------------------------------------------------------------------------|-------------------------------------------------|
 | Reservation entities                      | To store information about user reservations (restaurant, date/time, number of commensals, status) for offline access and faster UI updates. | Room database (reservations table)             |
-| Draft alerts                              | To temporarily save alerts composed by users before sending them, ensuring drafts aren't lost if the app closes. | Room database (draft_alerts table)             |
+| Draft alerts                              | To temporarily save alerts composed by users before sending them, ensuring drafts aren't lost if the app closes. | RealmDB (draft_alerts table)             |
 | Pending cancel reservation operations     | To persist pending reservation cancellation operations to retry them later if the app is offline. | Room database (pending_cancel_reservation_ops table) |
 | User session data (UserDomain)            | To persist the currently logged-in user info (such as ID, email) for authentication/session management without re-login. | DataStore (user_session)                       |
 | Cached home screen data (future extension)| (Planned) To store UI-related cached data to improve home screen loading performance.             | DataStore (home_data_cache)                    |
