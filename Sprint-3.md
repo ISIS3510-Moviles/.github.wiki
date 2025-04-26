@@ -238,6 +238,17 @@ These diagrams for the strategies were provided by the course. They are from thi
 | **Stored data type** | `ReservationDomain` objects with cancellation status flags. |
 
 
+| ID | K-04 |
+|---|---|
+| **Title** | Graceful Navigation with Intermittent Connectivity |
+| **Event description** | The user tries to move through the app but suddenly loses Internet access, so fresh data cannot be fetched from the backend. |
+| **System response** | When a connection is available the app fetches the required information and saves a copy in SharedPreferences. If a connectivity loss is detected, the app skips any network request that would raise an error and seamlessly serves the previously cached content instead. The cache is refreshed on every successful request and immediately after the connection is restored, ensuring the user always sees the most up-to-date data possible. |
+| **Possible antipatterns** | • Relying on SharedPreferences for large datasets (may hit size limits, slow key–value lookups).<br>• No explicit cache-invalidation or versioning → risk of stale data.<br>• Assuming synchronous disk I/O on the main thread → potential ANRs.<br>• Tight coupling between networking and UI layers, hindering testability. |
+| **Caching and retrieving strategy** | Online first (Network falling back to cache) |
+| **Storage type** | Android SharedPreferences |
+| **Stored data type** | Serialized JSON strings representing screen data, user preferences, and lightweight domain objects |
+
+
 ### 3.1.2.3. Eventual connectivity diagrams
 
 
