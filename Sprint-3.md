@@ -125,15 +125,15 @@ There is a scenario for each single point of failure (SPoF)
 | **Storage type** |  |
 | **Stored data type** |  |
 
-| ID | 01 |
+| ID | 04 |
 |---|---|
-| **Title** |  |
-| **Event description** |  |
-| **System response** |  |
-| **Possible antipatterns** |  |
-| **Caching and retrieving strategy** |  |
-| **Storage type** |  |
-| **Stored data type** |  
+| **Title** | Manage Reviews (Create, View, Sync) |
+| **Event description** | User views reviews, creates a review (potentially offline), goes offline/online. |
+| **System response** | **Viewing:** Reviews are fetched from the in-memory cache immediately. A background task attempts to fetch the latest reviews from the remote API and updates the cache. The UI displays a combination of cached reviews and any reviews pending synchronization.<br>**Creating (Offline):** The review is added to an in-memory pending queue and immediately added to the in-memory cache. The UI updates to show the new review. The remote API call fails.<br>**Creating (Online):** The review is sent to the remote API. If successful, the in-memory cache is updated with the remote version. The UI updates if the remote version has different data (e.g., a real ID).<br>**Going Online:** The system attempts to send all reviews in the pending queue to the remote API. Successfully synced reviews are removed from the queue and the in-memory cache is updated with the remote version. The UI updates reactively as the cache changes. |
+| **Possible antipatterns** | Unbounded in-memory cache size. Potential for temporary inconsistencies if local and remote versions coexist briefly before cache update. Complexity in handling updates/deletions offline (not implemented). |
+| **Caching and retrieving strategy** | Cache-first with background network synchronization and offline write queue. Data is read from cache, updated from network in background (read-through/cache-aside), and offline writes are queued for later synchronization (write-behind). |
+| **Storage type** | In-memory. |
+| **Stored data type** | `CommentDomain` objects. |
 
 | ID | 01 |
 |---|---|
