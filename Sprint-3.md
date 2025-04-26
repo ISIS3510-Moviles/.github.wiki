@@ -227,6 +227,16 @@ These diagrams for the strategies were provided by the course. They are from thi
 | **Storage type** | Local mobile database (RealmDB) |
 | **Stored data type** | Structured alert objects (JSON / Realm models) and cached restaurant metadata |
 
+| ID | K-03 |
+|---|---|
+| **Title** | Cancel Reservation (Offline Support) |
+| **Event description** | User attempts to cancel a reservation. Internet connection may drop during the operation. |
+| **System response** | **Cancelling (Online):** The cancellation request is sent to the remote API. If successful, the in-memory cache is updated to reflect the canceled status. The UI updates accordingly.<br>**Cancelling (Offline):** The app detects no internet connection, informs the user that the cancellation will be saved and synced later. The cancellation request is added to an in-memory pending queue and immediately reflected in the local cache (marking the reservation as "pending cancellation"). The UI updates to show the reservation is in pending state.<br>**Going Online:** The system processes all pending cancellations in the queue, sending them to the remote API. Successfully processed cancellations update the local cache to "canceled" status and remove the entry from the pending queue. UI updates reactively based on cache changes. |
+| **Possible antipatterns** | Growing pending queue if user remains offline for a long time. Risk of conflicts if the reservation is modified remotely before the cancellation is synced. Complexity in rollback if sync fails permanently. |
+| **Caching and retrieving strategy** | Cache-first with offline action queue. Data is read from cache and modified locally, with queued network synchronization (write-behind pattern). |
+| **Storage type** | In-memory. |
+| **Stored data type** | `ReservationDomain` objects with cancellation status flags. |
+
 
 ### 3.1.2.3. Eventual connectivity diagrams
 
