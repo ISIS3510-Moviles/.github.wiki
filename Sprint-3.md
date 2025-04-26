@@ -362,9 +362,54 @@ It is only used in a view that need efficient orderings, pagination and filters.
 
 ### 6.1.2. Kotlin
 
+The caching strategies focus on **in-memory caches** to provide fast and reactive data access, especially to support offline operations and improve UI performance.
 
+---
+
+#### Type of Cache
+
+- **In-memory caches** (`InMemoryAlertCache`, `InMemoryReviewCache`).
+- Data is stored directly in the device's RAM for fast access.
+
+---
+
+#### Data Structures and Their Data Types
+
+- **InMemoryAlertCache**:  
+  Uses `ArrayMap<String, AlertDomain>`.  
+  Optimized for Android, more memory-efficient than `HashMap` with a moderate number of elements.
+
+- **InMemoryReviewCache**:  
+  Uses `HashMap<String, CommentDomain>`.  
+  A standard map suitable for `String` keys and dynamic data sets.
 
 ## 6.2. Implementation
+
+- **Data Exposure**:  
+  Caches expose a `StateFlow<List<DomainModel>>` (alerts, reviews), transforming internal maps to lists with `.map { it.values.toList() }`.  
+  ViewModels observe these flows to update the UI reactively.
+
+- **Cache Updates**:  
+  Methods like `updateAlerts` and `updateReviews` replace the entire internal map with new data.
+
+- **Source of Truth**:  
+  Repositories inject the in-memory caches and treat them as the single source of truth for reading (`getComments`, `getAllComments`) and writing (`createComment`).
+
+- **Synchronization**:  
+  Background tasks (`repositoryScope` + `Dispatchers.IO`) fetch the latest data from the API (`ApiService`) and refresh the caches (`updateReviews`).
+
+- **Offline Handling**:  
+  `CommentRepositoryImpl` maintains a `_pendingReviews` `MutableStateFlow` for offline-created reviews.  
+  It **combines** the cached reviews with pending reviews (`combine(cachedReviewsFlow, _pendingReviews)`) so both are visible immediately.  
+  When network connectivity is restored, `syncPendingReviews` tries to upload pending reviews and updates the cache with the successful results.
+
+---
+
+The strategy is based on:
+- Using **in-memory caches** as the reactive source of truth.
+- **Immediate local updates** to caches on user actions.
+- **Background synchronization** with the backend.
+- **Combining** local and pending data to support offline-first behavior.
 
 ### 6.2.1. Flutter
 
