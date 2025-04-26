@@ -36,9 +36,9 @@ f. External services
 | 14 | Book a restaurant's table or spot |  |
 | 15 | View the restaurant's location with Google Maps and route indications | Sensors - GPS<br>External services - Google Maps |
 | 16 | View the reviews of a restaurant |  |
-| 17 | Write / Reply to a review |  |
+| 17 | Write a review |  |
 | 18 | View the alerts of saved restaurants |  |
-| 19 | View and vote an alter of a saved restaurant |  |
+| 19 | View and vote an alert of a saved restaurant |  |
 | 20 | Report a review |  |
 | 21 | Receive notifications | Answers type 2 questions - BQ 7<br>Context aware - Contextual Notifications |
 
