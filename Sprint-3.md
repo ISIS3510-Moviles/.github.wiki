@@ -179,6 +179,86 @@ There is a scenario for each single point of failure (SPoF)
 
 ### 3.2.2. Kotlin
 
+# Data Consistency and Storage Strategy
+
+The application employs an **eventual consistency model**, ensuring that data becomes consistent between local and remote sources over time, especially under intermittent network conditions.
+
+---
+
+## Connectivity Monitoring
+
+- Uses `ConnectivityManager` to track network status.
+- Exposes connectivity as an `isOnline` `Flow`, allowing ViewModels and Repositories to react to changes.
+
+---
+
+## Local Storage as Source of Truth
+
+- **Room Database**:  
+  Used for persistent storage of critical data (e.g., Reservations).  
+  Exposes data as `Flows`, acting as the main local source of truth.
+
+- **DataStore Preferences**:  
+  Stores session data (`UserDomain`).  
+  Acts as the source of truth for user authentication state across sessions. Also, it saves some restaurants, products and ingredients information
+
+- **In-Memory Caches** (`InMemoryAlertCache`, `InMemoryReviewCache`):  
+  Store frequently accessed data (e.g., Alerts, Reviews) in RAM using `ArrayMap` and `HashMap`.  
+  Expose data via `StateFlow<List<DomainModel>>`.
+
+- **Key-Value Local Database (DataStore / Preferences-like)**:  
+  Used in conjunction with the in-memory cache to persist alerts locally.  
+  Ensures alert data is available across sessions, even offline.
+
+---
+
+## Data Reading Strategy (Cache-First / Local-First)
+
+- Repositories serve data from the fastest local source (In-Memory Cache or Room) first via `Flow`.
+- UI gets instant access to data—even offline.
+- Background coroutines fetch fresh data from the API and update local sources.
+
+---
+
+## Data Writing Strategy
+
+### Online (Write-Through)
+- Remote API is updated directly.
+- On success, local sources (Room, Cache) are updated with confirmed data.
+
+### Offline (Write-Behind)
+- Local sources are updated immediately.
+- Changes are added to a **pending queue** (e.g., `_pendingReviews`).
+- UI reflects the change immediately, providing instant feedback.
+
+---
+
+## Offline Experience
+
+- Cached data remains visible (Room + In-Memory Cache).
+- User actions (e.g., creating reviews) update local storage and are queued for later sync.
+- Remote failures are handled internally, invisible to the user.
+
+---
+
+## Online Synchronization
+
+- Triggered when `isOnline` emits `true`.
+- **Pending Queues** are flushed to the remote API.
+- On success, items are removed from the queue and caches updated.
+- **Remote Data Refresh**: New data is fetched from the API.
+- **Local Update**: Local sources (Room, Cache) are updated with the latest.
+- UI updates automatically via observed `Flow`/`StateFlow`.
+
+---
+
+## Summary
+
+The system prioritizes UX by:
+- Reading from local sources first.
+- Writing locally before syncing remotely.
+- Reactively updating the UI with any local or remote change.
+- Persisting key data (alerts, reservations, user sessions) across app restarts.
 
 
 
