@@ -297,9 +297,25 @@ Firebase APK for Kotlin [EMPTY LINK]()
 
 ## Sara Cárdenas' Contributions:
 
-- a
+- Write about Flutter strategies
+
+- Write about Eventual connectivity for the App report
+
+- Extend database population and fix referential integrity
+
+- Do some code fixes (backend entities, Flutter features and merge commits)
+
+- Enhance user detail with Hive
+
+- Enhance notification screen by organizing by date with Hive
+
+- Implement Eventual connectivity Strategy (Futures with try catch)
+
+- Implement business question #4
 
 - Prepare the ethics video script and record my speech 
+
+- Write my contribution report
 
 ## Elkin Cuello's Contributions:
 
