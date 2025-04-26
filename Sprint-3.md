@@ -268,7 +268,9 @@ There is a scenario for each single point of failure (SPoF)
 
 # 7. Ethics Video
 
-[Link video]()
+The video is found in the S3 folder of this repository
+
+[Link video](https://github.com/ISIS3510-Moviles/.github/blob/main/S3/Ethical%20reflection%20-%20Sprint%203.mp4)
 
 [Link Canvas Video](https://www.canva.com/design/DAGlq-zOzQU/ocU1u_kkz5-mQaSwWBu4sA/edit?utm_content=DAGlq-zOzQU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
