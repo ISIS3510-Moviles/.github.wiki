@@ -385,6 +385,16 @@ The caching strategies focus on **in-memory caches** to provide fast and reactiv
 
 ## 6.2. Implementation
 
+### 6.2.1. Flutter
+
+* **Image offline caching:** cached_network_image package
+
+* **Shared preferences:** shared_preferences package. 
+
+* **Databases and data structures:** lru_cache, isar and hive packages
+
+### 6.2.2. Kotlin
+
 - **Data Exposure**:  
   Caches expose a `StateFlow<List<DomainModel>>` (alerts, reviews), transforming internal maps to lists with `.map { it.values.toList() }`.  
   ViewModels observe these flows to update the UI reactively.
@@ -410,17 +420,6 @@ The strategy is based on:
 - **Immediate local updates** to caches on user actions.
 - **Background synchronization** with the backend.
 - **Combining** local and pending data to support offline-first behavior.
-
-### 6.2.1. Flutter
-
-* **Image offline caching:** cached_network_image package
-
-* **Shared preferences:** shared_preferences package. 
-
-* **Databases and data structures:** lru_cache, isar and hive packages
-
-### 6.2.2. Kotlin
-
 
 
 # 7. Ethics Video
