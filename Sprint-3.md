@@ -190,46 +190,6 @@ There is a scenario for each single point of failure (SPoF)
 
 ## 4.2. Kotlin
 
-
-
-# 5. Local Storage strategies
-
-## 4.1. Strategies
-
-### 4.1.1. Flutter
-
-| What is saved? | Why is it saved? | Where is it saved? |
-|---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
-### 4.1.2. Kotlin
-
-| What is saved? | Why is it saved? | Where is it saved? |
-|---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
-## 4.2. Implementation
-
-### 4.2.1. Flutter
-
-
-
-### 4.2.2. Kotlin
-
 The code primarily uses **Kotlin Coroutines** for concurrency and multithreading.
 
 ## Key Strategies and Implementation Details
@@ -307,6 +267,44 @@ Used to handle asynchronous, reactive data streams:
 
 The code uses a **Coroutine and Flow-based** approach to handle asynchronous operations (network, cache, database) on appropriate threads (`Dispatchers.IO`), update the UI on the main thread (`Dispatchers.Main`), and manage task lifecycles with different `CoroutineScopes`.  
 Offline synchronization is handled by observing network status and coordinating upload/download operations using a **Mutex** and a **pending reviews queue**.
+
+# 5. Local Storage strategies
+
+## 4.1. Strategies
+
+### 4.1.1. Flutter
+
+| What is saved? | Why is it saved? | Where is it saved? |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+### 4.1.2. Kotlin
+
+| What is saved? | Why is it saved? | Where is it saved? |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+## 4.2. Implementation
+
+### 4.2.1. Flutter
+
+
+
+### 4.2.2. Kotlin
 
 
 # 6. Caching strategies
