@@ -74,7 +74,9 @@ f. External services
 
 ## 3.1. Design
 
-### 3.1.1. Strategies 
+## 3.1.1. Flutter
+
+### 3.1.1.1. Strategies 
 
 #### Data caching + retrieving 
 
@@ -92,11 +94,11 @@ f. External services
 
 * _**At launch time (background fetch):** the data is updated by using a background worker._
 
-### 3.1.2. Scenarios
+### 3.1.1.2. Scenarios
 
 There is a scenario for each single point of failure (SPoF)
 
-| ID | 01 |
+| ID | F-01 |
 |---|---|
 | **Title** | Login |
 | **Event description** |  |
@@ -106,7 +108,7 @@ There is a scenario for each single point of failure (SPoF)
 | **Storage type** |  |
 | **Stored data type** |  
 
-| ID | 02 |
+| ID | F-02 |
 |---|---|
 | **Title** |  |
 | **Event description** |  |
@@ -116,7 +118,7 @@ There is a scenario for each single point of failure (SPoF)
 | **Storage type** |  |
 | **Stored data type** |  
 
-| ID | 03 |
+| ID | F-03 |
 |---|---|
 | **Title** | Create a reservation |
 | **Event description** | The user does not have internet, and tries to reserve a table in a restaurant |
@@ -126,7 +128,38 @@ There is a scenario for each single point of failure (SPoF)
 | **Storage type** |  |
 | **Stored data type** |  |
 
-| ID | 04 |
+| ID | F-04 |
+|---|---|
+| **Title** |  |
+| **Event description** |  |
+| **System response** |  |
+| **Possible antipatterns** |  |
+| **Caching and retrieving strategy** |  |
+| **Storage type** |  |
+| **Stored data type** |  
+
+| ID | F-05 |
+|---|---|
+| **Title** |  |
+| **Event description** |  |
+| **System response** |  |
+| **Possible antipatterns** |  |
+| **Caching and retrieving strategy** |  |
+| **Storage type** |  |
+| **Stored data type** |  
+
+
+### 3.1.1.3. Eventual connectivity diagrams
+
+## 3.1.2. Kotlin
+
+### 3.1.2.2. Strategies
+
+
+
+### 3.1.2.2. Scenarios
+
+| ID | K-01 |
 |---|---|
 | **Title** | Manage Reviews (Create, View, Sync) |
 | **Event description** | User views reviews, creates a review (potentially offline), goes offline/online. |
@@ -136,7 +169,7 @@ There is a scenario for each single point of failure (SPoF)
 | **Storage type** | In-memory. |
 | **Stored data type** | `CommentDomain` objects. |
 
-| ID | 01 |
+| ID | K-02 |
 |---|---|
 | **Title** |  |
 | **Event description** |  |
@@ -146,28 +179,7 @@ There is a scenario for each single point of failure (SPoF)
 | **Storage type** |  |
 | **Stored data type** |  
 
-| ID | 01 |
-|---|---|
-| **Title** |  |
-| **Event description** |  |
-| **System response** |  |
-| **Possible antipatterns** |  |
-| **Caching and retrieving strategy** |  |
-| **Storage type** |  |
-| **Stored data type** |  
-
-| ID | 01 |
-|---|---|
-| **Title** |  |
-| **Event description** |  |
-| **System response** |  |
-| **Possible antipatterns** |  |
-| **Caching and retrieving strategy** |  |
-| **Storage type** |  |
-| **Stored data type** |  
-
-
-### 3.1.3. Eventual connectivity diagrams
+### 3.1.2.3. Eventual connectivity diagrams
 
 
 
