@@ -648,3 +648,6 @@ Firebase APK for Kotlin [EMPTY LINK]()
 - Fix some UI errors and minor bugs
 
 - Record ethics video
+
+- Write my contribution report
+
