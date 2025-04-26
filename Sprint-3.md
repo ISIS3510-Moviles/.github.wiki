@@ -644,7 +644,7 @@ The video is found in the S3 folder of this repository
 
 Firebase APK for Flutter [EMPTY LINK]()
 
-Firebase APK for Kotlin [EMPTY LINK]()
+Firebase APK for Kotlin: https://appdistribution.firebase.dev/i/f2906f761f73f6ef
 
 # 9. Contribution Report
 
