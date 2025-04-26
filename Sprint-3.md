@@ -400,6 +400,35 @@ Offline synchronization is handled by observing network status and coordinating 
 
 ### 4.2.2. Kotlin
 
+#### Room Database
+
+- **Entities:**
+  - `ReservationEntity`
+  - `DraftAlertEntity`
+  - `PendingCancelReservationEntity`
+
+- **DAOs:**
+  - `ReservationDao`
+    - Insert, get by user, get by ID, delete operations.
+  - `DraftAlertDao`
+    - Insert draft, fetch latest draft, fetch all drafts, delete draft.
+  - `PendingCancelReservationDao`
+    - Insert pending cancel operation, retrieve all, delete by reservation ID.
+
+- **Database:**
+  - `AppDatabase`
+    - Central access point combining all DAOs with Room.
+
+#### DataStore
+
+- **UserSessionRepository:**
+  - Manages serialization and persistence of the user session (`UserDomain`).
+  - Safe loading and saving using Kotlin Flow and kotlinx.serialization.
+  - Gracefully handles IO exceptions and JSON parsing errors.
+
+- **HomeDataStore:**
+  - **(Currently minimal)** Provides the base setup to cache home-related UI data under `home_data_cache`.
+
 
 # 6. Caching strategies
 
