@@ -83,20 +83,48 @@ f. External services
 
 #### Data caching + retrieving 
 
-* **Offline first:** content is queried first locally, and then from internet if not available local
+* **Offline first:** content is queried first locally, and then from internet if not available locallly
+
+This strategy is implemented for almost all the app. This is done to comply with minimizing backend connections, delays and computational mobile power. This also aligns with the philosophy of almost all OS (Android in special for our Flutter team), which prefer accessing cache rather than prioritizing online connections. Another rationale to support this decision is that our main data entities (restaurants, products and tags) do not change frequently nor in a massive scale.
+
+* **Online first:** content is queried first from internet,
+and then from local cache if not available via internet
+
+This is only done for a few functionalities that strongly depend on the state of the user, the restaurant and other connected users. This strategy is used in reservations and alerts. 
+
+For the first entity, the rationale behind this is that the user needs to reserve a table, which involves backend validation for the restaurant and other users states, because the time must be available in order to allow a reservation. Also, those reservations should be as up-to-date as possible because of their changing nature.
+
+For the second aforementioned entity, the notifications should also be as up-to-date as possible, because these alerts are related not only to user actions such as reservations, but with restaurant updates too. The alerts are also backend dependent enough, so those connections are prioritized over accessing cached alerts.
 
 #### Specific Data caching + retrieving strategies
 
-* **Cache, falling back to network:** The app always retrieves data from cache/local storage, but if there is a miss, then it asks for the data to the backend services. 
+* **Cache, falling back to network:** This is an **offline-first** implementation, and more specifically the most used one of that type. 
 
-* **Generic fallback:** If the app fails to serve something from the cache and/or network it provides a generic fallback according to the type of content (image, text, functional widget, among others)
+The app always retrieves data from cache/local storage, but if there is a miss, then it asks for the data to the backend services.
+
+This ensures that the app loads faster, conserves battery and mobile data, and maintains a seamless user experience even in areas with weak or unstable internet connections. It is particularly effective because most of our data (restaurants, products, and tags) do not change frequently.
+
+* **Network, falling back to cache:** This is an **Online first** implementation. 
+
+The app is provided with the most up-to-date content, but in the case of offline scenarios it provides an older cached version
+
+This strategy is crucial for time-sensitive data such as reservations and alerts, where relying solely on potentially outdated cache could lead to inconsistencies, booking conflicts, or missed important updates. Prioritizing the network ensures data integrity and reliability for these critical functionalities.
+
+* **Generic fallback:** If the app fails to serve something from the cache and/or network it provides a generic fallback according to the type of content (image, text, functional widget, among others).
+
+This guarantees that the app remains functional and visually coherent even when neither the cache nor the network can supply the requested data. It is important for maintaining a consistent user experience and avoiding crashes or broken UI components, especially under poor network conditions or unexpected backend errors
 
 #### Data fetching 
 
-* **Pull (on user demand):** the data is retrieved from the network with a user command.
+* **At launch time (background fetch):** the data is updated by using a background worker.
 
-* _**At launch time (background fetch):** the data is updated by using a background worker._
+This allows the app to pre-load and refresh essential data before the user even starts interacting with the interface, resulting in a faster, smoother experience. It also helps ensure that cached data is not excessively stale when the app is first opened, balancing responsiveness with up-to-date information without requiring manual user actions.
 
+* **Expiration policy:** Every some specific minutes (60 minutes) data is invalidated and updated. However, our expiration policy is only defined by the developers, not the users. 
+
+This approach ensures consistency in the freshness of the data across all users, aligning with business requirements and operational constraints. A 60-minute expiration window was chosen because the main entities (restaurants, products, and tags) have moderate change rates, and this interval maintains a good balance between minimizing backend load and ensuring reasonably current content in the app.
+
+Additionally, this expiration policy complements the Least Recently Used (LRU) cache strategy implemented for restaurants and products, where items are evicted both by recency of use and by time expiration. The time-based invalidation ensures that even frequently accessed entities do not persist indefinitely in the cache, maintaining data relevance while optimizing memory usage and device performance.
 ### 3.1.1.2. Scenarios
 
 There is a scenario for each single point of failure (SPoF)
