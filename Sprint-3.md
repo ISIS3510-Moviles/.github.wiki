@@ -182,6 +182,22 @@ There is a scenario for each single point of failure (SPoF)
 
 ### 3.1.1.3. Eventual connectivity diagrams
 
+These diagrams for the strategies were provided by the course. They are from this [Mural](https://app.mural.co/t/santiagosworkspace0666/m/santiagosworkspace0666/1648957768521/1a26122ee0edc058490e2e39e210d29199dcf40b)  and these [slides](https://bloqueneon.uniandes.edu.co/d2l/le/lessons/334343/topics/2377208)
+
+* **Cache, falling back to network:**
+
+![image](https://github.com/user-attachments/assets/74980cd8-2da7-4802-a0f6-26ed4f428270)
+
+* **Network, falling back to cache:**
+
+![image](https://github.com/user-attachments/assets/175ea975-6f41-42ad-802c-405f47a838d0)
+
+* **Generic fallback:**
+
+![image](https://github.com/user-attachments/assets/0e862d90-6888-43cf-9422-4f6baaa0ba5f)
+
+
+
 ## 3.1.2. Kotlin
 
 ### 3.1.2.2. Strategies
