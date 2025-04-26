@@ -370,14 +370,17 @@ Offline synchronization is handled by observing network status and coordinating 
 
 | What is saved? | Why is it saved? | Where is it saved? |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Restaurant list | To reduce backend calls, improve loading time, and support offline usage, especially for the frequently accessed list of restaurants. | LRU cache (with expiration and capacity limit), Isar (for offline queries, filters, pagination in Home view) |
+| Restaurant detail | To allow quick access and navigation to previously viewed restaurants without repeatedly fetching from backend. | LRU cache (singleton instance specific to restaurants) |
+| Product lists (menus) | To enhance performance and minimize redundant network calls when accessing commonly viewed menus. | LRU cache (singleton instance specific to products) |
+| Product detail | To reduce loading time and support user navigation between related products efficiently. | LRU cache |
+| Images (Restaurants, product and food tags) | To improve user experience, reduce data usage and avoid re-downloading large image assets. | `cached_network_image` package |
+| Filter selection - preferences (food and dietary tags) | These are user preferences that personalize the experience and should persist across sessions. | `shared_preferences` (as key-value pairs like `<string, boolean>`) |
+| User id | Required for persistent login and identifying the user for features like reviews and reservations. | `shared_preferences` (as a singleton-accessible value) |
+| User detail | Stores simple attributes like name, email, and role for personalization and quick access. | `shared_preferences` (as `<string, string | integer>`) |
+| Alerts | To organize alerts by date and display them without requiring complex queries. | Hive (as `<Date, List<AlertEntity>>`) |
+| Restaurant reservations | To queue reservations and handle them during eventual connectivity. Also for viewing reservations in the intended view organized by date | Hive (as `<string, List<ReservationEntity>>`) and Hive (as `<Date, List<ReservationEntity>>`) |
+| Restaurant reviews | To temporarily store reviews for processing in connectivity-aware workflows. | Hive (as `<string, List<ReviewEntity>>`) |
 
 ### 4.1.2. Kotlin
 
@@ -471,7 +474,7 @@ This data structure was selected for the compatibility of storing in cache the m
 
 Its use is very simple, but it is not well-suited for doing complex queries, such as ordering a collection. 
 
-It is used in many components of the app for these characteristics. For example, the **alerts and notifications** follows the format `<Date, List<AlertEntity>>`. This was decided because in those widgets there is no need of complex queries, only retrieving information in a certain format that is appealing to the user (organized by date).
+It is used in many components of the app for these characteristics. For example, the **alerts and notifications** follows the format `<Date, List<AlertEntity>>`, and **reservations** too with the format `<Date, List<ReservationEntity>>`. This was decided because in those widgets there is no need of complex queries, only retrieving information in a certain format that is appealing to the user (organized by date).
 
 It will be also used for the **message queue**, that only serves to recuperate messages and traverse the queue. This queue is used for **creating reservations and reviews**, that are going to have specific and business-based handlers for eventual connectivity scenarios. The formats are `<string, List<ReservationEntity>>`and `<string, List<ReviewEntity>` respectively.
 
