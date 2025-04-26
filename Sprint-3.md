@@ -317,13 +317,48 @@ Offline synchronization is handled by observing network status and coordinating 
 
 #### Type of cache
 
-* **Temporal:** 
+* **Temporal:** Transient data that is periodically deleted by the user, the app or the operating system.
 
-* **Permanent:** 
+This happends for the **LRU cache**, the fast key-value database **Hive** and the faster NoSQL database called **Isar**. All these strategies are going to be discussed in the next section.
 
-#### Data structures and their data types
+Another use case is the **image caching**  for **restaurants, products and tags**. Our app has a large amount of images, so caching them improves user experience and reduces retrieving this large assets. This is done with the **cached_network_image package**
+
+In general terms, those databases and structures were used for **slow and moderate changing data** that is persisted to increase performance, reduce backend calls and support eventual connectivity scenarios.
 
 
+* **Permanent:** The data is almost always available in the device, unless the user deletes it, the app is uninstalled or it is programmatically updated-removed.
+
+This happens for the **shared_preferences** Flutter package, which is used for reading and writing simple key-value pairs. This wraps NSUserDefaults on iOS and SharedPreferences on Android.
+
+This type of cache is used for the **app filters** (mostly food and dietary tags). This was decided because filters are a user preference of the form `<string, boolean>`. For example, if it is persisted `coffee: true`, the user preferes or searchs for coffee, and this information should be displayed by default when opening the filters drawer.
+
+This type of cache is also used for **accessing the user id**, fundamental for persistent log-in and accessing some functionalities that need to identify the user (writing a review or reserving a table, for example). This was decided to store that value which is useful for a singleton class, that facilitates accessing this id in all the app components that may need it.
+
+Additionally, it is also used for the **user detail**, that stores information such as name, email, role, among other simple attributes. For that reasons, follows the format `<string, string | integer>`. This was decided for the ease of reading of these straightforward and few attributes.
+
+#### Local databases, data structures and their data types
+
+* **LRU cache:** By default LRU (least-recently-used) cache has an expiration policy by the quality of being old - not recently used. Additionally, it is implemented another expiration policy of time of being saved. 
+
+This LRU also has a capacity parameter that determines how many recent entities are going to be cached. Additionally, it has a parameter to specify the time that an entity can be in the cache, that is going to be '1 hour', because this time aligns with our business constraints and the requirements around the freshness of the data.
+
+The proposed implementation is the creation of a singleton class which is going to be instanced twice, one time for the **restaurants** and another for the **products**. This allows accessing the same cache in all components that may want this information. 
+
+This data structure was selected for the compatibility of storing in cache the most relevant and viewed restaraunts and products by the user, because the user can navigate them and have some preferences around them.
+
+* **Hive:** Lightweight and blazing fast key-value database written in pure Dart. Strongly encrypted using AES-256.
+
+Its use is very simple, but it is not well-suited for doing complex queries, such as ordering a collection. 
+
+It is used in many components of the app for these characteristics. For example, the **alerts and notifications** follows the format `<Date, List<AlertEntity>>`. This was decided because in those widgets there is no need of complex queries, only retrieving information in a certain format that is appealing to the user (organized by date).
+
+It will be also used for the **message queue**, that only serves to recuperate messages and traverse the queue. This queue is used for **creating reservations and reviews**, that are going to have specific and business-based handlers for eventual connectivity scenarios. The formats are `<string, List<ReservationEntity>>`and `<string, List<ReviewEntity>` respectively.
+
+* **Isar:** Extremely fast, easy to use, and fully async NoSQL database for Flutter. 
+
+It is object based, more fast but also more complex than Hive. It allows complex queries.
+
+It is only used in a view that need efficient orderings, pagination and filters. That view is the **Home screen**, which displays restaurants, food tags and the filter drawer. The reason behind that is that by having offline first, those complex queries should also be supported without backend connection, that is, eventual connectivity. The format is `Collection<RestaurantEntity>`
 
 ### 6.1.2. Kotlin
 
@@ -333,11 +368,11 @@ Offline synchronization is handled by observing network status and coordinating 
 
 ### 6.2.1. Flutter
 
-* **Offline caching (Cache Manager):** flutter_cache_manager
-
 * **Image offline caching:** cached_network_image package
 
-* **Shared preferences:** shared_preferences package
+* **Shared preferences:** shared_preferences package. 
+
+* **Databases and data structures:** lru_cache, isar and hive packages
 
 ### 6.2.2. Kotlin
 
