@@ -381,16 +381,16 @@ Offline synchronization is handled by observing network status and coordinating 
 
 ### 4.1.2. Kotlin
 
-| What is saved? | Why is it saved? | Where is it saved? |
-|---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| What is saved?                            | Why is it saved?                                                                                  | Where is it saved?                              |
+|-------------------------------------------|---------------------------------------------------------------------------------------------------|-------------------------------------------------|
+| Reservation entities                      | To store information about user reservations (restaurant, date/time, number of commensals, status) for offline access and faster UI updates. | Room database (reservations table)             |
+| Draft alerts                              | To temporarily save alerts composed by users before sending them, ensuring drafts aren't lost if the app closes. | Room database (draft_alerts table)             |
+| Pending cancel reservation operations     | To persist pending reservation cancellation operations to retry them later if the app is offline. | Room database (pending_cancel_reservation_ops table) |
+| User session data (UserDomain)            | To persist the currently logged-in user info (such as ID, email) for authentication/session management without re-login. | DataStore (user_session)                       |
+| Cached home screen data (future extension)| (Planned) To store UI-related cached data to improve home screen loading performance.             | DataStore (home_data_cache)                    |
+| Last draft alert created timestamp        | Implicitly stored via createdAt field to sort and retrieve recent drafts.                        | Room database (draft_alerts table)             |
+| Reservation completion or cancellation status | To track whether a reservation has been completed or cancelled without requiring server calls every time. | Room database (reservations table)             |
+| Local error handling for session loading  | To prevent app crashes or bugs if user data is corrupted or unreadable.                          | DataStore error fallback to emptyPreferences    |
 
 ## 4.2. Implementation
 
