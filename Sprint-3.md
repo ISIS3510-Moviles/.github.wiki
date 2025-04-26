@@ -47,7 +47,7 @@ f. External services
 | #  | Question | Type | Justification | When it was implemented? | Who implemented it? |
 |----|----------|------|--------------|---------------------------|---------------------|
 | 1  | How much time does it take on average for the app to display the recommended restaurants to users? | 1 | This question focuses on app performance and response time, which is essential for improving user experience but does not depend on user behavior. | Sprint 2 | Daniel Diaz |
-| 2  | What is the average load time of the restaurant details screen? | 1 | Measuring response time allows for backend optimizations, ensuring search filters function smoothly. | Sprint 2 | Elkin Cuello |
+| 2  | Which are users' favorite ingredients? | 2 | Knowing which ingredients users prefer allows you to prioritize filtering in the application using these ingredients, improving the user experience. | Sprint 2 | Elkin Cuello |
 | 3  | How frequently does the app experience crashes when users navigate through restaurant listings? | 1 | Identifies performance issues to improve system stability and user satisfaction. | Sprint 2 | Carlos Díaz |
 | 4  | What percentage of restaurant images fail to load properly within the app? | 1 | While primarily a performance issue, image loading also affects user experience and data-driven content display. | **Sprint 3** | **Sara Cárdenas** |
 | 5  | How much time on average do users stay in the recommendations section (main screen)? | 3 | Measures user engagement and interaction with the recommendation feature, allowing optimizations for better usability. | Sprint 2 | Sara Cárdenas |
