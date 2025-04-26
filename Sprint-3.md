@@ -251,7 +251,13 @@ These diagrams for the strategies were provided by the course. They are from thi
 
 ### 3.2.1. Flutter
 
-**Check network connection:** connectivity package
+* **Check network connection:** connectivity package
+
+* **Image offline caching:** cached_network_image package
+
+* **Shared preferences:** shared_preferences package. 
+
+* **Databases and data structures:** lru_cache, isar and hive packages
 
 ### 3.2.2. Kotlin
 
