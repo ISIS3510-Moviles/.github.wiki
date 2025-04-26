@@ -641,4 +641,10 @@ Firebase APK for Kotlin [EMPTY LINK]()
 
 - Implement eventual connectivity in some screens
 
+- Implement basic relational database for Kotlin
+
+- Implement save user credentials via preferences
+
+- Fix some UI errors and minor bugs
+
 - Record ethics video
