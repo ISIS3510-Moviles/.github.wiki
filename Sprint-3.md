@@ -196,7 +196,9 @@ These diagrams for the strategies were provided by the course. They are from thi
 
 ![image](https://github.com/user-attachments/assets/0e862d90-6888-43cf-9422-4f6baaa0ba5f)
 
+* **General eventual connectivity diagram with the scenarios:** [Link](https://github.com/user-attachments/assets/ca54b9a6-8674-45f1-a146-1be075819b60)
 
+![Diagrams - Mobile App Development - Eventual connection](https://github.com/user-attachments/assets/ca54b9a6-8674-45f1-a146-1be075819b60)
 
 ## 3.1.2. Kotlin
 
