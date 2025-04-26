@@ -216,15 +216,17 @@ These diagrams for the strategies were provided by the course. They are from thi
 | **Storage type** | In-memory. |
 | **Stored data type** | `CommentDomain` objects. |
 
+
 | ID | K-02 |
 |---|---|
-| **Title** |  |
-| **Event description** |  |
-| **System response** |  |
-| **Possible antipatterns** |  |
-| **Caching and retrieving strategy** |  |
-| **Storage type** |  |
-| **Stored data type** |  
+| **Title** | Manage alerts under intermittent connectivity |
+| **Event description** | A user attempts to create a new alert while the device momentarily loses its network connection, preventing the request from reaching the server. |
+| **System response** | 1. The app immediately informs the user that the connection was lost.<br>2. Using the restaurant information already cached on the device, the UI continues to behave as if it were online, allowing the user to finish composing the alert.<br>3. Instead of sending the alert to the backend, the app saves it in a local RealmDB queue.<br>4. When connectivity returns, the user receives a push notification indicating that alerts can now be published.<br>5. Upon re-entering the alert form, the last unsent alert is pre-populated. The user can also open a list of all offline-created alerts to publish, edit, or delete them. |
+| **Possible antipatterns** | • Silent failure if the notification is missed<br>• Stale local data (restaurants) if cache is never refreshed<br>• Lost-update conflict if the same alert is edited on multiple devices before sync<br>• Over-notification or notification fatigue |
+| **Caching and retrieving strategy** | Offline-first: cache, falling back to network |
+| **Storage type** | Local mobile database (RealmDB) |
+| **Stored data type** | Structured alert objects (JSON / Realm models) and cached restaurant metadata |
+
 
 ### 3.1.2.3. Eventual connectivity diagrams
 
