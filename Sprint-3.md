@@ -293,6 +293,10 @@ The application employs an **eventual consistency model**, ensuring that data be
   Used in conjunction with the in-memory cache to persist alerts locally.  
   Ensures alert data is available across sessions, even offline.
 
+- **RealmDB Database**:  
+  Acts as a write-optimized offline queue for pending `Alerts`.  
+  Persists each alert as a `RealmObject`, exposes them via `Flow<List<AlertEntity>>`, and keeps them until the send-retry logic confirms delivery.
+
 ---
 
 ## Data Reading Strategy (Cache-First / Local-First)
