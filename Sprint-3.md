@@ -576,7 +576,9 @@ Firebase APK for Kotlin [EMPTY LINK]()
 
 - Implement BQ #12
 
-- Did Wiki Adjustments over explanations
+- Write about Local Storage (Kotlin) in the wiki.
+
+- Fix some UI errors and minor bugs
 
 - Record ethics video
 
