@@ -72,3 +72,53 @@
 ## 9.1 APK link
 
 # Ethics
+
+# Contribution
+
+> [!NOTE]  
+> All the members of the group were working together in the development of all artifacts. Some of them were focused on a specific artifact, but everyone had a contribution in each artifact.
+
+## David Rojas' Contributions: 
+
+- Document micro-optimizations examples/suggestions on the App report.
+
+- Enhance and fix various Kotlin features
+
+- Implement BQ #15
+
+- Fixed dependency injection bugs
+
+- Fix some UI errors and minor bugs
+
+- Record ethics video
+
+- Write my contribution report
+
+## Daniel Diaz's Contributions:
+
+- Record ethics video
+
+- Write my contribution report
+
+## Sara Cárdenas' Contributions:
+
+- Prepare the ethics video script and record my speech
+
+- Write my contribution report
+
+## Elkin Cuello's Contributions:
+
+- Record ethics video
+
+## Wilmer Arévalo's contributions:
+
+- Record ethics video
+
+- Write my contribution report
+
+## Carlos Díaz's contributions:
+
+- Record ethics video
+
+- Write my contribution report
+
