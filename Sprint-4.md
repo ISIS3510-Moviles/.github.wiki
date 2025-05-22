@@ -86,6 +86,8 @@
 
 - Implement BQ #15
 
+- Exposed BQ #15 to dashboard.
+
 - Fixed dependency injection bugs
 
 - Fix some UI errors and minor bugs
