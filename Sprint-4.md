@@ -267,7 +267,9 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Implemented reservations for vendors feature.
 
-- Implemented caché strategie upon reservations for vendors feature
+- Implemented caché strategie upon reservations for vendors feature.
+
+- Implemented eventual conectivity upon vendor reservations screen.
 
 - Record ethics video
 
