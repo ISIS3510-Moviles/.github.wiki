@@ -227,13 +227,9 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Enhance and fix various Kotlin features
 
-- Implement BQ #15
+- Fixed dependency injection bugs, some UI errors and other minor bugs
 
-- Exposed BQ #15 to dashboard.
-
-- Fixed dependency injection bugs
-
-- Fix some UI errors and minor bugs
+- Implement BQ #15 and expose it on the dashboard.
 
 - Record ethics video
 
@@ -246,6 +242,8 @@ Firebase APK for Kotlin: EMPTY LINK
 - Write my contribution report
 
 ## Sara Cárdenas' Contributions:
+
+- Identify and analyze micro-optimizations for the App Report
 
 - Implement new feature and new view
 
