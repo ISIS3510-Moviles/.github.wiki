@@ -280,6 +280,8 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Implemented eventual conectivity upon vendor reservations screen.
 
+- Design, implement and justify micro-optimization strategies
+
 - Record ethics video
 
 - Write my contribution report
