@@ -20,11 +20,11 @@ CampusBites transforms the way students and staff navigate campus dining by cent
 
 ## 1.2. Implemented features
 
-
+_This is a paragraph_
 
 ## 1.3. Implemented BQs
 
-
+_This is a paragraph_
 
 ## 1.4. Proposed Revenue Model
 
@@ -32,7 +32,7 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 ## 1.5. Collected data
 
-
+_This is a paragraph_
 
 # 2. Micro-optimizations
 
