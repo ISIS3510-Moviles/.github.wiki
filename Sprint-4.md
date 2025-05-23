@@ -55,8 +55,6 @@ The app actively collects data to monitor performance (e.g., "app crash frequenc
         *   **Data Insights as a Service:** Providing anonymized, aggregated data on campus dining trends to Uniandes administration or larger food service providers for planning and optimization.
     *   **Justification:** The implemented features for both users and vendors create a valuable ecosystem. The BQs are designed not just for app improvement but also to generate insights that have commercial potential, supporting a future revenue model built on providing enhanced value to businesses and stakeholders. The platform's ability to answer questions like "which are the most visited restaurants?" (BQ 14) or "how does popularity fluctuate?" (BQ 15) directly feeds into these potential revenue streams.
 
-**In essence, CampusBites leverages its implemented features and data-collection capabilities to solve immediate campus dining challenges, while simultaneously building a foundation for a sustainable business model centered on data-driven value for all stakeholders.**
-
 ## 1.2. Implemented features
 
 _This is a paragraph_
