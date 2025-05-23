@@ -105,7 +105,7 @@ f. External services
 
 | ID | Feature | Special feature | Sprint |
 |---|---|---|---|
-| 01 | Log in with Google | Authentication | Sprint 2 |
+| 01 | Log in with Google as user | Authentication | Sprint 2 |
 | 02 | Log out | Authentication | Sprint 3 |
 | 03 | View user profile |  | Sprint 2 |
 | 04 | Edit user profile |  | Sprint 2 |
@@ -128,6 +128,12 @@ f. External services
 | 21 | Receive reservation notifications | Answers type 2 questions - BQ 7<br>Context aware - Contextual Notifications | Sprint 3 |
 | 22 | View the alerts of saved restaurants |  | Sprint 2 |
 | 23 | View and vote an alert of a saved restaurant |  | Sprint 2 |
+| 24 | Log in with Google as a restaurant | Authentication | **Sprint 4** |
+| 25 | Create a restaurant's information |  | **Sprint 4** |
+| 26 | Update a restaurant's information |  | **Sprint 4** |
+| 27 | View the reservations of a restaurant |  | **Sprint 4** |
+| 28 | Cancel a reservation of a restaurant |  | **Sprint 4** |
+| 29 | Add a product of a restaurant |  | **Sprint 4** |
 
 # 4. BQs
 
