@@ -4,47 +4,58 @@
 
 ### 1.1. General Value Proposition
 
-#### 1.1.1. Problem Description
+#### 1.1.1. Problem Description (Concise Version)
 
-Navigating campus dining at Uniandes is often a challenge due to fragmented and inconsistent food information. Students, staff, and even vendors face hurdles:
-*   **For Diners:** Difficulty discovering diverse dining options, especially lesser-known or new spots. Finding accurate, up-to-date information on menus, hours, and specific location details (e.g., "the stall behind the engineering building") is reliant on word-of-mouth or outdated physical listings. This is compounded by a lack of transparency regarding ingredients, posing risks for those with dietary restrictions. High foot traffic at popular locations also leads to frustratingly long wait times.
-*   **For Vendors:** Limited online visibility, particularly for smaller or new establishments, makes it hard to attract customers beyond immediate foot traffic. Traditional advertising is often costly and ineffective within the campus ecosystem. Managing reservations eficiente y comunicar cambios o promociones de manera efectiva es un desafío constante.
+Navigating campus dining at Uniandes presents significant challenges for both diners and food vendors. Diners struggle with fragmented information, difficulty finding options aligning with dietary needs or budget, and a lack of transparency regarding real-time availability and wait times. Vendors, especially smaller ones, face issues with visibility, efficiently managing customer flow (including reservations and no-shows), and effectively communicating their offerings to the campus community. This results in a suboptimal and inefficient campus dining ecosystem.
 
-Without a centralized, community-driven, and digitally-enabled solution, the campus dining experience remains inefficient, difficult to navigate, and presents missed opportunities for both consumers and food providers.
+#### 1.1.2. Solution Description: CampusBites - A Unified Campus Dining Ecosystem
 
-#### 1.1.2. Solution Description
+CampusBites is a mobile platform meticulously designed to address these challenges by creating a centralized, community-driven, and data-informed dining ecosystem for Uniandes. Our solution leverages a suite of implemented features to deliver tangible value:
 
-CampusBites is a comprehensive, community-driven mobile platform designed to centralize and streamline the campus dining experience at Uniandes. It empowers both diners and vendors through a suite of intuitive features:
+**Core Platform & User Experience (Features 01-06, 08-11, 14-15, 17-20, 22-23):**
+*   **Seamless Authentication & Profile Management:** Secure Google Sign-In for both customers (Feature 01) and vendors (Feature 24), with profile viewing (Feature 03) and editing (Feature 04) capabilities. Users can also log out securely (Feature 02).
+*   **Comprehensive Discovery & Search:** Users can explore a homepage listing restaurants (Feature 06), search for specific restaurants (Feature 08), and view detailed food product information (Feature 14). Filters for food and dietary tags (Features 09, 10, 11) enhance discoverability.
+*   **Personalization & Engagement:** Users can save favorite products (Features 05, 15), make reservations (Feature 16), view their reservation history (Feature 20), and engage with community alerts (Features 22, 23) and restaurant reviews (Features 18, 19).
+*   **Context-Aware Information:** Real-time GPS integration provides restaurant distance (Feature 12, Context-Aware) and Google Maps routing (Feature 17, Sensors, External Services).
 
-**For Diners:**
-*   **Centralized Discovery:** Users can easily search for eateries by meal type (breakfast, lunch, snacks), dietary preferences (vegan, gluten-free, etc.), price range, and proximity, using intuitive text-based location descriptions (e.g., “Next to the red mural behind the engineering building”).
-*   **Rich Vendor Profiles:** Each vendor profile features crowdsourced reviews, photos, up-to-date menus, ingredient lists (where provided by vendors), and real-time operational updates (e.g., “Closed for renovations until Friday,” “New smoothie bowl added!”).
-*   **Personalization & Alerts:** Diners can subscribe to favorite spots for alerts on special offers, hour changes, or new menu items.
-*   **Efficient Reservations:** Users can make reservations directly through the app, reducing wait times at popular spots.
-*   **Offline Access:** Cached information ensures users can access essential details even without an internet connection.
-*   **Community Insights:** Features like "Student Favorite" or "Budget-Friendly" tags help highlight diverse options.
+**Smart & Data-Driven Features (Features 07, 12, 21; BQs 02, 06, 07, 11, 14-19, 22-24):**
+*   **Personalized Recommendations:** A smart feature offers restaurant recommendations tailored to user preferences (Feature 07).
+*   **Actionable Business Insights:** The platform is designed to answer critical business questions (BQs). For instance:
+    *   Understanding user preferences through "favorite ingredients" (BQ 02) and "dietary filter usage" (BQ 11).
+    *   Gauging the impact of reviews (BQ 06) and community updates (BQ 17).
+    *   Providing vendors and campus planners insights into "most visited restaurants" (BQ 14), "fluctuations in restaurant popularity" (BQ 15), "peak dining hours" (BQ 16), and "cancelled reservations per day" (BQ 23).
+    *   Identifying "top vendors adding products" (BQ 24) to foster engagement.
+*   **Contextual Notifications:** Users receive timely reservation notifications (Feature 21, BQ 07), enhancing the user experience and reducing missed appointments.
 
-**For Vendors:**
-*   **Enhanced Visibility:** A dedicated vendor portal allows eateries to register their restaurant, manage their profile, and gain visibility across the campus community, irrespective of their physical location or marketing budget.
-*   **Menu & Product Management:** Vendors can easily add, update, and showcase their products, including detailed descriptions, prices, and images. Ingredient information can be provided to cater to users with dietary needs.
-*   **Reservation Management:** A vendor-specific interface allows for viewing and managing incoming reservations. This includes:
-    *   **Pending Reservations:** View and prepare for upcoming bookings.
-    *   **Confirmation:** Mark reservations as "Confirmed" (completed by vendor).
-    *   **Cancellation:** Option to cancel reservations if necessary (e.g., unforeseen circumstances).
-    *   **Missed Reservations:** Automatically identifies and lists reservations that have passed their scheduled time without being confirmed or cancelled, providing insights into no-shows.
-*   **Direct Communication:** Tools to post real-time updates about availability, special offers, or operational changes directly to their subscribed users and on their profile.
+**Vendor Empowerment Suite (Features 24-29; BQs 15, 16, 23, 24):**
+*   **Dedicated Vendor Portal:** Easy onboarding for vendors via Google Sign-In (Feature 24).
+*   **Restaurant & Menu Management:** Vendors can create (Feature 25), update (Feature 26) their restaurant information, and add new products to their menu (Feature 29), ensuring information is current and attractive.
+*   **Efficient Reservation Handling:** Vendors can view all their restaurant reservations (Feature 27), cancel reservations when necessary (Feature 28), and implicitly gain insights into "Missed Reservations" (a sub-feature of viewing past, unconfirmed reservations), helping them manage capacity and understand customer behavior related to BQ 23.
 
-**Community-Driven Ecosystem:**
-The platform thrives on collaboration. Diners, vendors, and staff contribute by updating details, leaving reviews, and sharing accurate location cues, ensuring the information remains fresh and reliable. This model promotes equitable visibility for all establishments, from well-known cafeterias to hidden gems, fostering a more inclusive, dynamic, and transparent campus food culture.
+**Data Collection & Analytics for Continuous Improvement (BQs 01, 03-05, 09, 10, 12):**
+The app actively collects data to monitor performance (e.g., "app crash frequency" BQ 03, "image loading failures" BQ 04, "recommendation display time" BQ 01) and user engagement (e.g., "time spent in recommendations" BQ 05, "underutilized core functionalities" BQ 09, "filter application percentage" BQ 10, "reservation feature usage" BQ 12). This data is crucial for iterative improvement of the platform and user experience.
 
 #### 1.1.3. Value Proposition
 
-**CampusBites revolutionizes the Uniandes dining experience by connecting the entire campus community through a unified, intelligent, and user-centric platform.**
+**CampusBites delivers a multi-faceted value proposition by transforming the Uniandes dining landscape through its implemented features, data-driven insights, and a clear (though yet to be detailed) revenue model focus:**
 
-*   **For Diners:** We eliminate the guesswork and frustration of finding the right meal. CampusBites provides a reliable, comprehensive, and real-time guide to all campus food options, complete with peer reviews, detailed location guidance, and crucial dietary information. Make reservations effortlessly, discover hidden gems, and stay informed, all with offline accessibility for core information.
-*   **For Vendors:** We empower food businesses of all sizes with the digital tools to thrive. CampusBites offers a free, easy-to-use platform to showcase your offerings, manage products, handle reservations efficiently (including insights into missed bookings), and directly engage with a targeted campus audience, leveling the playing field and boosting your visibility.
+*   **For Diners: An Informed, Convenient, and Personalized Dining Navigator.**
+    *   **Value:** CampusBites centralizes all campus food information, offering powerful search, filtering (Features 08, 11), and personalized recommendations (Feature 07). Users save time, reduce uncertainty, and can confidently find options matching their dietary needs and preferences, supported by real-time data like distance (Feature 12) and community reviews (Feature 18). Reservation capabilities (Feature 16) and contextual notifications (Feature 21, BQ 07) streamline planning and reduce wait times.
+    *   **Justification:** Implemented features like comprehensive search, user profiles, saved items, reservation system, and GPS-based context directly address the diner's pain points of fragmented information and inefficient discovery.
 
-Unlike generic food apps, CampusBites is tailored to the unique Uniandes environment, fostering a collaborative ecosystem where accurate information, equitable vendor exposure, and a seamless dining journey benefit everyone. We transform campus dining from a daily challenge into an informed, efficient, and enjoyable experience.
+*   **For Vendors: Enhanced Visibility, Operational Efficiency, and Customer Engagement.**
+    *   **Value:** CampusBites provides a dedicated platform for vendors to easily manage their online presence (Features 25, 26), showcase products (Feature 29), and efficiently handle reservations (Features 27, 28), including understanding patterns of "missed" or cancelled bookings (related to BQ 23). This increases their reach to the campus community without significant marketing overhead.
+    *   **Justification:** The vendor-specific features (authentication, profile/product management, reservation oversight) directly empower businesses, especially smaller ones, to compete effectively and manage their operations smoothly. Insights from BQs (15, 16, 23, 24) can further guide their business strategies.
+
+*   **For CampusBites (The App/Business): A Sustainable, Data-Rich Platform for Continuous Growth.**
+    *   **Value:** By collecting data on user behavior, feature usage, and vendor activity (numerous BQs implemented), CampusBites can continuously refine its offerings, optimize user experience, and identify opportunities for new features or services. This data also forms the foundation for future revenue streams.
+    *   **Proposed Revenue Model (High-Level Justification):** While specific monetization is TBD, the platform's value to vendors (increased visibility, customer engagement tools) and the rich dataset on campus dining trends create opportunities for:
+        *   **Premium Vendor Features:** Offering advanced analytics (derived from BQs 14, 15, 16, 23, 24), promotional tools, or priority listings for a subscription fee.
+        *   **Targeted Promotions:** Allowing vendors to run targeted in-app promotions based on collected user data (with user consent and privacy considerations).
+        *   **Data Insights as a Service:** Providing anonymized, aggregated data on campus dining trends to Uniandes administration or larger food service providers for planning and optimization.
+    *   **Justification:** The implemented features for both users and vendors create a valuable ecosystem. The BQs are designed not just for app improvement but also to generate insights that have commercial potential, supporting a future revenue model built on providing enhanced value to businesses and stakeholders. The platform's ability to answer questions like "which are the most visited restaurants?" (BQ 14) or "how does popularity fluctuate?" (BQ 15) directly feeds into these potential revenue streams.
+
+**In essence, CampusBites leverages its implemented features and data-collection capabilities to solve immediate campus dining challenges, while simultaneously building a foundation for a sustainable business model centered on data-driven value for all stakeholders.**
 
 ## 1.2. Implemented features
 
