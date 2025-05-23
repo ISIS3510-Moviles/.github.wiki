@@ -247,6 +247,16 @@ Firebase APK for Kotlin: EMPTY LINK
 
 ## Sara Cárdenas' Contributions:
 
+- Implement new feature and new view
+
+- Do some minor fixes
+
+- Write about Flutter strategies
+
+- Design, justify and implement micro-optimizations for Flutter
+
+- Implement business question #9
+
 - Prepare the ethics video script and record my speech
 
 - Write my contribution report
