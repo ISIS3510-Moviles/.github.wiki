@@ -265,6 +265,8 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Implement BQ #15 and expose it on the dashboard.
 
+- Implemented reservations for vendors feature.
+
 - Record ethics video
 
 - Write my contribution report
