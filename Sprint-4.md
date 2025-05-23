@@ -1,22 +1,50 @@
 # Sprint 4
 
-# 1. Value proposition
+## 1. Value Proposition
 
-## 1.1. General value proposition
+### 1.1. General Value Proposition
 
-### 1.1.1. Problem description
+#### 1.1.1. Problem Description
 
-Uniandes campus often suffer from fragmented and inconsistent food information, making it difficult for students and staff to discover dining options efficiently. Many eateries lack online visibility, relying on word-of-mouth or outdated listings, leading to missed opportunities for both vendors and consumers. Limited ingredient transparency poses risks for individuals with dietary restrictions, while high foot traffic at popular spots results in long wait times. Additionally, small or lesser-known vendors struggle to attract customers due to prime-location bias and costly advertising. Without a centralized, community-driven solution, campus dining remains inefficient, inequitable, and difficult to navigate.
+Navigating campus dining at Uniandes is often a challenge due to fragmented and inconsistent food information. Students, staff, and even vendors face hurdles:
+*   **For Diners:** Difficulty discovering diverse dining options, especially lesser-known or new spots. Finding accurate, up-to-date information on menus, hours, and specific location details (e.g., "the stall behind the engineering building") is reliant on word-of-mouth or outdated physical listings. This is compounded by a lack of transparency regarding ingredients, posing risks for those with dietary restrictions. High foot traffic at popular locations also leads to frustratingly long wait times.
+*   **For Vendors:** Limited online visibility, particularly for smaller or new establishments, makes it hard to attract customers beyond immediate foot traffic. Traditional advertising is often costly and ineffective within the campus ecosystem. Managing reservations eficiente y comunicar cambios o promociones de manera efectiva es un desafío constante.
 
-### 1.1.2. Solution description
+Without a centralized, community-driven, and digitally-enabled solution, the campus dining experience remains inefficient, difficult to navigate, and presents missed opportunities for both consumers and food providers.
 
-The Campus Bites App addresses the fragmentation of gastronomic offerings around the university by creating a centralized, community-driven platform. The app uses text-based location descriptions (e.g., “Next to the red mural behind the engineering building” or “Second floor of the student union, left of the vending machines”) to guide users to food spots efficiently. Users can search for eateries by meal type (breakfast, lunch, snacks), dietary preferences (vegan, gluten-free), price range, and proximity. Each vendor profile includes crowdsourced reviews, photos, ingredient lists, and real-time updates (e.g., “Closed for renovations until Friday” or “New smoothie bowl added!”). Students and staff can subscribe to their favorite spots to receive alerts about special offers, hours, or menu changes, and reservations can be made directly through the app to avoid wait times. By aggregating scattered information into one intuitive interface, the app eliminates the need for word-of-mouth discovery and empowers users to explore diverse options confidently.
+#### 1.1.2. Solution Description
 
-The app fosters a sustainable ecosystem by prioritizing community collaboration. Vendors, students, and staff contribute to the platform by updating details, leaving reviews, and sharing directions, ensuring accuracy and freshness. Small or hidden vendors gain visibility through tags like “Student Favorite” or “Budget-Friendly,” reducing reliance on expensive advertising. For users with dietary restrictions, ingredient transparency and filters minimize the risk of allergen exposure, while time-strapped individuals benefit from quick searches (e.g., “Coffee under $2 near me”). By decentralizing discovery from prime-location bias, the app promotes equitable growth for all establishments and transforms the campus food culture into a more inclusive, dynamic, and transparent experience. This approach not only solves the immediate problem of fragmented information but also strengthens the local economy and community ties.
+CampusBites is a comprehensive, community-driven mobile platform designed to centralize and streamline the campus dining experience at Uniandes. It empowers both diners and vendors through a suite of intuitive features:
 
-### 1.1.3. Value proposal
+**For Diners:**
+*   **Centralized Discovery:** Users can easily search for eateries by meal type (breakfast, lunch, snacks), dietary preferences (vegan, gluten-free, etc.), price range, and proximity, using intuitive text-based location descriptions (e.g., “Next to the red mural behind the engineering building”).
+*   **Rich Vendor Profiles:** Each vendor profile features crowdsourced reviews, photos, up-to-date menus, ingredient lists (where provided by vendors), and real-time operational updates (e.g., “Closed for renovations until Friday,” “New smoothie bowl added!”).
+*   **Personalization & Alerts:** Diners can subscribe to favorite spots for alerts on special offers, hour changes, or new menu items.
+*   **Efficient Reservations:** Users can make reservations directly through the app, reducing wait times at popular spots.
+*   **Offline Access:** Cached information ensures users can access essential details even without an internet connection.
+*   **Community Insights:** Features like "Student Favorite" or "Budget-Friendly" tags help highlight diverse options.
 
-CampusBites transforms the way students and staff navigate campus dining by centralizing food discovery into a single, user-driven platform. By leveraging real-time updates, crowdsourced reviews, and text-based location descriptions, the app eliminates the frustration of outdated or incomplete information, making it easier to find meals that match dietary needs, budgets, and schedules. Unlike conventional food discovery platforms, CampusBites prioritizes hidden vendors and equitable visibility, ensuring that small businesses receive the same exposure as well-known eateries. With features like allergen filters, wait-time estimates, and offline accessibility, the platform enhances efficiency, inclusivity, and transparency, ultimately creating a seamless and informed dining experience for the entire university community.
+**For Vendors:**
+*   **Enhanced Visibility:** A dedicated vendor portal allows eateries to register their restaurant, manage their profile, and gain visibility across the campus community, irrespective of their physical location or marketing budget.
+*   **Menu & Product Management:** Vendors can easily add, update, and showcase their products, including detailed descriptions, prices, and images. Ingredient information can be provided to cater to users with dietary needs.
+*   **Reservation Management:** A vendor-specific interface allows for viewing and managing incoming reservations. This includes:
+    *   **Pending Reservations:** View and prepare for upcoming bookings.
+    *   **Confirmation:** Mark reservations as "Confirmed" (completed by vendor).
+    *   **Cancellation:** Option to cancel reservations if necessary (e.g., unforeseen circumstances).
+    *   **Missed Reservations:** Automatically identifies and lists reservations that have passed their scheduled time without being confirmed or cancelled, providing insights into no-shows.
+*   **Direct Communication:** Tools to post real-time updates about availability, special offers, or operational changes directly to their subscribed users and on their profile.
+
+**Community-Driven Ecosystem:**
+The platform thrives on collaboration. Diners, vendors, and staff contribute by updating details, leaving reviews, and sharing accurate location cues, ensuring the information remains fresh and reliable. This model promotes equitable visibility for all establishments, from well-known cafeterias to hidden gems, fostering a more inclusive, dynamic, and transparent campus food culture.
+
+#### 1.1.3. Value Proposition
+
+**CampusBites revolutionizes the Uniandes dining experience by connecting the entire campus community through a unified, intelligent, and user-centric platform.**
+
+*   **For Diners:** We eliminate the guesswork and frustration of finding the right meal. CampusBites provides a reliable, comprehensive, and real-time guide to all campus food options, complete with peer reviews, detailed location guidance, and crucial dietary information. Make reservations effortlessly, discover hidden gems, and stay informed, all with offline accessibility for core information.
+*   **For Vendors:** We empower food businesses of all sizes with the digital tools to thrive. CampusBites offers a free, easy-to-use platform to showcase your offerings, manage products, handle reservations efficiently (including insights into missed bookings), and directly engage with a targeted campus audience, leveling the playing field and boosting your visibility.
+
+Unlike generic food apps, CampusBites is tailored to the unique Uniandes environment, fostering a collaborative ecosystem where accurate information, equitable vendor exposure, and a seamless dining journey benefit everyone. We transform campus dining from a daily challenge into an informed, efficient, and enjoyable experience.
 
 ## 1.2. Implemented features
 
