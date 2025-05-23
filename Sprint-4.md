@@ -48,7 +48,7 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 
 
-**Results of profiling tool before micro-optimization:**
+**Results of profiling tool before implementation:**
 
 
 
@@ -56,7 +56,7 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 
 
-**Results of profiling tool after micro-optimization:**
+**Results of profiling tool after implementation:**
 
 
 
@@ -72,7 +72,7 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 
 
-**Results of profiling tool before micro-optimization:**
+**Results of profiling tool before implementation:**
 
 
 
@@ -80,42 +80,56 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 
 
-**Results of profiling tool after micro-optimization:**
+**Results of profiling tool after implementation:**
 
 
 
 
-# 7. List of all functionalities and design details:
+# 3. List of features:
 
-## 7.1 Features
+## 3.1. List of special features
+
+a. Sensors
+
+b. Answers type 2 questions
+
+c. Context aware
+
+d. Smart features
+
+e. Authentication
+
+f. External services
+
+## 3.2. Features
 
 | ID | Feature | Special feature | Sprint |
 |---|---|---|---|
 | 01 | Log in with Google | Authentication | Sprint 2 |
-| 02 | Log out | Authentication | Sprint 2 and 3 |
+| 02 | Log out | Authentication | Sprint 3 |
 | 03 | View user profile |  | Sprint 2 |
 | 04 | Edit user profile |  | Sprint 2 |
-| 05 | View saved products |  | Sprint 2 and 3 |
+| 05 | View saved products |  | Sprint 3 |
 | 06 | View home page (list of restaurants) |  | Sprint 2 |
 | 07 | View restaurant recommendations | Smart feature - Personalized recommendations | Sprint 2 |
-| 08 | Search restaurants |  | Sprint 2 and 3 |
+| 08 | Search restaurants |  | Sprint 3 |
 | 09 | View the list of food tags |  | Sprint 2 |
 | 10 | View the detail of a food tag (restaurants and products) |  | Sprint 2 |
-| 11 | Apply filters (food and dietary tags) |  | Sprint 2 and 3 |
+| 11 | Apply filters (food and dietary tags) |  | Sprint 2 |
 | 12 | View the general information of a restaurant | Sensors - GPS<br>Answers type 2 questions - BQ 22<br>Context aware - Distance | Sprint 2 |
 | 13 | View the list of food products of a restaurant |  | Sprint 2 |
 | 14 | View the detail of a food product |  | Sprint 2 |
-| 15 | Save a product |  | Sprint 2 and 3 |
-| 16 | Make a reservation |  | Sprint 2 and 3 |
+| 15 | Save a product |  | Sprint 3 |
+| 16 | Make a reservation |  | Sprint 2 |
 | 17 | View the restaurant's location with Google Maps and route indications | Sensors - GPS<br>External services - Google Maps<br>Context aware - Live location | Sprint 2 |
 | 18 | View the reviews of a restaurant |  | Sprint 2 |
 | 19 | Write a review |  | Sprint 2 |
-| 20 | View the user's reservations |  | Sprint 2 and 3 |
-| 21 | Receive reservation notifications | Answers type 2 questions - BQ 7<br>Context aware - Contextual Notifications | Sprint 2 and 3 |
+| 20 | View the user's reservations |  | Sprint 3 |
+| 21 | Receive reservation notifications | Answers type 2 questions - BQ 7<br>Context aware - Contextual Notifications | Sprint 3 |
 | 22 | View the alerts of saved restaurants |  | Sprint 2 |
 | 23 | View and vote an alert of a saved restaurant |  | Sprint 2 |
 
-## 7.2 BQs
+## 4. BQs
 
 | #  | Question | Type | Justification | When it was implemented? | Who implemented it? |
 |----|----------|------|--------------|---------------------------|---------------------|
@@ -144,21 +158,47 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 | 23  | What is the number of cancelled reservations per day of the week? | 3/4 | This metric provides clearer insights into user behavior patterns across the week. It helps identify specific days with higher cancellation rates, which can inform staffing, pricing strategies, or UX improvements. It can also guide the development of features like more flexible cancellation policies on certain days. | Sprint 3 | Carlos Díaz | 
 | 24  | Who are the top 5 vendors adding the most products to their restaurant profiles each month? | 4 | This question collects data to identify the most active vendors in terms of product uploads. It helps detect highly engaged partners, inform reward programs, and prioritize support or promotions for top contributors. | **Sprint 4** | **Carlos Díaz** |  
 
-## 7.3 Eventual connectivity strategies
+# 5. Eventual connectivity strategies
 
-## 7.4 Local storage strategies
+## 5.1. Design
 
-## 7.5 Multi-threading strategies
+## 5.3. Flutter
 
-## 7.6 Caching strategies
+## 5.3. Kotlin
 
-# 9. App
+# 6. Local storage strategies
 
-## 9.1 APK link
+## 6.1. Flutter
 
-# Ethics
+## 6.2. Kotlin
 
-# Contribution
+# 7. Multi-threading / Concurrency strategies
+
+## 7.1. Flutter
+
+## 7.2. Kotlin
+
+## 8. Caching strategies
+
+## 8.1. Flutter
+
+## 8.2. Kotlin
+
+# 9. Ethics video
+
+The video is found in the S4 folder of this repository
+
+[Link video EMPTY LINK]()
+
+[Link Canvas Video  EMPTY LINK]()
+
+# 10. Invitation to the app
+
+Firebase APK for Flutter: EMPTY LINK
+
+Firebase APK for Kotlin: EMPTY LINK
+
+# 11. Contribution Report
 
 > [!NOTE]  
 > All the members of the group were working together in the development of all artifacts. Some of them were focused on a specific artifact, but everyone had a contribution in each artifact.
@@ -196,6 +236,8 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 ## Elkin Cuello's Contributions:
 
 - Record ethics video
+
+- Write my contribution report
 
 ## Wilmer Arévalo's contributions:
 
