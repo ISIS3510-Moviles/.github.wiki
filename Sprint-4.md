@@ -1,34 +1,119 @@
-# 2. Value proposition
+# Sprint 4
 
-# 3. Design, implement and justify micro-optimization strategies within the app
+# 1. Value proposition
+
+## 1.1. General value proposition
+
+### 1.1.1. Problem description
+
+Uniandes campus often suffer from fragmented and inconsistent food information, making it difficult for students and staff to discover dining options efficiently. Many eateries lack online visibility, relying on word-of-mouth or outdated listings, leading to missed opportunities for both vendors and consumers. Limited ingredient transparency poses risks for individuals with dietary restrictions, while high foot traffic at popular spots results in long wait times. Additionally, small or lesser-known vendors struggle to attract customers due to prime-location bias and costly advertising. Without a centralized, community-driven solution, campus dining remains inefficient, inequitable, and difficult to navigate.
+
+### 1.1.2. Solution description
+
+The Campus Bites App addresses the fragmentation of gastronomic offerings around the university by creating a centralized, community-driven platform. The app uses text-based location descriptions (e.g., “Next to the red mural behind the engineering building” or “Second floor of the student union, left of the vending machines”) to guide users to food spots efficiently. Users can search for eateries by meal type (breakfast, lunch, snacks), dietary preferences (vegan, gluten-free), price range, and proximity. Each vendor profile includes crowdsourced reviews, photos, ingredient lists, and real-time updates (e.g., “Closed for renovations until Friday” or “New smoothie bowl added!”). Students and staff can subscribe to their favorite spots to receive alerts about special offers, hours, or menu changes, and reservations can be made directly through the app to avoid wait times. By aggregating scattered information into one intuitive interface, the app eliminates the need for word-of-mouth discovery and empowers users to explore diverse options confidently.
+
+The app fosters a sustainable ecosystem by prioritizing community collaboration. Vendors, students, and staff contribute to the platform by updating details, leaving reviews, and sharing directions, ensuring accuracy and freshness. Small or hidden vendors gain visibility through tags like “Student Favorite” or “Budget-Friendly,” reducing reliance on expensive advertising. For users with dietary restrictions, ingredient transparency and filters minimize the risk of allergen exposure, while time-strapped individuals benefit from quick searches (e.g., “Coffee under $2 near me”). By decentralizing discovery from prime-location bias, the app promotes equitable growth for all establishments and transforms the campus food culture into a more inclusive, dynamic, and transparent experience. This approach not only solves the immediate problem of fragmented information but also strengthens the local economy and community ties.
+
+### 1.1.3. Value proposal
+
+CampusBites transforms the way students and staff navigate campus dining by centralizing food discovery into a single, user-driven platform. By leveraging real-time updates, crowdsourced reviews, and text-based location descriptions, the app eliminates the frustration of outdated or incomplete information, making it easier to find meals that match dietary needs, budgets, and schedules. Unlike conventional food discovery platforms, CampusBites prioritizes hidden vendors and equitable visibility, ensuring that small businesses receive the same exposure as well-known eateries. With features like allergen filters, wait-time estimates, and offline accessibility, the platform enhances efficiency, inclusivity, and transparency, ultimately creating a seamless and informed dining experience for the entire university community.
+
+## 1.2. Implemented features
+
+
+
+## 1.3. Implemented BQs
+
+
+
+## 1.4. Proposed Revenue Model
+
+CampusBites operates on a freemium model, ensuring accessibility for all students and staff while offering value-added services for vendors. Small vendors can create free listings, benefiting from increased visibility, while premium features such as enhanced placement in search results, promotional banners, and targeted discount campaigns are available through a subscription model. Additionally, the platform generates revenue through in-app advertising, allowing businesses to reach a highly engaged audience with relevant promotions and offers. A commission-based model is applied to in-app reservations and exclusive vendor deals, ensuring sustainable monetization without compromising the platform’s community-driven ethos.
+
+## 1.5. Collected data
+
+
+
+# 2. Micro-optimizations
+
+## 2.1. Flutter
+
+### MO-F-1: Name
+
+**Design:**
+
+
+
+**Code before implementation:**
+
+
+
+**Results of profiling tool before micro-optimization:**
+
+
+
+**Code after implementation:**
+
+
+
+**Results of profiling tool after micro-optimization:**
+
+
+
+## 2.2. Kotlin
+
+### MO-K-1: Name
+
+**Design:**
+
+
+
+**Code before implementation:**
+
+
+
+**Results of profiling tool before micro-optimization:**
+
+
+
+**Code after implementation:**
+
+
+
+**Results of profiling tool after micro-optimization:**
+
+
+
 
 # 7. List of all functionalities and design details:
 
 ## 7.1 Features
 
-| ID | Feature | Special feature |
-|---|---|---|
-| 01 | Log in with Google | Authentication |
-| 02 | View User Profile |  |
-| 03 | Edit User Profile |  |
-| 04 | View saved restaurants |  |
-| 05 | View the detail of a food product |  |
-| 06 | View home page (search bar, food categories, restaurant recommendations) | Smart feature - Personalized recommendations |
-| 07 | Seach food items |  |
-| 08 | Search restaurants |  |
-| 09 | Apply filters (food and preferences) |  |
-| 10 | View the food items of a category |  |
-| 11 | View the restaurants of a category |  |
-| 12 | View the general information of a restaurant | Sensors - GPS<br>Answers type 2 questions - BQ 22<br>Context aware - Location |
-| 13 | View the food items of a restaurant |  |
-| 14 | Book a restaurant's table or spot |  |
-| 15 | View the restaurant's location with Google Maps and route indications | Sensors - GPS<br>External services - Google Maps |
-| 16 | View the reviews of a restaurant |  |
-| 17 | Write a review |  |
-| 18 | View the alerts of saved restaurants |  |
-| 19 | View and vote an alert of a saved restaurant |  |
-| 20 | Report a review |  |
-| 21 | Receive notifications | Answers type 2 questions - BQ 7<br>Context aware - Contextual Notifications |
+| ID | Feature | Special feature | Sprint |
+|---|---|---|---|
+| 01 | Log in with Google | Authentication | Sprint 2 |
+| 02 | Log out | Authentication | Sprint 2 and 3 |
+| 03 | View user profile |  | Sprint 2 |
+| 04 | Edit user profile |  | Sprint 2 |
+| 05 | View saved products |  | Sprint 2 and 3 |
+| 06 | View home page (list of restaurants) |  | Sprint 2 |
+| 07 | View restaurant recommendations | Smart feature - Personalized recommendations | Sprint 2 |
+| 08 | Search restaurants |  | Sprint 2 and 3 |
+| 09 | View the list of food tags |  | Sprint 2 |
+| 10 | View the detail of a food tag (restaurants and products) |  | Sprint 2 |
+| 11 | Apply filters (food and dietary tags) |  | Sprint 2 and 3 |
+| 12 | View the general information of a restaurant | Sensors - GPS<br>Answers type 2 questions - BQ 22<br>Context aware - Distance | Sprint 2 |
+| 13 | View the list of food products of a restaurant |  | Sprint 2 |
+| 14 | View the detail of a food product |  | Sprint 2 |
+| 15 | Save a product |  | Sprint 2 and 3 |
+| 16 | Make a reservation |  | Sprint 2 and 3 |
+| 17 | View the restaurant's location with Google Maps and route indications | Sensors - GPS<br>External services - Google Maps<br>Context aware - Live location | Sprint 2 |
+| 18 | View the reviews of a restaurant |  | Sprint 2 |
+| 19 | Write a review |  | Sprint 2 |
+| 20 | View the user's reservations |  | Sprint 2 and 3 |
+| 21 | Receive reservation notifications | Answers type 2 questions - BQ 7<br>Context aware - Contextual Notifications | Sprint 2 and 3 |
+| 22 | View the alerts of saved restaurants |  | Sprint 2 |
+| 23 | View and vote an alert of a saved restaurant |  | Sprint 2 |
 
 ## 7.2 BQs
 
