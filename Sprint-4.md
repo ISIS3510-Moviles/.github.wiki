@@ -129,7 +129,7 @@ f. External services
 | 22 | View the alerts of saved restaurants |  | Sprint 2 |
 | 23 | View and vote an alert of a saved restaurant |  | Sprint 2 |
 
-## 4. BQs
+# 4. BQs
 
 | #  | Question | Type | Justification | When it was implemented? | Who implemented it? |
 |----|----------|------|--------------|---------------------------|---------------------|
@@ -162,35 +162,53 @@ f. External services
 
 ## 5.1. Design
 
+
+
 ## 5.3. Flutter
 
+
+
 ## 5.3. Kotlin
+
+
 
 # 6. Local storage strategies
 
 ## 6.1. Flutter
 
+
+
 ## 6.2. Kotlin
+
+
 
 # 7. Multi-threading / Concurrency strategies
 
 ## 7.1. Flutter
 
+
+
 ## 7.2. Kotlin
+
+
 
 ## 8. Caching strategies
 
 ## 8.1. Flutter
 
+
+
 ## 8.2. Kotlin
+
+
 
 # 9. Ethics video
 
 The video is found in the S4 folder of this repository
 
-[Link video EMPTY LINK]()
+Link video: EMPTY LINK
 
-[Link Canvas Video  EMPTY LINK]()
+Link Canvas Video: EMPTY LINK
 
 # 10. Invitation to the app
 
