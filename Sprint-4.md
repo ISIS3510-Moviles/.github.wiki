@@ -213,6 +213,65 @@ f. External services
 
 ## 5.3. Kotlin
 
+### 5.3.1 Overview
+
+For Sprint 4, Kotlin features for vendors, including restaurant creation, product management, and reservation oversight, have been designed with robust eventual connectivity. The primary goals are to ensure data integrity, provide a seamless user experience even with intermittent network, and guarantee that vendor actions are eventually synced with the backend. This involves strategies like cache-first for displaying data, offline queueing for mutations (creates, updates, deletes), and clear user feedback regarding connection status and pending operations.
+
+### 5.3.2 Scenarios
+
+| ID | K-S4-01 |
+|---|---|
+| **Title** | Vendor Manages Restaurant Reservations (View, Confirm, Cancel) |
+| **Event description** | A vendor views their list of reservations, attempts to confirm/complete a reservation, or cancel a reservation. Network connectivity may be intermittent or unavailable. |
+| **System response** | **Viewing Reservations (Online/Offline):**<br>1. Reservation list is immediately fetched from the local Room database cache and displayed (Cache-First).<br>2. Concurrently, a network request attempts to fetch the latest reservations. If successful, the Room cache is updated, and the UI refreshes reactively.<br>3. If offline, the UI displays data from the Room cache. User details associated with reservations are also attempted from a local Room cache (`users_cache`); if not found and offline, placeholders are used.<br>**Confirming/Cancelling (Online):**<br>1. Action is sent to the backend API directly.<br>2. On success, the local Room cache for the specific reservation is updated with the new status, and the UI reflects this.<br>**Confirming/Cancelling (Offline):**<br>1. The app detects no network connection.<br>2. The intended action (e.g., confirm reservation ID 'XYZ') is added to a persistent **RealmDB queue** (e.g., `PendingCompletionLocalDataSource`).<br>3. User is notified that the action is queued.<br>**Going Online (Synchronization):**<br>1. When connectivity is restored, the system processes the RealmDB queue.<br>2. Queued actions are sent to the backend API.<br>3. On successful API sync, the local Room cache for the reservation is updated, and the item is removed from the RealmDB queue. UI updates. |
+| **Possible antipatterns** | • Stale reservation list if network updates fail silently for extended periods.<br>• Conflict if a reservation is modified by the user (e.g., user cancels) while a vendor's offline action on the same reservation is pending.<br>• Large RealmDB queue if offline for a very long time. |
+| **Caching and retrieving strategy** | • **Reservation List:** Cache-First (Room), then Network Update.<br>• **User Details for List:** Cache-First (Room), then Network Update on miss.<br>• **Reservation Actions:** Offline Action Queueing (Write-Behind) using RealmDB. |
+| **Storage type** | • Room Database (for `ReservationEntity`, `UserEntity` cache).<br>• RealmDB (for `PendingCompletionRealmModel`, `PendingCancellationRealmModel` queues). |
+| **Stored data type** | • `List<ReservationDomain>` (from Room).<br>• `UserDomain` (simplified, from Room user cache).<br>• `reservationId` and action type (in RealmDB queues). |
+
+| ID | K-S4-02 |
+|---|---|
+| **Title** | Vendor Creates/Edits/Deletes a Product for their Restaurant |
+| **Event description** | A vendor attempts to create a new product, edit an existing one, or delete a product. Network connectivity may be lost during or before the operation. The screen aims to show the most up-to-date product list when possible. |
+| **System response** | **Viewing Product List (Online/Offline):**<br>1. The app attempts to fetch the product list for the vendor's restaurant from the **network first**.<br>2. If successful, the list is displayed and potentially cached locally (e.g., in Room or an in-memory cache for the current session).<br>3. If the network call fails (e.g., offline), the app falls back to displaying the **last successfully fetched and cached list** of products.<br>4. User is informed if viewing cached/stale data.<br>**Creating/Editing/Deleting a Product (Online):**<br>1. The CUD (Create, Update, Delete) operation is sent directly to the backend API.<br>2. On success, the local cache (if used for display) is invalidated or updated to reflect the change, and the UI refreshes.<br>**Creating/Editing/Deleting a Product (Offline):**<br>1. The app detects no network connection or the API call fails due to network issues.<br>2. The product CUD operation (e.g., new product data, product ID for update/delete, type of operation) is saved to a **persistent local queue** (e.g., using RealmDB or a dedicated Room table for pending product operations).<br>3. User is notified that the operation is queued and will be synced.<br>4. The UI might optimistically update to reflect the change locally (e.g., show the new product in a "pending sync" state, or remove a deleted product), or wait for sync confirmation.<br>**Going Online (Synchronization):**<br>1. When connectivity is restored, the system processes the pending product operations queue.<br>2. Each queued operation is sent to the backend API.<br>3. On successful API sync, the item is removed from the queue. The main product list might be re-fetched or the local cache updated to ensure consistency. |
+| **Possible antipatterns** | • Conflicts if product data is edited on multiple devices offline.<br>• UI inconsistency if optimistic updates are not handled carefully with sync failures.<br>• Stale product list displayed if the "Network falling back to cache" strategy doesn't refresh the cache often enough when online. |
+| **Caching and retrieving strategy** | • **Product List Display:** Network-First, falling back to Cache (e.g., Room or session-based in-memory cache).<br>• **Product CUD Operations:** Offline Action Queueing (Write-Behind) using a persistent local queue (e.g., RealmDB or Room). |
+| **Storage type** | • For Product List Cache: Room Database or In-memory (session-based).<br>• For Pending Product Operations Queue: RealmDB or Room Database. |
+| **Stored data type** | • `List<ProductDomain>` (for display cache).<br>• Serialized Product data and operation type (for pending queue). |
+
+| ID | K-S4-03 |
+|---|---|
+| **Title** | Vendor Creates Their Restaurant Profile |
+| **Event description** | A new vendor, after logging in, attempts to create their restaurant profile (name, description, location details, etc.). Network may be unavailable. |
+| **System response** | **Creating Restaurant (Online):**<br>1. Vendor fills in the restaurant details form.<br>2. On submission, the data is sent directly to the backend API to create the restaurant.<br>3. On success, the vendor is notified, and the app may navigate to the vendor dashboard or restaurant management screen. The created restaurant data (including its new ID from backend) is likely saved to the vendor's `UserDomain` (in `UserSessionRepository` via `AuthRepository`) and potentially a local cache if restaurants are generally cached.<br>**Creating Restaurant (Offline):**<br>1. Vendor fills in the restaurant details form.<br>2. On submission, if the app detects no network or the API call fails, the complete restaurant creation payload is **saved to a persistent local storage** (e.g., a dedicated DataStore Preferences entry, or a specific table in Room/RealmDB designed for a single pending restaurant creation).<br>3. The user is informed that their restaurant information is saved locally and will be submitted when connectivity is restored.<br>4. The app might restrict access to further vendor functionalities that depend on a created restaurant ID until the creation is successfully synced.<br>**Going Online (Synchronization):**<br>1. When connectivity is restored, the system checks for any pending restaurant creation data in local storage.<br>2. If found, it attempts to submit this data to the backend API.<br>3. On successful API sync: <br>    a. The locally stored pending creation data is cleared.<br>    b. The vendor's `UserDomain` is updated with the `vendorRestaurantId` received from the backend (via `AuthRepository` and `UserSessionRepository`).<br>    c. The vendor is notified of the successful creation.<br>4. If API sync fails, the data remains in local storage for a retry, or the user is prompted to review and resubmit. |
+| **Possible antipatterns** | • User confusion if they can't access vendor features immediately after "creating" restaurant offline.<br>• Data validation issues if data saved offline becomes invalid by the time it's synced (e.g., chosen restaurant name now taken).<br>• No clear indication of pending sync status. |
+| **Caching and retrieving strategy** | • **Restaurant Creation Data:** Local Persistent Save for Offline Submission (Write-Behind). No "cache" for display is relevant until the restaurant is successfully created on the backend. |
+| **Storage type** | • For Pending Restaurant Creation: DataStore Preferences (for a single pending object), or Room/RealmDB (if a more structured queue is needed, though less likely for a one-time creation). |
+| **Stored data type** | • Serialized `RestaurantDomain` or `CreateRestaurantDTO` object. |
+
+### 5.3.3 Implementation
+
+*   **Connectivity Monitoring:** `ConnectivityMonitor` (using `ConnectivityManager`) is injected and observed in ViewModels or Repositories to react to network status changes.
+*   **Local Persistent Storage:**
+    *   **Room Database (`AppDatabase`):** Used as the primary persistent cache for lists of data like `ReservationEntity` and `UserEntity` (for customer details). Data is exposed via `Flow` for reactive updates. `OnConflictStrategy.REPLACE` is standard for cache updates.
+    *   **RealmDB:** Utilized for robust, persistent offline action queues (e.g., `PendingCompletionLocalDataSource`, `PendingCancellationLocalDataSource`, and potentially for pending product CUD operations). Its `Flow`-based queries can also be used if needed to observe queue states.
+    *   **DataStore Preferences (`UserSessionRepository`):** Primarily for storing the logged-in vendor's `UserDomain` (session data) and potentially for single, simple pending objects like a new restaurant profile awaiting submission.
+*   **Data Flow for Reading (Cache-First):**
+    1.  ViewModel requests data via UseCase.
+    2.  UseCase calls Repository.
+    3.  Repository returns a `Flow` from the local cache (Room).
+    4.  Repository concurrently launches a background task to fetch from API.
+    5.  API response updates the local cache (Room), which automatically updates the `Flow` observed by the ViewModel/UI.
+*   **Data Flow for Writing/Actions (Offline Queueing):**
+    1.  ViewModel calls UseCase for an action.
+    2.  UseCase calls Repository.
+    3.  Repository checks connectivity:
+        *   **Online:** Calls API directly. On API success, updates local cache (Room).
+        *   **Offline:** Adds action details to a persistent queue (RealmDB).
+    4.  ViewModel (or a dedicated sync service) observes connectivity. When online, it triggers processing of the RealmDB queue.
+*   **Error Handling:** `try-catch` blocks are used in network calls and data processing. UI events (`SharedFlow` in ViewModel) communicate user-friendly messages for errors or queued actions.
+*   **Coroutine Dispatchers:** `Dispatchers.IO` for database and network operations, `Dispatchers.Main` for UI updates. `viewModelScope` and custom `CoroutineScope` in singletons manage coroutine lifecycles.
+
 
 
 # 6. Local storage strategies
