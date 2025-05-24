@@ -743,9 +743,17 @@ Firebase APK for Kotlin: EMPTY LINK
 
 ## Daniel Diaz's Contributions:
 
-- Implement new feature and new view
+- Identify performance problems and strengths for the App Report
+
+- Implement new features and new view for restaurant reservations
+
+- Implement eventual connectivity, cache and multithreading strategy for feature
 
 - Implement login for restaurants
+
+- Create the required endpoints for new features in the backend
+
+- Define and design Flutter strategies
 
 - Implement BQ #19 and expose it on the dashboard.
 
@@ -758,6 +766,8 @@ Firebase APK for Kotlin: EMPTY LINK
 - Identify and analyze micro-optimizations for the App Report
 
 - Implement new feature and new view for editing the information of a restaurant
+
+- Implement eventual connectivity, local storage and multithreading strategy for feature
 
 - Do some minor fixes
 
@@ -778,6 +788,8 @@ Firebase APK for Kotlin: EMPTY LINK
 - Write my contribution report
 
 ## Wilmer Arévalo's contributions:
+
+- Implement eventual connectivity, local storage and multithreading strategy for feature
 
 - Record ethics video
 
