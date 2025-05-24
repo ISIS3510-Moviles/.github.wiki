@@ -789,6 +789,20 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Write my contribution report
 
+- Implement products management feature with its corresponding eventual connectivity, caching + retrieving and multithreading strategies.
+
+- Implement profiling (Memory, CPU and GPU) for the Kotlin's application.
+
+- Design, justify and implement micro-optimizations for Kotlin
+
+- Fix alerts screen
+
+- Implement bussiness question
+
+- Implement bussiness question visualization on the Looker Dashboard.
+
+- Write about the results of profiling and before and after micro-optimizations
+
 ## Wilmer Arévalo's contributions:
 
 - Implement eventual connectivity, local storage and multithreading strategy for feature
