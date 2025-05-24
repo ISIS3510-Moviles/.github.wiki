@@ -63,23 +63,23 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 ### MO-F-1: Name
 
-**Design:**
+#### Design
 
 
 
-**Code before implementation:**
+#### Code before implementation
 
 
 
-**Results of profiling tool before implementation:**
+#### Results of profiling tool before implementation
 
 
 
-**Code after implementation:**
+#### Code after implementation
 
 
 
-**Results of profiling tool after implementation:**
+#### Results of profiling tool after implementation
 
 
 
@@ -87,7 +87,7 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 ### MO-K-1: Performance Optimization in Compose Lists Using `key`
 
-**Design:**
+#### Design
 
 The `HomeScreen` of the CampusBites app displays lists of restaurants using `LazyRow`. Initial analysis with Android Studio’s Profiler tool (specifically the "Profile HWUI rendering" tool) revealed significant "jank", with frames consistently exceeding the 16.67 ms threshold (60fps). This suggests that the UI rendering process—including recomposition and layout of list items—is inefficient.
 
@@ -96,7 +96,7 @@ The `HomeScreen` of the CampusBites app displays lists of restaurants using `Laz
 
 The proposed micro-optimization strategy is to improve the efficiency of Jetpack Compose `LazyList`s by providing a unique and stable `key` for each item. This allows Compose to accurately identify list elements, optimizing recompositions and state handling when the list is scrolled or updated.
 
-**Code before implementation:**
+#### Code before implementation
 
 ```kotlin
 // File: com/example/campusbites/presentation/ui/components/RestaurantListRow.kt
@@ -125,7 +125,7 @@ fun RestaurantListRow(
 }
 ```
 
-## Results of Profiling Tool Before Implementation
+#### Results of profiling tool before implementation
 
 - **GPU (Profile HWUI rendering):**
   - The on-screen bar chart consistently showed very tall bars (exceeding the 16.67 ms green line), indicating a high rate of "jank" and a choppy user experience, especially during list scrolling.
@@ -147,7 +147,7 @@ fun RestaurantListRow(
   - This would indicate inefficient recomposition and layout work during list interactions.
 
 
-**Results of profiling tool after implementation:**
+#### Code after implementation
 
 ```kotlin
 // File: com/example/campusbites/presentation/ui/components/RestaurantListRow.kt
@@ -179,7 +179,7 @@ fun RestaurantListRow(
 }
 ```
 
-## Results of Profiling Tool After Implementation
+#### Results of profiling tool after implementation
 
 - **GPU (Profile HWUI rendering):**
   - A noticeable reduction in GPU bar heights was observed, with significantly more frames staying below the 16.67 ms green line.
@@ -192,18 +192,15 @@ fun RestaurantListRow(
 
 ![image](https://github.com/user-attachments/assets/a7f794a2-afd9-44b1-81bc-6f74263f7df5)
 
-
-## 2.2. Kotlin
-
 ### MO-K-2: Network Contention and Concurrent Calls Optimization
 
-**Design:**
+#### Design
 
 Initial analysis with the Android Studio Profiler (specifically the System Trace) revealed high lock contention on OkHttp threads (`monitor contention with owner OkHttp ConnectionPool`, `OkHttp TaskRunner`). This was attributed to the `fetchAndSaveRemoteAlerts()` function in `AlertRepositoryImpl`, which performed multiple individual API calls (`getUserById`, `getRestaurant`) concurrently for each unique user and restaurant ID associated with alerts. This "N+1 problem" pattern in network calls saturated the OkHttp connection pool, causing threads to wait and slowing down data loading.
 
 The proposed micro-optimization strategy is to reduce the number of individual and concurrent network calls to alleviate OkHttp lock contention. For demonstration and impact evaluation purposes, a simple in-memory cache for `UserDTO` and `RestaurantDTO` will be implemented within the repository, preventing repeated API calls for already fetched IDs.
 
-**Code before implementation:**
+#### Code before implementation
 
 ```kotlin
 // File: com/example/campusbites/data/repository/AlertRepositoryImpl.kt
@@ -249,7 +246,7 @@ class AlertRepositoryImpl @Inject constructor(
 }
 ```
 
-# Results of profiling tool before implementation:
+#### Results of profiling tool before implementation
 
 ![image](https://github.com/user-attachments/assets/4d98acbb-e2df-4dd9-957a-a7e44aab0626)
 
@@ -259,7 +256,7 @@ The System Trace showed a high frequency and duration of monitor contention with
 
 ---
 
-# Code after implementation:
+#### Code after implementation
 
 ```kotlin
 // File: com/example/campusbites/data/repository/AlertRepositoryImpl.kt
@@ -317,7 +314,7 @@ class AlertRepositoryImpl @Inject constructor(
 }
 ```
 
-# Results of profiling tool after implementation:
+#### Results of profiling tool after implementation
 
 ![image](https://github.com/user-attachments/assets/8391c6ee-ec5b-488a-9c72-dd11ec74987a)
 
