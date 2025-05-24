@@ -1159,6 +1159,8 @@ Another use case is the **image caching**  for **restaurants, products and tags*
 
 In general terms, those databases and structures were used for **slow and moderate changing data** that is persisted to increase performance, reduce backend calls and support eventual connectivity scenarios.
 
+This is used for this sprint for the same use cases and as described in previous sections
+
 
 * **Permanent:** The data is almost always available in the device, unless the user deletes it, the app is uninstalled or it is programmatically updated-removed.
 
@@ -1169,6 +1171,8 @@ This type of cache is used for the **app filters** (mostly food and dietary tags
 This type of cache is also used for **accessing the user id**, fundamental for persistent log-in and accessing some functionalities that need to identify the user (writing a review or reserving a table, for example). This was decided to store that value which is useful for a singleton class, that facilitates accessing this id in all the app components that may need it.
 
 Additionally, it is also used for the **user detail**, that stores information such as name, email, role, among other simple attributes. For that reasons, follows the format `<string, string or integer>`. This was decided for the ease of reading of these straightforward and few attributes.
+
+This is used for this sprint for the same use cases and as described in previous sections
 
 #### Local databases, data structures and their data types
 
@@ -1187,6 +1191,8 @@ Its use is very simple, but it is not well-suited for doing complex queries, suc
 It is used in many components of the app for these characteristics. For example, the **alerts and notifications** follows the format `<Date, List<AlertEntity>>`, and **reservations** too with the format `<Date, List<ReservationEntity>>`. This was decided because in those widgets there is no need of complex queries, only retrieving information in a certain format that is appealing to the user (organized by date).
 
 It will be also used for the **message queue**, that only serves to recuperate messages and traverse the queue. This queue is used for **creating reservations and reviews**, that are going to have specific and business-based handlers for eventual connectivity scenarios. The formats are `<string, List<ReservationEntity>>`and `<string, List<ReviewEntity>` respectively.
+
+This is used for this sprint for the same use cases and as described in previous sections. More specifically, for queues of entities when losing connection.
 
 * **Isar:** Extremely fast, easy to use, and fully async NoSQL database for Flutter. 
 
