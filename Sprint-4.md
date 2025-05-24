@@ -752,7 +752,7 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Implement new features and new view for restaurant reservations
 
-- Implement eventual connectivity, cache and multithreading strategy for feature
+- Implement eventual connectivity, cache and multithreading strategy for new feature
 
 - Implement login for restaurants
 
@@ -772,7 +772,7 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Implement new feature and new view for editing the information of a restaurant
 
-- Implement eventual connectivity, local storage and multithreading strategy for feature
+- Implement eventual connectivity, local storage and multithreading strategy for new feature
 
 - Do some minor fixes
 
