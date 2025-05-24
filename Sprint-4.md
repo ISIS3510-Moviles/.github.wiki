@@ -1,12 +1,12 @@
 # Sprint 4
 
-## 1. Value Proposition
+# 1. Value Proposition
 
-#### 1.1. Problem Description
+## 1.1. Problem Description
 
 Navigating campus dining at Uniandes presents significant challenges for both diners and food vendors. Diners struggle with fragmented information, difficulty finding options aligning with dietary needs or budget, and a lack of transparency regarding real-time availability and wait times. Vendors, especially smaller ones, face issues with visibility, efficiently managing customer flow (including reservations and no-shows), and effectively communicating their offerings to the campus community. This results in a suboptimal and inefficient campus dining ecosystem.
 
-#### 1.2. Solution Description: CampusBites - A Unified Campus Dining Ecosystem
+## 1.2. Solution Description: CampusBites - A Unified Campus Dining Ecosystem
 
 CampusBites is a mobile platform meticulously designed to address these challenges by creating a centralized, community-driven, and data-informed dining ecosystem for Uniandes. Our solution leverages a suite of implemented features to deliver tangible value:
 
@@ -33,7 +33,7 @@ CampusBites is a mobile platform meticulously designed to address these challeng
 **Data Collection & Analytics for Continuous Improvement (BQs 01, 03-05, 09, 10, 12):**
 The app actively collects data to monitor performance (e.g., "app crash frequency" BQ 03, "image loading failures" BQ 04, "recommendation display time" BQ 01) and user engagement (e.g., "time spent in recommendations" BQ 05, "underutilized core functionalities" BQ 09, "filter application percentage" BQ 10, "reservation feature usage" BQ 12). This data is crucial for iterative improvement of the platform and user experience.
 
-#### 1.3. Value Proposition
+## 1.3. Value Proposition
 
 **CampusBites delivers a multi-faceted value proposition by transforming the Uniandes dining landscape through its implemented features, data-driven insights, and a clear (though yet to be detailed) revenue model focus:**
 
