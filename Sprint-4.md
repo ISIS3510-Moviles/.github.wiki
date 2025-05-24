@@ -313,7 +313,81 @@ The main addition to local storage implementation in Kotlin for Sprint 4 revolve
 
 ## 7.2. Kotlin
 
+For Sprint 4, the new vendor feature `CreateProductScreen.kt` (and its associated product management logic) specifically employs these concurrency patterns to ensure responsive UI and efficient background processing for network and database operations.
 
+The concurrency strategy for product creation, editing, and potential deletion by vendors focuses on offloading I/O-bound tasks from the main thread to maintain UI responsiveness, and then safely updating the UI with results.
+
+*   **ViewModel Logic (`ProductViewModel` or similar):**
+    *   **`viewModelScope`**: All coroutines related to product management initiated from the ViewModel (e.g., when a vendor clicks "Save Product") are launched within `viewModelScope`. This ensures that if the ViewModel is cleared (e.g., screen is closed), any ongoing operations like network requests or database writes associated with that scope are automatically cancelled, preventing memory leaks and unnecessary work.
+    *   **Initiating Operations:** When a vendor submits a new product or an edit:
+        1.  The ViewModel typically calls a UseCase (e.g., `CreateProductUseCase`, `UpdateProductUseCase`).
+        2.  The UseCase, in turn, interacts with a Repository (e.g., `ProductRepository`).
+
+*   **Repository Logic (`ProductRepositoryImpl` or similar):**
+    *   **`Dispatchers.IO` for Network and Database Operations:**
+        *   All calls to the `ApiService` (Retrofit) for creating, updating, or deleting products on the backend are executed within a coroutine context switched to `Dispatchers.IO`. This is typically achieved using `withContext(Dispatchers.IO) { ... }` within the repository methods or by launching coroutines in a scope that defaults to or uses `Dispatchers.IO` (like a custom `repositoryScope` if your repository is a singleton).
+        *   If product data or pending product actions are being written to or read from a local database (Room or RealmDB for an offline queue), these database interactions also occur on `Dispatchers.IO`.
+        *   **Rationale:** This prevents blocking the main thread during potentially long-running network requests or disk I/O, ensuring the UI remains smooth and responsive.
+
+    *   **Example Flow (Creating a Product):**
+        ```kotlin
+        // Inside ProductRepositoryImpl (Conceptual)
+        // suspend fun createProduct(productData: ProductDomain): Result<ProductDomain> {
+        //     return withContext(Dispatchers.IO) { // Switch to IO Dispatcher
+        //         try {
+        //             if (isOnline()) { // Assume a connectivity check
+        //                 val productDTO = productData.toDTO() // Map to DTO
+        //                 val createdProductDTO = apiService.createProduct(productDTO)
+        //                 // Potentially save to local cache (Room) as well on IO thread
+        //                 localProductCache.saveProduct(createdProductDTO.toDomain().toEntity())
+        //                 Result.success(createdProductDTO.toDomain())
+        //             } else {
+        //                 // Add to offline queue (RealmDB or Room) on IO thread
+        //                 pendingProductActionQueue.addCreateAction(productData)
+        //                 Result.failure(OfflineQueueException("Product creation queued offline"))
+        //             }
+        //         } catch (e: Exception) {
+        //             Result.failure(e)
+        //         }
+        //     }
+        // }
+        ```
+
+*   **Updating the UI (`StateFlow` and `Dispatchers.Main`):**
+    *   After an operation completes (either successfully online, queued offline, or after an offline sync), the ViewModel needs to update its UI state (e.g., a `StateFlow<ProductScreenUiState>`).
+    *   Any updates to `StateFlow.value` that will be observed by the Composable UI **must** happen on `Dispatchers.Main`.
+    *   If a background task in the repository or UseCase completes on `Dispatchers.IO`, the result is communicated back to the ViewModel, which then ensures the `StateFlow` update occurs on the main thread, often implicitly if the `viewModelScope.launch` block doesn't specify a different dispatcher, or explicitly using `withContext(Dispatchers.Main) { ... }` if needed.
+
+    *   **Example Flow (ViewModel receiving result):**
+        ```kotlin
+        // Inside ProductViewModel (Conceptual)
+        // fun onSaveProductClicked(productData: ProductData) {
+        //     viewModelScope.launch { // Defaults to Dispatchers.Main.immediate usually
+        //         _uiState.update { it.copy(isLoading = true) }
+        //         val result = createProductUseCase(productData.toDomain())
+        //         // Result is now back from the suspend function (which used Dispatchers.IO internally)
+        //         // Updates to _uiState are safe here
+        //         result.onSuccess { createdProduct ->
+        //             _uiState.update {
+        //                 it.copy(isLoading = false, productCreationSuccess = true, /* update product list */)
+        //             }
+        //             // Navigate or show success message
+        //         }.onFailure { error ->
+        //             _uiState.update { it.copy(isLoading = false, error = error.message) }
+        //             // Show error message or queued message
+        //         }
+        //     }
+        // }
+        ```
+
+*   **Flows from Local Database (if displaying product list):**
+    *   If `CreateProductScreen.kt` also displays a list of existing products that might be cached in Room, the `Flow<List<ProductEntity>>` from `ProductDao` is collected. Room handles its own threading for query execution and `Flow` emissions, typically ensuring emissions that update UI happen on the correct thread when collected with `collectAsState()` in Composables.
+
+The concurrency strategy for product management heavily relies on:
+1.  **`viewModelScope`** for lifecycle-aware coroutines in the ViewModel.
+2.  Shifting all network calls (product CUD operations via `ApiService`) and local persistent database interactions (Room for caching products, RealmDB/Room for offline action queues) to **`Dispatchers.IO`** within Repository layers.
+3.  Ensuring that any state updates in the ViewModel that affect the UI (e.g., updating `StateFlow`s) are performed on **`Dispatchers.Main`**.
+This separation ensures a non-blocking, responsive user interface while efficiently handling background tasks related to product data management and synchronization.
 
 ## 8. Caching strategies
 
