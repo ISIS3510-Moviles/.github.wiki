@@ -853,13 +853,21 @@ The concurrency strategy for product management heavily relies on:
 3.  Ensuring that any state updates in the ViewModel that affect the UI (e.g., updating `StateFlow`s) are performed on **`Dispatchers.Main`**.
 This separation ensures a non-blocking, responsive user interface while efficiently handling background tasks related to product data management and synchronization.
 
-## 8. Caching strategies
+# 8. Caching strategies
 
-## 8.1 Strategies
+## 8.1. Flutter
 
-### 8.1.1 Flutter
+## 8.1.1. Strategies
 
-### 8.1.2. Kotlin (Kotlin - for ReservationsVendorScreen)
+
+
+## 8.1.2. Implementation 
+
+
+
+## 8.2. Kotlin
+
+## 8.2.1. Strategies
 
 The caching strategy for `ReservationsVendorScreen` in Kotlin primarily relies on **persistent local databases (Room)** to provide robust offline data access, improve UI responsiveness on subsequent loads, and ensure data is not lost when the application is closed. This contrasts with previous sprint strategies that might have focused more on in-memory caches for other features.
 
@@ -898,11 +906,7 @@ The caching strategy for `ReservationsVendorScreen` in Kotlin primarily relies o
 *   **DataStore Preferences (`UserSessionRepository`):**
     *   Stores the `UserDomain` object of the logged-in vendor, serialized as a JSON string.
 
-## 8.2. Implementation 
-
-### 8.2.1 Flutter
-
-### 8.2.2. Kotlin (Kotlin - for ReservationsVendorScreen)
+## 8.2.2. Implementation 
 
 The implementation follows a **Cache-First, then Network Update** pattern for displaying reservation and user data, and a **Write-Behind** pattern for offline actions.
 
@@ -945,7 +949,6 @@ The strategy for `ReservationsVendorScreen` is based on:
 *   **Immediate UI updates from local cache** upon screen load.
 *   **Background synchronization** with the backend to refresh the Room cache.
 *   **Persistent RealmDB queues** for robust offline handling of vendor actions on reservations.
-
 
 # 9. Ethics video
 
