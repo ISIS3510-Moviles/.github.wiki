@@ -96,6 +96,8 @@ The `HomeScreen` of the CampusBites app displays lists of restaurants using `Laz
 
 The proposed micro-optimization strategy is to improve the efficiency of Jetpack Compose `LazyList`s by providing a unique and stable `key` for each item. This allows Compose to accurately identify list elements, optimizing recompositions and state handling when the list is scrolled or updated.
 
+In other words, without a stable key, Compose may recompute or recompose more items than necessary when the list content changes, leading to janky UI or unnecessary resource usage. Using a key, such as a restaurant's unique ID, helps Compose understand which composables correspond to which data items, allowing it to preserve their state across recompositions and perform minimal updates. 
+
 #### Code before implementation
 
 ```kotlin
@@ -124,6 +126,8 @@ fun RestaurantListRow(
 
 }
 ```
+
+This Kotlin code defines a @Composable function RestaurantListRow using Jetpack Compose. It displays a horizontal scrollable list (LazyRow) of restaurants, each rendered using a RestaurantCard. The list is populated from a restaurants parameter of type List<RestaurantDomain>, and each card is expected to handle click events via onRestaurantClick, though this callback is not yet wired inside the RestaurantCard
 
 #### Results of profiling tool before implementation
 
@@ -178,6 +182,8 @@ fun RestaurantListRow(
 
 }
 ```
+
+This revised Kotlin @Composable function RestaurantListRow renders a horizontally scrollable list (LazyRow) of RestaurantCard components, each representing a RestaurantDomain item. The key performance improvement in this version is the use of the key parameter inside the items function, where each item is uniquely identified by restaurant.id. This allows Jetpack Compose to efficiently track individual items in the list, minimizing unnecessary recompositions and preserving state across updates, such as item insertions, deletions, or reordering. 
 
 #### Results of profiling tool after implementation
 
@@ -245,6 +251,8 @@ class AlertRepositoryImpl @Inject constructor(
     // ... (rest of the AlertRepositoryImpl class) ...
 }
 ```
+
+The `AlertRepositoryImpl` code performs concurrent API calls to fetch user and restaurant data using Kotlin coroutines and `async`, but it currently lacks any caching mechanism. This leads to redundant network requests when the same user or restaurant IDs appear multiple times, which can overwhelm the OkHttp connection pool and cause lock contention, as observed in the Android Studio Profiler. A performance optimization would involve adding a simple in-memory cache within the repository to store already-fetched `UserDTO` and `RestaurantDTO` objects during execution, preventing duplicate API calls and reducing the load on network threads.
 
 #### Results of profiling tool before implementation
 
@@ -314,6 +322,8 @@ class AlertRepositoryImpl @Inject constructor(
 }
 ```
 
+This optimized version of `AlertRepositoryImpl` introduces in-memory caching using `ConcurrentHashMap` for `UserDTO` and `RestaurantDTO` objects to reduce redundant network calls during concurrent fetches. Before making an API request, each coroutine checks the cache for the corresponding ID; if the data is already available, it skips the network call and uses the cached value. If not, it fetches the data and stores it in the cache for future use. This significantly lowers the number of simultaneous HTTP requests, alleviates pressure on the OkHttp connection pool, and improves overall performance by minimizing contention and unnecessary thread blocking during large or repeated fetch operations.
+
 #### Results of profiling tool after implementation
 
 ![image](https://github.com/user-attachments/assets/8391c6ee-ec5b-488a-9c72-dd11ec74987a)
@@ -323,8 +333,6 @@ A noticeable reduction in the quantity and duration of monitor contention with o
 
 **Perceived Speed:**  
 While the total operation time might not drastically change if calls are to unique IDs, the reduction in contention improves overall system responsiveness and the fluidity of other concurrent operations.
-
-
 
 
 # 3. List of features:
