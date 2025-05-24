@@ -791,7 +791,19 @@ Firebase APK for Kotlin: EMPTY LINK
 
 ## Wilmer Arévalo's contributions:
 
-- Implement eventual connectivity, local storage and multithreading strategy for feature
+- Define, execute and analyze scenarios with the profiling tool for the App Report
+
+- Do some code and merge fixes
+
+- Implement new feature and new view for adding products to a restaurant
+
+- Implement eventual connectivity, local storage and multithreading strategy for new feature
+
+- Evaluate performance before micro-optimizations with profiling tools
+
+- Evaluate performance after micro-optimizations with profiling tools
+
+- Implement business question #16
 
 - Record ethics video
 
