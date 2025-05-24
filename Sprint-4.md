@@ -280,11 +280,13 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Implemented eventual conectivity upon vendor reservations screen.
 
-- Design, implement and justify micro-optimization strategies
+- Design, implement and justify micro-optimization strategies.
 
-- Record ethics video
+- Justified eventual conectivity and caché strategies used on vendor reservations screen.
 
-- Write my contribution report
+- Record ethics video.
+
+- Write my contribution report.
 
 ## Daniel Diaz's Contributions:
 
