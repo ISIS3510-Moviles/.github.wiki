@@ -61,17 +61,114 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 ## 2.1. Flutter
 
-### MO-F-1: Name
+### Scenario 1: Applying Filters
 
-#### Design
+#### Scenario Description
 
+This scenario simulates a typical user interaction in which filters are applied to narrow down the visible content on the main screen. Starting from the home page, the user opens the filter section, selects filtering criteria (e.g., genre, reading status, or author), and applies the selected filters. The filtered list of books is then rendered accordingly.
+
+**Justification:**
+- **Real-World Use Case:** Filtering is a common task representing conditional UI updates.
+- **UI Rebuilding and Data Fetching:** Triggers widget rebuilding and possibly data restructuring.
+- **Performance-Sensitive Rendering:** Changes in list size and layout may affect GPU and frame rendering.
+- **State Management Evaluation:** Typically involves reactive UI updates via state management tools.
+
+**Profiling Goals:**
+- Frame rendering performance during content transitions.
+- Thread activity across UI, Raster, and background threads.
+- GPU workload after filters are applied.
+- Memory usage before and after filtering, especially image caching and widget allocation.
+
+---
+
+#### Performance Overlay
+
+**Screenshots:**
+
+<img width="228" alt="image" src="https://github.com/user-attachments/assets/7b0b2d61-6c23-47fc-9f94-4d225eb4c5fd" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/13c6e3a7-f234-49da-bf9a-e0dec55d86cd" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/ce9df121-6c51-4c91-b276-dd74ad35eb65" />
+
+##### Key Observations
+
+- **Screenshot 1 – Initial State (Unfiltered View)**  
+  *Raster Thread:* max 11.3 ms, avg ~4.6 ms  
+  *UI Thread:* max 11.5 ms, avg ~6.6 ms  
+  The initial rendering of the unfiltered list is efficient. No frame drops or rendering issues.
+
+- **Screenshot 2 – Filters Menu Opened**  
+  *Raster Thread:* max 16.2 ms, avg ~0.8 ms  
+  *UI Thread:* max 11.5 ms, avg ~6.1 ms  
+  A brief raster spike appears due to animations. Otherwise, performance remains smooth.
+
+- **Screenshot 3 – Filter Applied, List Updated**  
+  *Raster Thread:* max 8.6 ms, avg ~3.9 ms  
+  *UI Thread:* max 18.6 ms, avg ~10.9 ms  
+  Slight spike on the UI thread caused by list rebuild. No GPU bottlenecks observed.
+
+#### Summary & Recommendations
+
+- **Verdict:** App handles filtering with minimal disruption to frame pacing.
+- **Suggestions:** Optimize setState usage and consider compute() for heavier logic.
+
+---
+
+#### Timeline Events
+
+**Screenshots:**
+
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/2e27376f-ba57-4279-8352-357e2f7f417b" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/fe382c8e-711c-4eaa-825b-3f7d48b8add7" />
+
+##### Key Observations
+
+- UI and Raster threads handle transitions smoothly. Frequent GC events confirm healthy memory management.
+- Background threads are used efficiently. No platform thread congestion detected.
+- Frame 7258 shows well-distributed phases with no blocking.
+
+##### Summary
+
+- No blocking detected. Smooth coordination between threads.
+- **Suggestions:** Use scoped state rebuilds or debounce filtering if complexity grows.
+
+---
+
+#### Frame Analysis
+
+**Screenshots:**
+
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/d2dc7055-e0dd-4c41-8609-868da908f881" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/89ce2907-35da-4854-ab46-3994d0ba5092" />
+
+##### Key Observations
+
+- **Frame 2198 (Raster Jank):**  
+  Raster time exceeds 16.6 ms due to visual complexity. UI phases are efficient.
+
+- **Frame 2224 (UI Jank):**  
+  UI Build phase hits 10.5 ms, suggesting a heavy widget tree rebuild.
+
+##### Summary & Recommendations
+
+- **Verdict:** Two minor janks — one GPU-bound, one UI-thread-bound.
+- **Suggestions:** Use const constructors, isolate rebuilds, and consider lazy list rendering.
+
+---
+
+#### Memory Management
+
+**Screenshots:**
+
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/07e6ac3f-f28d-4da9-9d18-f5ec456c2cc9" />
+
+##### Key Observations
+
+- Heap usage stable at ~300 MB. GC events spaced out and effective.
+- Instances like `CachedNetworkImage` and `RestaurantEntity` are used efficiently with small footprints.
+- Console confirms filtering triggers backend and in-app state logic.
 
 
 #### Code before implementation
-
-
-
-#### Results of profiling tool before implementation
 
 
 
@@ -80,7 +177,6 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 
 #### Results of profiling tool after implementation
-
 
 
 ## 2.2. Kotlin
