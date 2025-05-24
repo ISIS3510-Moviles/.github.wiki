@@ -61,23 +61,24 @@ CampusBites operates on a freemium model, ensuring accessibility for all student
 
 ## 2.1. Flutter
 
-### Scenario 1: Applying Filters
+### Scenario 1: Make a Reservation
 
 #### Scenario Description
 
-This scenario simulates a typical user interaction in which filters are applied to narrow down the visible content on the main screen. Starting from the home page, the user opens the filter section, selects filtering criteria (e.g., genre, reading status, or author), and applies the selected filters. The filtered list of books is then rendered accordingly.
+This scenario begins on the restaurant detail screen (e.g., “El Corral”). The user taps on the Reservations tab, views the calendar and available times, selects a desired date and time, and completes the reservation process. The UI then updates to reflect confirmation.
 
 **Justification:**
-- **Real-World Use Case:** Filtering is a common task representing conditional UI updates.
-- **UI Rebuilding and Data Fetching:** Triggers widget rebuilding and possibly data restructuring.
-- **Performance-Sensitive Rendering:** Changes in list size and layout may affect GPU and frame rendering.
-- **State Management Evaluation:** Typically involves reactive UI updates via state management tools.
+- **Multi-Phase Interaction:** Involves navigation, selection, and confirmation.
+- **Dynamic State Updates:** Each action may trigger UI rebuilds and transitions.
+- **Asynchronous Behavior:** Saving reservation data may include async operations.
+- **Form-Like UI Layout:** Utilizes components like dropdowns and date pickers.
+- **Feedback Rendering:** Confirmation displays test UI responsiveness.
 
 **Profiling Goals:**
-- Frame rendering performance during content transitions.
-- Thread activity across UI, Raster, and background threads.
-- GPU workload after filters are applied.
-- Memory usage before and after filtering, especially image caching and widget allocation.
+- Responsiveness across tab switches and steps.
+- Async thread handling for data saving and feedback.
+- GPU usage for rendering modals and calendars.
+- Memory behavior of form inputs and feedback components.
 
 ---
 
@@ -85,31 +86,22 @@ This scenario simulates a typical user interaction in which filters are applied 
 
 **Screenshots:**
 
-<img width="228" alt="image" src="https://github.com/user-attachments/assets/7b0b2d61-6c23-47fc-9f94-4d225eb4c5fd" />
-<img width="227" alt="image" src="https://github.com/user-attachments/assets/13c6e3a7-f234-49da-bf9a-e0dec55d86cd" />
-<img width="227" alt="image" src="https://github.com/user-attachments/assets/ce9df121-6c51-4c91-b276-dd74ad35eb65" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/7ae43d14-7651-4f4d-b332-b9651ad1efee" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/004e46dd-3172-44ce-8c4d-8c7f2f7c53d9" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/63d7fe38-f8b5-4307-bdb2-341bd625f2fc" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/67adf7c4-6549-48d7-b2df-2d0d2f861cd4" />
 
 ##### Key Observations
 
-- **Screenshot 1 – Initial State (Unfiltered View)**  
-  *Raster Thread:* max 11.3 ms, avg ~4.6 ms  
-  *UI Thread:* max 11.5 ms, avg ~6.6 ms  
-  The initial rendering of the unfiltered list is efficient. No frame drops or rendering issues.
+- **Screenshot 1:** UI/Raster idle. No performance issues on static screen.
+- **Screenshot 2:** Raster spike to 105.1 ms on first form render—likely calendar decoration.
+- **Screenshot 3:** Modal entry increases UI to 12.5 ms and raster to 13.1 ms. Still within budget.
+- **Screenshot 4:** Final feedback shows raster/UI spikes but no frame drops.
 
-- **Screenshot 2 – Filters Menu Opened**  
-  *Raster Thread:* max 16.2 ms, avg ~0.8 ms  
-  *UI Thread:* max 11.5 ms, avg ~6.1 ms  
-  A brief raster spike appears due to animations. Otherwise, performance remains smooth.
+##### Summary & Recommendations
 
-- **Screenshot 3 – Filter Applied, List Updated**  
-  *Raster Thread:* max 8.6 ms, avg ~3.9 ms  
-  *UI Thread:* max 18.6 ms, avg ~10.9 ms  
-  Slight spike on the UI thread caused by list rebuild. No GPU bottlenecks observed.
-
-#### Summary & Recommendations
-
-- **Verdict:** App handles filtering with minimal disruption to frame pacing.
-- **Suggestions:** Optimize setState usage and consider compute() for heavier logic.
+- **Verdict:** Form rendering is performant except for one initial raster spike.
+- **Suggestions:** Wrap form sections in `RepaintBoundary`. Delay calendar decoration until interaction. Prebuild static UI.
 
 ---
 
@@ -117,19 +109,20 @@ This scenario simulates a typical user interaction in which filters are applied 
 
 **Screenshots:**
 
-<img width="567" alt="image" src="https://github.com/user-attachments/assets/2e27376f-ba57-4279-8352-357e2f7f417b" />
-<img width="567" alt="image" src="https://github.com/user-attachments/assets/fe382c8e-711c-4eaa-825b-3f7d48b8add7" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/aa9a1ff3-7f40-4720-87cc-f39a741a6566" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/9a8c2d66-a4df-4caa-819b-cf2922c3f97e" />
 
 ##### Key Observations
 
-- UI and Raster threads handle transitions smoothly. Frequent GC events confirm healthy memory management.
-- Background threads are used efficiently. No platform thread congestion detected.
-- Frame 7258 shows well-distributed phases with no blocking.
+- **UI Thread:** Clustered activity during form build. Phases are short and structured.
+- **Raster Thread:** Efficient compositing even during the 105 ms raster spike.
+- **Dart Threads:** Handle interactions (onTap, onChanged) and async booking logic.
+- **Frame 14495:** Clean build-layout-paint sequence. No overlap or idle gaps.
 
 ##### Summary
 
-- No blocking detected. Smooth coordination between threads.
-- **Suggestions:** Use scoped state rebuilds or debounce filtering if complexity grows.
+- UI/Raster threads manage complexity well. Async logic is well-distributed.
+- **Suggestions:** Use `SliverList`, `Visibility`, and lazy forms to isolate heavy widgets.
 
 ---
 
@@ -137,21 +130,20 @@ This scenario simulates a typical user interaction in which filters are applied 
 
 **Screenshots:**
 
-<img width="567" alt="image" src="https://github.com/user-attachments/assets/d2dc7055-e0dd-4c41-8609-868da908f881" />
-<img width="567" alt="image" src="https://github.com/user-attachments/assets/89ce2907-35da-4854-ab46-3994d0ba5092" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/b9609271-ab3c-430a-b273-38010049079d" />
 
 ##### Key Observations
 
-- **Frame 2198 (Raster Jank):**  
-  Raster time exceeds 16.6 ms due to visual complexity. UI phases are efficient.
+- **Frame 14579 – Raster Jank:**  
+  Raster hits 105.1 ms. UI time minimal. GPU-bound issue from calendar/form rendering.
 
-- **Frame 2224 (UI Jank):**  
-  UI Build phase hits 10.5 ms, suggesting a heavy widget tree rebuild.
+- **Frame 14611 – Raster Jank:**  
+  Raster: 17.9 ms. Likely caused by confirmation animation or snackbar overlay.
 
 ##### Summary & Recommendations
 
-- **Verdict:** Two minor janks — one GPU-bound, one UI-thread-bound.
-- **Suggestions:** Use const constructors, isolate rebuilds, and consider lazy list rendering.
+- **Verdict:** Raster jank tied to visual transitions and decorations.
+- **Suggestions:** Reduce form complexity. Use compressed assets. Isolate modals with `RepaintBoundary`.
 
 ---
 
@@ -159,19 +151,19 @@ This scenario simulates a typical user interaction in which filters are applied 
 
 **Screenshots:**
 
-<img width="567" alt="image" src="https://github.com/user-attachments/assets/07e6ac3f-f28d-4da9-9d18-f5ec456c2cc9" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/dd28193b-442b-48c9-aa4d-19a0cabb8ea0" />
+
 
 ##### Key Observations
 
-- Heap usage stable at ~300 MB. GC events spaced out and effective.
-- Instances like `CachedNetworkImage` and `RestaurantEntity` are used efficiently with small footprints.
-- Console confirms filtering triggers backend and in-app state logic.
+- RSS stable under 300 MB. GC runs automatically and consistently.
+- Top allocations include image and UI transition classes (e.g., `FadeWidget`, `Frame`, `ImageHandler`).
+- No increase in total size post-reservation. Forms and modals are well-contained.
 
 ##### Summary
 
-- **Verdict:** Excellent memory performance. No leaks, bloat, or spikes.
-- **Suggestions:** Precache images, monitor image reuse in large sessions, and lazy-load results when filters grow in complexity.
-
+- **Verdict:** Strong memory efficiency during the entire interaction.
+- **Suggestions:** Keep modals scoped. Clean up old reservation state if stored locally.
 
 #### Code before implementation
 
