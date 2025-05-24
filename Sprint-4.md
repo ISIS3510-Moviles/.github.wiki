@@ -1067,6 +1067,37 @@ There is a scenario for each single point of failure (SPoF)
 | **Storage type** | Hive database (key-value) |
 | **Stored data type** |  Stored and retrieved as `<Date, List<Alert>>` |
 
+
+| ID | **F-06** |
+|---|---|
+| **Title** | **Save restaurant information (vendor)** |
+| **Event description** | A vendor  tries to save restaurant information without internet connection |
+| **System response** | The information is persisted in saved preferences. A boolean flag is persisted to indicate if there are changes that must be sent to the backend. This flag is true when there is no internet and changes are made. When the connection arrived, the flag is checked. If it is true, the information is sent, and the flag is set to false later. |
+| **Possible antipatterns** | 1.1. Completely Blocked, 2. Stuck Progress Notification, 3. Non-informative message, 4.3. Lost Functionality, 7. Unavailable Functionality after Connection Recovery, 4.6. User Content |
+| **Caching and retrieving strategy** | Online first: Network falling back to cache |
+| **Storage type** | Shared preferences |
+| **Stored data type** |  Key-value <string, string | number | boolean > |
+
+| ID | **F-07** |
+|---|---|
+| **Title** | **See the reservations (vendor)** |
+| **Event description** | The vendor does not have internet connection, but tries to see the reservations |
+| **System response** | The app shows the cached reservations |
+| **Possible antipatterns** | 3.1. Generic message, 3.2. Message with Exception Trace, 3.3. Inconsistent Message, 4.3. Lost Functionality, 4.5. Lost Text |
+| **Caching and retrieving strategy** | Offline first: Cache falling back to network |
+| **Storage type** | Hive database (key-value) |
+| **Stored data type** |  Stored and retrieved as `<Date, List<ReservationEntity>>` |
+
+| ID | **F-08** |
+|---|---|
+| **Title** | **Add a product (vendor)** |
+| **Event description** | The vendor does not have internet connection, but tries to add a product |
+| **System response** | The product is sent to a local queue, the user is informed about this action, and when the connection is restored, the product is sent to be persisted to the backend |
+| **Possible antipatterns** | 3.1. Generic message, 2. Stuck Progress Notification, 3.2. Message with Exception Trace, 3.3. Inconsistent Message, 4.3. Lost Functionality, 4.5. Lost Text, 4.6. User Content |
+| **Caching and retrieving strategy** | Online first: Network falling back to cache |
+| **Storage type** | Hive database (key-value) |
+| **Stored data type** |  Hive queue `List<ProductEntity>` |
+
 ### 5.3.3. Eventual connectivity diagrams
 
 These diagrams for the strategies were provided by the course. They are from this [Mural](https://app.mural.co/t/santiagosworkspace0666/m/santiagosworkspace0666/1648957768521/1a26122ee0edc058490e2e39e210d29199dcf40b)  and these [slides](https://bloqueneon.uniandes.edu.co/d2l/le/lessons/334343/topics/2377208)
