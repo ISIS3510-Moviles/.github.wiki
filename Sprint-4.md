@@ -797,9 +797,9 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Fix alerts screen
 
-- Implement bussiness question
+- Implement BQ#8
 
-- Implement bussiness question visualization on the Looker Dashboard.
+- Implement BQ#8 visualization on the Looker Dashboard.
 
 - Write about the results of profiling and before and after micro-optimizations
 
