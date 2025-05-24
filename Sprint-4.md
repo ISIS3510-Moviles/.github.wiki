@@ -237,12 +237,96 @@ f. External services
 
 ## 8. Caching strategies
 
-## 8.1. Flutter
+## 8.1 Strategies
 
+### 8.1.1 Flutter
 
+### 8.1.2. Kotlin (Kotlin - for ReservationsVendorScreen)
 
-## 8.2. Kotlin
+The caching strategy for `ReservationsVendorScreen` in Kotlin primarily relies on **persistent local databases (Room)** to provide robust offline data access, improve UI responsiveness on subsequent loads, and ensure data is not lost when the application is closed. This contrasts with previous sprint strategies that might have focused more on in-memory caches for other features.
 
+---
+
+#### Type of Cache (for ReservationsVendorScreen Data)
+
+*   **Persistent On-Disk Cache (Room Database):**
+    *   **Reservation Data:** Core reservation details (`ReservationEntity`) for the vendor's restaurant are stored persistently on the device using Room. This allows the vendor to see their list of reservations even when offline or upon restarting the app.
+    *   **Associated User Data:** Basic information (ID, name - `UserEntity`) of customers who made reservations is also cached persistently in Room. This enables the display of customer names alongside reservations without needing a network connection for every user, once initially fetched and cached.
+    *   **Data Persistence:** Unlike in-memory caches, data stored in Room survives application restarts.
+
+*   **Session Cache (DataStore Preferences):**
+    *   **Current Vendor User (`UserDomain`):** Information for the logged-in vendor (including their crucial `vendorRestaurantId`) is cached using DataStore Preferences for session management. This is not for general data caching but for maintaining the vendor's session state.
+
+*   **Persistent Queue for Offline Actions (RealmDB):**
+    *   **Pending Reservation Actions:** While not a cache for *displaying* data, actions performed offline by the vendor (like marking a reservation as confirmed or cancelling it) are queued persistently using RealmDB. This ensures these actions are synced with the backend when connectivity is restored.
+
+---
+
+#### Local Databases, Data Structures, and Their Data Types (for ReservationsVendorScreen)
+
+*   **Room Database (`AppDatabase`):**
+    *   **`reservations` table (stores `ReservationEntity`):**
+        *   Each row represents a reservation with fields like `id`, `userId`, `restaurantId`, `datetime`, `time`, `isCompleted`, `hasBeenCancelled`.
+        *   The `restaurantId` is key for querying reservations specific to the logged-in vendor.
+        *   `OnConflictStrategy.REPLACE` is used for inserts, ensuring that fetching fresh data from the network updates existing cached entries.
+    *   **`users_cache` table (stores `UserEntity`):**
+        *   Each row represents cached user information, primarily `id` (primary key) and `name`.
+        *   This table is populated when user details are fetched from the network for reservations if not already cached.
+        *   `OnConflictStrategy.REPLACE` ensures user details can be updated.
+
+*   **RealmDB (via `Pending...LocalDataSource`):**
+    *   Stores `PendingCompletionRealmModel` and `PendingCancellationRealmModel` which primarily hold a `reservationId` to identify which reservation action is pending.
+
+*   **DataStore Preferences (`UserSessionRepository`):**
+    *   Stores the `UserDomain` object of the logged-in vendor, serialized as a JSON string.
+
+## 8.2. Implementation 
+
+### 8.2.1 Flutter
+
+### 8.2.2. Kotlin (Kotlin - for ReservationsVendorScreen)
+
+The implementation follows a **Cache-First, then Network Update** pattern for displaying reservation and user data, and a **Write-Behind** pattern for offline actions.
+
+*   **Data Exposure (from Room):**
+    *   `ReservationDao` and `UserDao` (for cached users) expose data as `kotlinx.coroutines.flow.Flow`. For example, `ReservationDao.getReservationsByRestaurantId()` returns `Flow<List<ReservationEntity>>`.
+    *   `LocalReservationRepository` and `LocalCachedUserDataSource` map these entity flows to `Flow<List<ReservationDomain>>` and `Flow<UserDomain?>` respectively.
+    *   ViewModels (`ReservationsVendorViewModel`) observe these flows from the repositories/data sources. UI updates reactively when the data in Room changes.
+
+*   **Cache Updates (Populating & Refreshing Room):**
+    *   When `ReservationsVendorViewModel` initializes or when data needs to be refreshed (e.g., vendor pulls to refresh, or on a timed interval if implemented):
+        1.  `ReservationRepositoryImpl` is triggered.
+        2.  It launches a background coroutine to fetch `ReservationDTOs` from the `ApiService`.
+        3.  These DTOs are mapped to `ReservationDomain` objects.
+        4.  The `ReservationDomain` objects are then mapped to `ReservationEntity` objects.
+        5.  `ReservationDao.insertReservations(entities)` is called, which saves/updates the data in the Room `reservations` table.
+        6.  A similar process happens for user details: `UserDTOs` are fetched, mapped to `UserEntity`, and saved to the `users_cache` table via `UserDao`.
+    *   This update to Room automatically triggers emissions on the observed `Flows`, refreshing the UI.
+
+*   **Source of Truth (for Displayed Data):**
+    *   The Room database (via `ReservationDao` and `UserDao`) acts as the primary source of truth for the data displayed on `ReservationsVendorScreen`.
+    *   Repositories read from Room first. Network calls are for updating this local source of truth.
+
+*   **Synchronization (of Data for Display):**
+    *   The "synchronization" is the process of fetching fresh data from the network and updating the Room database. The UI always reads from Room.
+
+*   **Offline Handling (for Displayed Data):**
+    *   If network calls fail, the `Flows` from Room continue to provide the last successfully cached data. The UI remains functional, displaying these cached reservations and user names.
+*   **Offline Handling (for Actions - e.g., Confirming a Reservation):**
+    *   If the vendor performs an action (like marking a reservation as "confirmed") while offline:
+        1.  The ViewModel detects offline status.
+        2.  The action (e.g., `reservationId` and intent to confirm) is saved to a **RealmDB queue** (e.g., via `PendingCompletionLocalDataSource`).
+        3.  The UI provides feedback that the action is queued.
+        4.  When network connectivity is restored, `flushPendingActions()` in the ViewModel processes this queue, attempting to send the actions to the backend API.
+        5.  If an API call is successful, the updated reservation status is also saved back to the **Room cache** (via `ReservationRepository`), and the item is removed from the RealmDB queue.
+
+---
+
+The strategy for `ReservationsVendorScreen` is based on:
+*   Using **persistent Room database caches** as the reactive source of truth for displayed reservation and user data.
+*   **Immediate UI updates from local cache** upon screen load.
+*   **Background synchronization** with the backend to refresh the Room cache.
+*   **Persistent RealmDB queues** for robust offline handling of vendor actions on reservations.
 
 
 # 9. Ethics video
