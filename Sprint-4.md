@@ -734,7 +734,7 @@ For Sprint 4, Kotlin features for vendors, including restaurant creation, produc
 | Restaurant reservations | To queue reservations and handle them during eventual connectivity. Also for viewing reservations in the intended view organized by date | Hive (as `<string, List<ReservationEntity>>`) and Hive (as `<Date, List<ReservationEntity>>`) |
 | Restaurant reviews | To temporarily store reviews for processing in connectivity-aware workflows. | Hive (as `<string, List<ReviewEntity>>`) |
 
-## 6.1.2. Implementation
+### 6.1.2. Implementation
 
 The following tools will be explained in other sections, but were used in almost all views and pages.
 
