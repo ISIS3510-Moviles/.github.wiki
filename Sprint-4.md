@@ -522,6 +522,8 @@ f. External services
 
 This strategy is implemented for almost all the app. This is done to comply with minimizing backend connections, delays and computational mobile power. This also aligns with the philosophy of almost all OS (Android in special for our Flutter team), which prefer accessing cache rather than prioritizing online connections. Another rationale to support this decision is that our main data entities (restaurants, products and tags) do not change frequently nor in a massive scale.
 
+**For this sprint,** this is used for the reservations of a restaurant new feature, because this is needed to provide always access to a relevant information, but it is not necessary eager fetching.
+
 * **Online first:** content is queried first from internet,
 and then from local cache if not available via internet
 
@@ -530,6 +532,8 @@ This is only done for a few functionalities that strongly depend on the state of
 For the first entity, the rationale behind this is that the user needs to reserve a table, which involves backend validation for the restaurant and other users states, because the time must be available in order to allow a reservation. Also, those reservations should be as up-to-date as possible because of their changing nature.
 
 For the second aforementioned entity, the notifications should also be as up-to-date as possible, because these alerts are related not only to user actions such as reservations, but with restaurant updates too. The alerts are also backend dependent enough, so those connections are prioritized over accessing cached alerts.
+
+**For this sprint,** this is used for adding a product and creating / updating restaurant information, because these new features have strong POST / PATCH HTTP operations
 
 #### Specific Data caching + retrieving strategies
 
