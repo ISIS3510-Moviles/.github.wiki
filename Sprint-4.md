@@ -841,12 +841,15 @@ For Sprint 4, Kotlin features for vendors, including restaurant creation, produc
 | Restaurant detail | To allow quick access and navigation to previously viewed restaurants without repeatedly fetching from backend. | LRU cache (singleton instance specific to restaurants) |
 | Product lists (menus) | To enhance performance and minimize redundant network calls when accessing commonly viewed menus. | LRU cache (singleton instance specific to products) |
 | Product detail | To reduce loading time and support user navigation between related products efficiently. | LRU cache |
+| **Added product (vendor)** | To cache added products and not losing user-generated information | Hive queue (as `List<ProductEntity>`) |
 | Images (Restaurants, product and food tags) | To improve user experience, reduce data usage and avoid re-downloading large image assets. | `cached_network_image` package |
 | Filter selection - preferences (food and dietary tags) | These are user preferences that personalize the experience and should persist across sessions. | `shared_preferences` (as key-value pairs like `<string, boolean>`) |
 | User id | Required for persistent login and identifying the user for features like reviews and reservations. | `shared_preferences` (as a singleton-accessible value) |
 | User detail | Stores simple attributes like name, email, and role for personalization and quick access. | `shared_preferences` (as `<string, string or integer>`) |
+| **Restaurant information (vendor)** | Stores simple attributes like name and descriptions, needs quick access. | `shared_preferences` (as `<string, string or integer>`) |
 | Alerts | To organize alerts by date and display them without requiring complex queries. | Hive (as `<Date, List<AlertEntity>>`) |
-| Restaurant reservations | To queue reservations and handle them during eventual connectivity. Also for viewing reservations in the intended view organized by date | Hive (as `<string, List<ReservationEntity>>`) and Hive (as `<Date, List<ReservationEntity>>`) |
+| Restaurant reservations (customer) | To queue reservations and handle them during eventual connectivity. Also for viewing reservations in the intended view organized by date | Hive (as `<string, List<ReservationEntity>>`) and Hive (as `<Date, List<ReservationEntity>>`) |
+| **Restaurant reservations (vendor)** | To see reservations and handle them during eventual connectivity. Also for viewing reservations in the intended view organized by date | Hive (as `<Date, List<ReservationEntity>>`) |
 | Restaurant reviews | To temporarily store reviews for processing in connectivity-aware workflows. | Hive (as `<string, List<ReviewEntity>>`) |
 
 ### 6.1.2. Implementation
