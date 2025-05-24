@@ -757,7 +757,7 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Define and design Flutter strategies
 
-- Implement BQ #19 and expose it on the dashboard.
+- Implement BQ #19.
 
 - Record ethics video
 
