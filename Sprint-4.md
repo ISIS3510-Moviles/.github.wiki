@@ -175,6 +175,124 @@ This scenario begins on the restaurant detail screen (e.g., “El Corral”). Th
 
 #### Results of profiling tool after implementation
 
+### Scenario 2: Pass Through All Restaurant Tabs
+
+#### Scenario Description
+
+This scenario captures a user browsing through all informational tabs of a restaurant profile: Description, Products, Reservations, Location, and Reviews. The user navigates through each tab sequentially.
+
+**Justification:**
+- **View Switching:** Tests five distinct widget trees and content sets.
+- **UI Reuse & Disposal:** Evaluates how well the app handles memory and widget cleanup.
+- **Rendering Diversity:** Tabs include static, scrollable, form, map, and dynamic content.
+- **Asynchronous Triggers:** Some tabs may initiate background operations (e.g., loading reviews or maps).
+
+**Profiling Goals:**
+- Frame timing across transitions.
+- Thread behavior under rapid tab changes.
+- Memory allocation and widget lifecycle management.
+- GPU load variation due to differing tab complexity.
+
+---
+
+#### Performance Overlay
+
+**Screenshots:**
+
+<img width="228" alt="image" src="https://github.com/user-attachments/assets/8a08e3d1-cf24-4cbb-89f1-df79de1fd84d" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/0e505ff9-47c5-450c-999e-1fe171e83569" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/84eaa2c5-2e02-465b-bf22-07a39df6e138" />
+<img width="228" alt="image" src="https://github.com/user-attachments/assets/984bef47-38df-4a7c-be44-0c03dd591bce" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/84c7f0e8-f651-4000-9e59-a4b5527e13b0" />
+
+
+##### Key Observations
+
+- **Raster Thread:** Max between 6.6–12.8 ms, avg ~4.1–4.5 ms. No raster jank detected.
+- **UI Thread:** Max 8 ms, avg ~1 ms. No blocking or frame drops.
+- **Tab-Specific Notes:**
+  - *Description:* Slight raster cost on first load due to images.
+  - *Products:* Smooth grid rendering.
+  - *Reservations:* Form elements well-optimized.
+  - *Location:* Map preview doesn’t spike GPU.
+  - *Reviews:* Responsive and lightweight.
+
+##### Summary & Interpretation
+
+- **Verdict:** UI transitions are fluid with no visual artifacts or delays.
+- **Suggestions:** Maintain tab separation and defer visual effects until needed.
+
+---
+
+#### Timeline Events
+
+**Screenshots:**
+
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/a8618c62-2162-4446-bfde-00eb459098bc" />
+
+##### Key Observations
+
+- **UI Thread:** Active during tab switches. Tasks are bounded and non-overlapping.
+- **Raster Thread:** Completes drawing jobs on time, including rich-content tabs.
+- **Dart Workers:** Engage when content requires background setup (e.g., products, reviews).
+- **Platform Channel:** Minimal traffic observed. No effect on performance.
+- **Frame Coordination:** Frame pipeline is smooth. Layout and compositing align cleanly.
+
+##### Summary
+
+- Thread usage is well-balanced and responsive across the navigation sequence.
+- **Suggestions:** Use async/lazy loading for heavier tabs as future complexity grows.
+
+---
+
+#### Frame Analysis
+
+**Screenshots:**
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/b3957422-141b-4ad1-8bbd-2ba42e288686" />
+
+##### Key Observations
+
+- **Frame 1523:**
+  - Build: 4.4 ms
+  - Layout: 3.2 ms
+  - Raster: 8.1 ms  
+  All values under 16.6 ms. No shader compilation or missed frame noted.
+
+##### Summary & Recommendations
+
+- **Verdict:** The performance spike was flagged preemptively but does not indicate a real issue.
+- **Suggestions:** Continue using efficient layout structuring. Monitor if tabs become more dynamic.
+
+---
+
+#### Memory Management
+
+**Screenshots:**
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/4b5b974d-4e49-42f6-a38f-991301cb0d56" />
+
+##### Key Observations
+
+- **Memory Usage:** ~27.0 MB total. Dart Heap ~26.5 MB.
+- **GC Activity:** Manual GC triggered once during tab switching. No heap growth afterward.
+- **Top Instances:** `CachedNetworkImage`, `ImageHandler`, `RestaurantEntity`, `_FadeWidgetState`, all with expected counts (~22–45).
+- **No Leaks:** Widget instances match view diversity. No abnormal retention observed.
+
+##### Summary
+
+- **Verdict:** Excellent memory stability. Instance reuse is effective across all tabs.
+- **Suggestions:** Monitor only if tab content grows significantly in future updates.
+
+
+#### Code before implementation
+
+
+
+#### Code after implementation
+
+
+
+#### Results of profiling tool after implementation
+
 
 ## 2.2. Kotlin
 
