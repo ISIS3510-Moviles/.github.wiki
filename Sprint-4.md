@@ -718,8 +718,6 @@ For Sprint 4, Kotlin features for vendors, including restaurant creation, produc
 
 ## 6.1. Flutter
 
-## 6.1. Flutter
-
 ### 6.1.1. Strategies
 
 | What is saved? | Why is it saved? | Where is it saved? |
