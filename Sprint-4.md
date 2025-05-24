@@ -105,6 +105,9 @@ _This is a paragraph_
 
 The `HomeScreen` of the CampusBites app displays lists of restaurants using `LazyRow`. Initial analysis with Android Studio’s Profiler tool (specifically the "Profile HWUI rendering" tool) revealed significant "jank", with frames consistently exceeding the 16.67 ms threshold (60fps). This suggests that the UI rendering process—including recomposition and layout of list items—is inefficient.
 
+![image](https://github.com/user-attachments/assets/947f5e3c-0cd3-41dc-a026-1c6e47fab026)
+
+
 The proposed micro-optimization strategy is to improve the efficiency of Jetpack Compose `LazyList`s by providing a unique and stable `key` for each item. This allows Compose to accurately identify list elements, optimizing recompositions and state handling when the list is scrolled or updated.
 
 **Code before implementation:**
@@ -151,7 +154,7 @@ fun RestaurantListRow(
 
 
 
-- **CPU (System Trace - Hypothesis):**
+- **CPU (System Trace):**
   - Spikes were expected in the main thread (`ple.campusbites`) associated with Compose functions such as:
     - `Compose:recompose`
     - `Choreographer#doFrame`
@@ -196,8 +199,8 @@ fun RestaurantListRow(
   - A noticeable reduction in GPU bar heights was observed, with significantly more frames staying below the 16.67 ms green line.
   - This indicates a significant improvement in UI smoothness and a reduction in "jank" during list scrolling.
 
-- **CPU (System Trace - Hypothesis):**
-  - A decrease is expected in both the total time and self time of the functions `Compose:recompose` and `Choreographer#doFrame`.
+- **CPU (System Trace):**
+  - A decrease is in both the total time and self time of the functions `Compose:recompose` and `Choreographer#doFrame`.
   - This is particularly relevant during the *"Measure/Layout"* phase (light blue) when interacting with the list.
   - These results would confirm that Compose is now performing recompositions more efficiently.
 
