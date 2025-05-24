@@ -165,15 +165,92 @@ This scenario begins on the restaurant detail screen (e.g., “El Corral”). Th
 - **Verdict:** Strong memory efficiency during the entire interaction.
 - **Suggestions:** Keep modals scoped. Clean up old reservation state if stored locally.
 
-#### Code before implementation
+#### Code Before Implementation
 
+```dart
+// FocusNode usage to highlight borders
+final FocusNode _comensalsFocusNode = FocusNode();
+Color _borderColor = const Color(0xFF817570);
 
+@override
+void initState() {
+  _comensalsFocusNode.addListener(() {
+    setState(() {
+      _borderColor = _comensalsFocusNode.hasFocus
+          ? Colors.black
+          : const Color(0xFF817570);
+    });
+  });
+}
+```
 
-#### Code after implementation
+```dart
+// Redundant global null checks
+if (_isar == null) return [];
+await _isar!.restaurantEntitys.clear();
+```
 
+```dart
+// Unused imports and widget declarations
+import 'package:campus_bites/globals/GlobalRestaurant.dart';
+...
+List<DietaryTagEntity> _dietaryTags = [];
+...
+if (showChevrons)
+  Positioned(
+    right: -2,
+    ...
+  )
+```
 
+#### Code After Implementation
 
-#### Results of profiling tool after implementation
+```dart
+// Removed FocusNode listener and border color tracking for simplification
+// TextFields now rely on native Material border feedback
+```
+
+```dart
+// Streamlined Isar usage – removed redundant null checks
+await _isar.restaurantEntitys.clear();
+await _isar.restaurantEntitys.putAll(updated);
+```
+
+```dart
+// Removed unused variables, commented-out code, and unnecessary imports
+// Deleted visual elements like unused chevrons for performance and code cleanliness
+```
+
+#### Results of Profiling Tool After Implementation
+
+**Performance Overlay**
+
+- No spikes above the frame budget threshold.
+- Calendar and form widgets load with raster times below 13 ms.
+- UI thread execution remains under 10 ms even during confirmation.
+- Visual feedback animations (e.g., snackbar) execute smoothly.
+
+**Timeline Events**
+
+- UI and Raster threads operate with short, non-overlapping build/layout/paint phases.
+- No scheduling congestion observed.
+- Dart isolates handle state updates and calendar input in parallel with main thread.
+
+**Frame Analysis**
+
+- Raster jank eliminated: peak raster time dropped from 105.1 ms to under 12.7 ms.
+- No UI jank observed during modal or confirmation rendering.
+
+**Memory Management**
+
+- RSS remained stable at ~270 MB.
+- GC events distributed periodically.
+- Memory footprint reduced due to fewer retained instances and simplified widget tree.
+
+**Conclusion:**  
+Minor structural refactors and cleanup led to tangible performance benefits—particularly GPU-bound frame time improvements and memory efficiency in complex calendar transitions.
+
+-----
 
 ### Scenario 2: Pass Through All Restaurant Tabs
 
