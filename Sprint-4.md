@@ -2,13 +2,11 @@
 
 ## 1. Value Proposition
 
-### 1.1. General Value Proposition
-
-#### 1.1.1. Problem Description (Concise Version)
+#### 1.1. Problem Description
 
 Navigating campus dining at Uniandes presents significant challenges for both diners and food vendors. Diners struggle with fragmented information, difficulty finding options aligning with dietary needs or budget, and a lack of transparency regarding real-time availability and wait times. Vendors, especially smaller ones, face issues with visibility, efficiently managing customer flow (including reservations and no-shows), and effectively communicating their offerings to the campus community. This results in a suboptimal and inefficient campus dining ecosystem.
 
-#### 1.1.2. Solution Description: CampusBites - A Unified Campus Dining Ecosystem
+#### 1.2. Solution Description: CampusBites - A Unified Campus Dining Ecosystem
 
 CampusBites is a mobile platform meticulously designed to address these challenges by creating a centralized, community-driven, and data-informed dining ecosystem for Uniandes. Our solution leverages a suite of implemented features to deliver tangible value:
 
@@ -35,7 +33,7 @@ CampusBites is a mobile platform meticulously designed to address these challeng
 **Data Collection & Analytics for Continuous Improvement (BQs 01, 03-05, 09, 10, 12):**
 The app actively collects data to monitor performance (e.g., "app crash frequency" BQ 03, "image loading failures" BQ 04, "recommendation display time" BQ 01) and user engagement (e.g., "time spent in recommendations" BQ 05, "underutilized core functionalities" BQ 09, "filter application percentage" BQ 10, "reservation feature usage" BQ 12). This data is crucial for iterative improvement of the platform and user experience.
 
-#### 1.1.3. Value Proposition
+#### 1.3. Value Proposition
 
 **CampusBites delivers a multi-faceted value proposition by transforming the Uniandes dining landscape through its implemented features, data-driven insights, and a clear (though yet to be detailed) revenue model focus:**
 
@@ -55,21 +53,9 @@ The app actively collects data to monitor performance (e.g., "app crash frequenc
         *   **Data Insights as a Service:** Providing anonymized, aggregated data on campus dining trends to Uniandes administration or larger food service providers for planning and optimization.
     *   **Justification:** The implemented features for both users and vendors create a valuable ecosystem. The BQs are designed not just for app improvement but also to generate insights that have commercial potential, supporting a future revenue model built on providing enhanced value to businesses and stakeholders. The platform's ability to answer questions like "which are the most visited restaurants?" (BQ 14) or "how does popularity fluctuate?" (BQ 15) directly feeds into these potential revenue streams.
 
-## 1.2. Implemented features
-
-_This is a paragraph_
-
-## 1.3. Implemented BQs
-
-_This is a paragraph_
-
 ## 1.4. Proposed Revenue Model
 
 CampusBites operates on a freemium model, ensuring accessibility for all students and staff while offering value-added services for vendors. Small vendors can create free listings, benefiting from increased visibility, while premium features such as enhanced placement in search results, promotional banners, and targeted discount campaigns are available through a subscription model. Additionally, the platform generates revenue through in-app advertising, allowing businesses to reach a highly engaged audience with relevant promotions and offers. A commission-based model is applied to in-app reservations and exclusive vendor deals, ensuring sustainable monetization without compromising the platform’s community-driven ethos.
-
-## 1.5. Collected data
-
-_This is a paragraph_
 
 # 2. Micro-optimizations
 
