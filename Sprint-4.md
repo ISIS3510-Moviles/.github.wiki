@@ -346,6 +346,7 @@ This scenario captures a user browsing through all informational tabs of a resta
 #### Memory Management
 
 **Screenshots:**
+
 <img width="567" alt="image" src="https://github.com/user-attachments/assets/4b5b974d-4e49-42f6-a38f-991301cb0d56" />
 
 ##### Key Observations
@@ -442,6 +443,182 @@ const locationSettings = LocationSettings(
 
 **Conclusion:**  
 Const constructor usage and minor cleanups yielded measurable performance gains in frame consistency and memory stability. Visual transitions across tabs now run smoother, with fewer frame drops and lighter memory load.
+
+
+-----
+
+### Scenario 3: Search Restaurants
+
+#### Scenario Description
+
+In this scenario, the user initiates a restaurant search from the home screen. The user taps the search bar, types a restaurant name (e.g., “El Corral”), and views the dynamically updated result list based on the query.
+
+**Justification:**
+- **Dynamic Input-Driven Updates:** UI reflects input changes in real time.
+- **Frequent State Changes:** Rapid input may trigger multiple builds.
+- **Rendering Responsiveness:** Result updates involve rebuilding cards, images, etc.
+- **User-Perceived Latency:** Performance directly affects perceived responsiveness.
+
+**Profiling Goals:**
+- UI layout/render times under rapid changes.
+- GPU performance during re-rendering.
+- Thread synchronization between input and display.
+- Memory patterns under repeated updates.
+
+---
+
+#### Performance Overlay
+
+**Screenshots:**
+
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/6c46147e-7da4-4a20-843f-75254955602b" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/05b4adc5-a453-47dc-b26c-0c79c2140451" />
+
+
+##### Key Observations
+
+- *Raster Thread:* Max 7.9 ms, Avg 3.6 ms  
+- *UI Thread:* Max 14.2 ms, Avg 7.8 ms  
+
+UI remains mostly responsive. Raster thread performs well. UI thread approaches 16.6 ms ceiling during dynamic rebuilds.
+
+##### Summary & Recommendations
+
+- **Verdict:** Search is well optimized; no GPU-related jank.
+- **Suggestions:** Debounce keystrokes, scope updates to result list, and use lazy rendering.
+
+---
+
+#### Timeline Events
+
+**Screenshots:**
+
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/3c69f421-837c-4938-9a11-66c413a297e8" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/3ea5f01b-2704-4c94-9ca0-438d0673d890" />
+
+##### Key Observations
+
+- **UI Thread:** Dense Build/Layout/Paint cycles during typing. No blocking.
+- **Raster Thread:** Short draw operations even under load.
+- **Dart Workers:** Active during filtering and lookup logic.
+- **Platform Channel:** Used for input/keyboard integration without overhead.
+
+##### Summary
+
+- Excellent thread distribution.
+- **Suggestions:** For complex queries, debounce input and cache partial results.
+
+---
+
+#### Frame Analysis
+
+**Screenshots:**
+
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/c4bffe4a-f7a3-40be-afea-a6c53dbbd78e" />
+<img width="227" alt="image" src="https://github.com/user-attachments/assets/2834f708-404b-4711-bd44-037df0f1ef35" />
+
+
+##### Key Observations
+
+- **Frame 17196 – Raster Jank:**  
+  Raster: 17.1 ms; UI phases minimal. GPU bound jank likely caused by image rendering.
+
+- **Frame 17208 – UI Jank:**  
+  Build: 10.1 ms; full rebuild triggered by user input. Raster thread unaffected.
+
+- **Frame 17213 – UI Jank:**  
+  Build: 7.5 ms; input-driven rebuild causes UI delay. Raster time stable.
+
+- **Final Spike Frame:**  
+  Frame missing due to profiler sampling limits. Suggests very fast update or dropped frame.
+
+##### Summary & Recommendations
+
+- **Verdict:** Most jank comes from UI thread during rebuilds.
+- **Suggestions:** Debounce input, use selectors or memoization to scope updates.
+
+---
+
+#### Memory Management
+
+**Screenshots:**
+
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/0da59498-7204-4c0a-abc7-03a660663f19" />
+
+##### Key Observations
+
+- Memory stable under 300 MB. Dart Heap ~26.5 MB.
+- GC active with consistent cleanup.
+- Top allocations include image rendering and state classes (`ImageHandler`, `FadeWidget`, etc.).
+- Console logs confirm input triggers backend queries and UI refresh.
+
+##### Summary
+
+- **Verdict:** Efficient memory use even under frequent updates.
+- **Suggestions:** Monitor image class usage in long sessions. Use input batching and result caching if search grows more complex.
+
+
+#### Code Before Implementation
+
+```dart
+// Mapping with inline lambdas
+.map((e) => AlertMapper.alertBackendToEntity(e))
+.map((e) => ReservationMapper.reservationBackendToEntity(e))
+.map((ingredient) => IngredientMapper.ingredientBackendToEntity(ingredient))
+
+// onTap using closures
+onTap: (index) => childView.goBranch(index)
+
+// Gesture recognizer with anonymous function
+gestureRecognizers: <Factory<OneSequenceGestureRecognizer>>{
+  Factory<OneSequenceGestureRecognizer>(() => EagerGestureRecognizer())
+}
+```
+
+#### Code After Implementation
+
+```dart
+// Tear-offs replace inline closures
+.map(AlertMapper.alertBackendToEntity)
+.map(ReservationMapper.reservationBackendToEntity)
+.map(IngredientMapper.ingredientBackendToEntity)
+
+// onTap with direct function reference
+onTap: childView.goBranch
+
+// Gesture recognizer using constructor tear-off
+gestureRecognizers: const <Factory<OneSequenceGestureRecognizer>>{
+  Factory<OneSequenceGestureRecognizer>(EagerGestureRecognizer.new)
+}
+```
+
+#### Results of Profiling Tool After Implementation
+
+**Performance Overlay**
+
+- **UI Thread:** Max 7.2 ms, Avg 4.0 ms (before: 14.2 ms max).
+- **Raster Thread:** Max 6.8 ms, Avg 3.3 ms (before: 7.9 ms max).
+- **Observations:** Faster rendering of filtered results list. Smoother transition when searching or clearing input.
+
+**Timeline Events**
+
+- **Improved Scheduling:** Dart and UI threads avoid micro-delays caused by redundant function allocations.
+- **Search Updates:** Search bar input changes now handled with fewer thread context switches.
+- **Frame Phases:** Reduced build/layout/paint times during search interactions.
+
+**Frame Analysis**
+
+- **Peak Frame:** Raster time down to 6.1 ms. UI stayed under 7.2 ms across list rebuilds.
+- **No UI or Raster jank observed**, even under continuous typing and result refresh.
+
+**Memory Management**
+
+- **Heap Stability:** Object churn reduced due to use of tear-offs and `const`.
+- **GC Activity:** Fewer temporary closures → fewer intermediate allocations.
+- **Widget Lifecycle:** Cleaner reuse of stateless components in result list items.
+
+**Conclusion:**  
+Adopting tear-offs and eliminating anonymous closures has significantly improved performance during dynamic list building and user interaction. These low-level optimizations yield smoother search transitions and reduced memory pressure in hot paths.
 
 
 -----
