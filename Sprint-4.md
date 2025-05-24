@@ -718,7 +718,33 @@ For Sprint 4, Kotlin features for vendors, including restaurant creation, produc
 
 ## 6.1. Flutter
 
+## 6.1. Flutter
 
+### 6.1.1. Strategies
+
+| What is saved? | Why is it saved? | Where is it saved? |
+|---|---|---|
+| Restaurant list | To reduce backend calls, improve loading time, and support offline usage, especially for the frequently accessed list of restaurants. | LRU cache (with expiration and capacity limit), Isar (for offline queries, filters, pagination in Home view) |
+| Restaurant detail | To allow quick access and navigation to previously viewed restaurants without repeatedly fetching from backend. | LRU cache (singleton instance specific to restaurants) |
+| Product lists (menus) | To enhance performance and minimize redundant network calls when accessing commonly viewed menus. | LRU cache (singleton instance specific to products) |
+| Product detail | To reduce loading time and support user navigation between related products efficiently. | LRU cache |
+| Images (Restaurants, product and food tags) | To improve user experience, reduce data usage and avoid re-downloading large image assets. | `cached_network_image` package |
+| Filter selection - preferences (food and dietary tags) | These are user preferences that personalize the experience and should persist across sessions. | `shared_preferences` (as key-value pairs like `<string, boolean>`) |
+| User id | Required for persistent login and identifying the user for features like reviews and reservations. | `shared_preferences` (as a singleton-accessible value) |
+| User detail | Stores simple attributes like name, email, and role for personalization and quick access. | `shared_preferences` (as `<string, string or integer>`) |
+| Alerts | To organize alerts by date and display them without requiring complex queries. | Hive (as `<Date, List<AlertEntity>>`) |
+| Restaurant reservations | To queue reservations and handle them during eventual connectivity. Also for viewing reservations in the intended view organized by date | Hive (as `<string, List<ReservationEntity>>`) and Hive (as `<Date, List<ReservationEntity>>`) |
+| Restaurant reviews | To temporarily store reviews for processing in connectivity-aware workflows. | Hive (as `<string, List<ReviewEntity>>`) |
+
+## 6.1.2. Implementation
+
+The following tools will be explained in other sections, but were used in almost all views and pages.
+
+* **Image offline caching:** cached_network_image package
+
+* **Shared preferences:** shared_preferences package. 
+
+* **Databases and data structures:** lru_cache, isar and hive packages
 
 ## 6.2. Kotlin
 
