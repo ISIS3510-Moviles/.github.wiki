@@ -512,13 +512,141 @@ f. External services
 
 # 5. Eventual connectivity strategies
 
-## 5.1. Design
-
-
+> [!NOTE]  
+> This section is separated by platform, because the scenarios and strategies are almost the same because there is a shared rationale consented by the whole team, but the implementation is different enough.
 
 ## 5.3. Flutter
 
+### 5.3.1. Design
 
+#### Data caching + retrieving 
+
+* **Offline first:** content is queried first locally, and then from internet if not available locallly
+
+This strategy is implemented for almost all the app. This is done to comply with minimizing backend connections, delays and computational mobile power. This also aligns with the philosophy of almost all OS (Android in special for our Flutter team), which prefer accessing cache rather than prioritizing online connections. Another rationale to support this decision is that our main data entities (restaurants, products and tags) do not change frequently nor in a massive scale.
+
+* **Online first:** content is queried first from internet,
+and then from local cache if not available via internet
+
+This is only done for a few functionalities that strongly depend on the state of the user, the restaurant and other connected users. This strategy is used in reservations and alerts. 
+
+For the first entity, the rationale behind this is that the user needs to reserve a table, which involves backend validation for the restaurant and other users states, because the time must be available in order to allow a reservation. Also, those reservations should be as up-to-date as possible because of their changing nature.
+
+For the second aforementioned entity, the notifications should also be as up-to-date as possible, because these alerts are related not only to user actions such as reservations, but with restaurant updates too. The alerts are also backend dependent enough, so those connections are prioritized over accessing cached alerts.
+
+#### Specific Data caching + retrieving strategies
+
+* **Cache, falling back to network:** This is an **offline-first** implementation, and more specifically the most used one of that type. 
+
+The app always retrieves data from cache/local storage, but if there is a miss, then it asks for the data to the backend services.
+
+This ensures that the app loads faster, conserves battery and mobile data, and maintains a seamless user experience even in areas with weak or unstable internet connections. It is particularly effective because most of our data (restaurants, products, and tags) do not change frequently.
+
+* **Network, falling back to cache:** This is an **Online first** implementation. 
+
+The app is provided with the most up-to-date content, but in the case of offline scenarios it provides an older cached version
+
+This strategy is crucial for time-sensitive data such as reservations and alerts, where relying solely on potentially outdated cache could lead to inconsistencies, booking conflicts, or missed important updates. Prioritizing the network ensures data integrity and reliability for these critical functionalities.
+
+* **Generic fallback:** If the app fails to serve something from the cache and/or network it provides a generic fallback according to the type of content (image, text, functional widget, among others).
+
+This guarantees that the app remains functional and visually coherent even when neither the cache nor the network can supply the requested data. It is important for maintaining a consistent user experience and avoiding crashes or broken UI components, especially under poor network conditions or unexpected backend errors
+
+#### Data fetching 
+
+* **At launch time (background fetch):** the data is updated by using a background worker.
+
+This allows the app to pre-load and refresh essential data before the user even starts interacting with the interface, resulting in a faster, smoother experience. It also helps ensure that cached data is not excessively stale when the app is first opened, balancing responsiveness with up-to-date information without requiring manual user actions.
+
+* **Expiration policy:** Every some specific minutes (60 minutes) data is invalidated and updated. However, our expiration policy is only defined by the developers, not the users. 
+
+This approach ensures consistency in the freshness of the data across all users, aligning with business requirements and operational constraints. A 60-minute expiration window was chosen because the main entities (restaurants, products, and tags) have moderate change rates, and this interval maintains a good balance between minimizing backend load and ensuring reasonably current content in the app.
+
+Additionally, this expiration policy complements the Least Recently Used (LRU) cache strategy implemented for restaurants and products, where items are evicted both by recency of use and by time expiration. The time-based invalidation ensures that even frequently accessed entities do not persist indefinitely in the cache, maintaining data relevance while optimizing memory usage and device performance.
+
+### 5.3.2. Scenarios
+
+There is a scenario for each single point of failure (SPoF)
+
+| ID | F-01 |
+|---|---|
+| **Title** | Log-in |
+| **Event description** | An user tries to login without internet connection |
+| **System response** | If the user has authenticated before, it fetches that cached information to allow the login.<br>Otherwise, the app shows a user-friendly messsages that indicates that log-in is not possible without internet, and retry later |
+| **Possible antipatterns** | 1.1. Completely Blocked, 2. Stuck Progress Notification, 3. Non-informative message, 4.3. Lost Functionality, 7. Unavailable Functionality after Connection Recovery |
+| **Caching and retrieving strategy** | Online first: Network falling back to cache |
+| **Storage type** | Shared preferences |
+| **Stored data type** |  Key-value <string, string>  |
+
+| ID | F-02 |
+|---|---|
+| **Title** | View and interact with the home screen |
+| **Event description** | An user tries to see the home screen without internet connection |
+| **System response** | The system retrieves the list of restaurants with the LRU cache and their images with the respective image cache.<br>If the user tries to use the filters, they are retrieved from shared preferences, so the user sees the last filters that they used.<br>If the selected filters are changed by the user, the list of restaurants is regenerated by making complex queries locally with Isar |
+| **Possible antipatterns** | 1. Blocked Application, 2. Stuck Progress Notification, 3. Non-informative message, 4.3. Lost Functionality, 4.5. Lost Text, 5.4. Nonexistent notification of problem when performing an action  |
+| **Caching and retrieving strategy** | Offline first: Cache, falling back to network |
+| **Storage type** | LRU cache, image cache, Shared preferences and Isar database |
+| **Stored data type** |  `List <Restaurant>`, image bytes, <string, boolean> and `List <Restaurant>` respectively  |
+
+| ID | F-03 |
+|---|---|
+| **Title** | View a product |
+| **Event description** | An user has no internet connection. Sees the (cached) list of products of a restaurant and selects a product |
+| **System response** | The system retrieves the detail of a product from cache and displays it |
+| **Possible antipatterns** | 3.1. Generic message (when cache is expired or deleted and the user want to view this product without connection), 3.2. Message with Exception Trace, 4.5. Lost Text, 4.4. Blank Image |
+| **Caching and retrieving strategy** | Offline first: Cache, falling back to network |
+| **Storage type** | LRU cache |
+| **Stored data type** |  Stored as `List<Product>`, delivered as Object (Product)  |
+
+| ID | F-04 |
+|---|---|
+| **Title** | Create a reservation |
+| **Event description** | The user does not have internet, and tries to reserve a table in a restaurant |
+| **System response** | If the reservation is within the next 6 hours, the reservation is not done and a friendly message is shown to the user about the impossibility to reserve so at such a close time without internet.<br> Otherwise, the reservation is persisted and enqueued locally, so when the connection arrives, the system checks if the reservation is still available (nobody else has taken it).<br>If it is still available, the reservation is done successfully. If not, the system notifies the user about the inability to reserve for that time, inviting to reserve another at another time.   |
+| **Possible antipatterns** | 4.6. User Content, 5.3. Nonexistent notification for an action performed successfully |
+| **Caching and retrieving strategy** | Online first: Network falling back to cache |
+| **Storage type** | Hive database (key-value) |
+| **Stored data type** | Sent as Object (Reservation), stored as `<string, List<Reservation>>` |
+
+| ID | F-05 |
+|---|---|
+| **Title** | See the alerts |
+| **Event description** | The user does not have internet connection, but tries to see the alerts (in-app notifications) |
+| **System response** | The app shows the cached alerts |
+| **Possible antipatterns** | 3.1. Generic message, 3.2. Message with Exception Trace, 3.3. Inconsistent Message, 4.3. Lost Functionality, 4.5. Lost Text, 4.6. User Content |
+| **Caching and retrieving strategy** | Online first: Network falling back to cache |
+| **Storage type** | Hive database (key-value) |
+| **Stored data type** |  Stored and retrieved as `<Date, List<Alert>>` |
+
+### 5.3.3. Eventual connectivity diagrams
+
+These diagrams for the strategies were provided by the course. They are from this [Mural](https://app.mural.co/t/santiagosworkspace0666/m/santiagosworkspace0666/1648957768521/1a26122ee0edc058490e2e39e210d29199dcf40b)  and these [slides](https://bloqueneon.uniandes.edu.co/d2l/le/lessons/334343/topics/2377208)
+
+* **Cache, falling back to network:**
+
+![image](https://github.com/user-attachments/assets/74980cd8-2da7-4802-a0f6-26ed4f428270)
+
+* **Network, falling back to cache:**
+
+![image](https://github.com/user-attachments/assets/175ea975-6f41-42ad-802c-405f47a838d0)
+
+* **Generic fallback:**
+
+![image](https://github.com/user-attachments/assets/0e862d90-6888-43cf-9422-4f6baaa0ba5f)
+
+* **General eventual connectivity diagram with the scenarios:** [Link](https://github.com/user-attachments/assets/ca54b9a6-8674-45f1-a146-1be075819b60)
+
+![Diagrams - Mobile App Development - Eventual connection](https://github.com/user-attachments/assets/ca54b9a6-8674-45f1-a146-1be075819b60)
+
+### 5.3.4. Implementation
+
+* **Check network connection:** connectivity package
+
+* **Image offline caching:** cached_network_image package
+
+* **Shared preferences:** shared_preferences package. 
+
+* **Databases and data structures:** lru_cache, isar and hive packages
 
 ## 5.3. Kotlin
 
@@ -580,8 +708,6 @@ For Sprint 4, Kotlin features for vendors, including restaurant creation, produc
     4.  ViewModel (or a dedicated sync service) observes connectivity. When online, it triggers processing of the RealmDB queue.
 *   **Error Handling:** `try-catch` blocks are used in network calls and data processing. UI events (`SharedFlow` in ViewModel) communicate user-friendly messages for errors or queued actions.
 *   **Coroutine Dispatchers:** `Dispatchers.IO` for database and network operations, `Dispatchers.Main` for UI updates. `viewModelScope` and custom `CoroutineScope` in singletons manage coroutine lifecycles.
-
-
 
 # 6. Local storage strategies
 
