@@ -99,27 +99,101 @@ _This is a paragraph_
 
 ## 2.2. Kotlin
 
-### MO-K-1: Name
+### MO-K-1: Performance Optimization in Compose Lists Using `key`
 
 **Design:**
 
+The `HomeScreen` of the CampusBites app displays lists of restaurants using `LazyRow`. Initial analysis with Android Studio’s Profiler tool (specifically the "Profile HWUI rendering" tool) revealed significant "jank", with frames consistently exceeding the 16.67 ms threshold (60fps). This suggests that the UI rendering process—including recomposition and layout of list items—is inefficient.
+
+The proposed micro-optimization strategy is to improve the efficiency of Jetpack Compose `LazyList`s by providing a unique and stable `key` for each item. This allows Compose to accurately identify list elements, optimizing recompositions and state handling when the list is scrolled or updated.
 
 
 **Code before implementation:**
 
+```kotlin
+// File: com/example/campusbites/presentation/ui/components/RestaurantListRow.kt
 
+@Composable
+fun RestaurantListRow(
+    name: String,
+    description: String,
+    restaurants: List<RestaurantDomain>,
+    onRestaurantClick: (String) -> Unit,
+    modifier: Modifier = Modifier
+) {
 
-**Results of profiling tool before implementation:**
+    LazyRow(
+        modifier = Modifier
+            .wrapContentSize()
+    ) {
+        items(restaurants) { restaurant ->
+            RestaurantCard(
+                restaurant = restaurant,
+                onRestaurantClick = { /* ... */ } 
+            )
+        }
+    }
 
+}```
 
+## Results of Profiling Tool Before Implementation
 
-**Code after implementation:**
+- **GPU (Profile HWUI rendering):**
+  - The on-screen bar chart consistently showed very tall bars (exceeding the 16.67 ms green line), indicating a high rate of "jank" and a choppy user experience, especially during list scrolling.
+  - The predominant colors in the bars were:
+    - 🟧 **Orange**: *Input Handling*
+    - 🔴 **Red**: *Animation*
+    - 🔵 **Light Blue**: *Measure/Layout*
+    - 🟩 **Green**: *Execute/Draw*
+  - This suggests issues across multiple stages of the rendering pipeline.
 
-
+- **CPU (System Trace - Hypothesis):**
+  - Spikes were expected in the main thread (`ple.campusbites`) associated with Compose functions such as:
+    - `Compose:recompose`
+    - `Choreographer#doFrame`
+  - This would indicate inefficient recomposition and layout work during list interactions.
 
 **Results of profiling tool after implementation:**
 
+```kotlin
+// File: com/example/campusbites/presentation/ui/components/RestaurantListRow.kt
 
+@Composable
+fun RestaurantListRow(
+    name: String,
+    description: String,
+    restaurants: List<RestaurantDomain>,
+    onRestaurantClick: (String) -> Unit,
+    modifier: Modifier = Modifier
+) {
+
+    LazyRow(
+        modifier = Modifier
+            .wrapContentSize()
+    ) {
+        items(
+            items = restaurants,
+            key = { restaurant -> restaurant.id } // OPTIMIZATION
+        ) { restaurant ->
+            RestaurantCard(
+                restaurant = restaurant,
+                onRestaurantClick = { /* ... */ } 
+            )
+        }
+    }
+
+}```
+
+## Results of Profiling Tool After Implementation
+
+- **GPU (Profile HWUI rendering):**
+  - A noticeable reduction in GPU bar heights was observed, with significantly more frames staying below the 16.67 ms green line.
+  - This indicates a significant improvement in UI smoothness and a reduction in "jank" during list scrolling.
+
+- **CPU (System Trace - Hypothesis):**
+  - A decrease is expected in both the total time and self time of the functions `Compose:recompose` and `Choreographer#doFrame`.
+  - This is particularly relevant during the *"Measure/Layout"* phase (light blue) when interacting with the list.
+  - These results would confirm that Compose is now performing recompositions more efficiently.
 
 
 # 3. List of features:
