@@ -147,11 +147,17 @@ fun RestaurantListRow(
     - 🟩 **Green**: *Execute/Draw*
   - This suggests issues across multiple stages of the rendering pipeline.
 
+![image](https://github.com/user-attachments/assets/f1bc7776-c4f1-4f23-bd9b-86ad924ea6a4)
+
+
+
 - **CPU (System Trace - Hypothesis):**
   - Spikes were expected in the main thread (`ple.campusbites`) associated with Compose functions such as:
     - `Compose:recompose`
     - `Choreographer#doFrame`
   - This would indicate inefficient recomposition and layout work during list interactions.
+
+![image](https://github.com/user-attachments/assets/4f862063-c2cc-420f-85ff-1a8330e11808)
 
 **Results of profiling tool after implementation:**
 
@@ -196,6 +202,7 @@ fun RestaurantListRow(
   - This is particularly relevant during the *"Measure/Layout"* phase (light blue) when interacting with the list.
   - These results would confirm that Compose is now performing recompositions more efficiently.
 
+![image](https://github.com/user-attachments/assets/a7f794a2-afd9-44b1-81bc-6f74263f7df5)
 
 
 # 3. List of features:
