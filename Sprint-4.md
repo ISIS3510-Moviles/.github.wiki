@@ -282,7 +282,28 @@ For Sprint 4, Kotlin features for vendors, including restaurant creation, produc
 
 ## 6.2. Kotlin
 
+For Sprint 4, the primary new local storage strategy in Kotlin is focused on enabling offline restaurant creation for vendors. Existing local storage mechanisms (like Room for user's reservations or DataStore for the current user's session) continue to function as previously documented.
 
+| What is saved?                                      | Why is it saved?                                                                                                                               | Where is it saved?                                                                 |
+|-----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| **Vendor's Restaurant Profile Draft (for Offline Creation)** | To allow a new vendor to input all their restaurant details even if the device is offline during the initial setup, ensuring this data is not lost and can be submitted to the backend once connectivity is restored. | **DataStore Preferences** (e.g., using a specific key like `pending_restaurant_profile_datastore` to store the serialized restaurant data)             |
+| *(Existing entries from Sprint 3 such as `UserSessionRepository` for the current user's session, and Room database for user's own reservations, etc., remain as previously defined.)* | *(Reasons for saving these remain the same as in Sprint 3.)*                                                                                      | *(Storage locations like DataStore for user session and Room for user reservations remain the same.)* |
+
+
+The main addition to local storage implementation in Kotlin for Sprint 4 revolves around persisting a new vendor's restaurant profile details if they are created offline.
+
+#### DataStore Preferences (Extended Use for Pending Restaurant Creation)
+
+*   **Conceptual Repository/Mechanism (e.g., `PendingRestaurantCreationDataSource` or logic within `RestaurantRepository`/`VendorViewModel`):**
+    *   **Purpose:** Manages the temporary storage of a new restaurant's profile data if a vendor attempts to create it while their device is offline.
+    *   **Mechanism:** Leverages DataStore Preferences to save the entire restaurant creation payload. This payload is typically serialized into a JSON string.
+    *   **Data Stored:** A single JSON string that represents all the information entered by the vendor for their new restaurant (e.g., equivalent to a `CreateRestaurantDTO` or a simplified `RestaurantDomain`).
+    *   **Key:** A unique `stringPreferencesKey` within a dedicated DataStore instance (e.g., `KEY_OFFLINE_RESTAURANT_DRAFT`).
+    *   **Core Operations:**
+        *   `saveOfflineRestaurantDraft(restaurantData: RestaurantDataModel)`: Serializes the `RestaurantDataModel` to JSON and writes it to the specific DataStore key.
+        *   `loadOfflineRestaurantDraft(): Flow<RestaurantDataModel?>`: Reads the JSON string from the DataStore key, deserializes it back to `RestaurantDataModel?`, and exposes it as a Flow. Emits `null` if no draft is saved.
+        *   `clearOfflineRestaurantDraft()`: Removes the key (and thus the saved draft) from DataStore Preferences, typically after the restaurant profile has been successfully submitted to and confirmed by the backend.
+    *   **Rationale:** DataStore Preferences is well-suited for storing a single, structured data object like a pending restaurant profile draft. It's lightweight, integrates seamlessly with Kotlin Coroutines and Flow, and provides persistence across application restarts. This ensures that a vendor's work in filling out their restaurant details is not lost due to temporary network issues during the initial setup phase.
 
 # 7. Multi-threading / Concurrency strategies
 
