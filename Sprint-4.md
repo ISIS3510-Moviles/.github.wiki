@@ -157,7 +157,6 @@ fun RestaurantListRow(
     - `Choreographer#doFrame`
   - This would indicate inefficient recomposition and layout work during list interactions.
 
-![image](https://github.com/user-attachments/assets/4f862063-c2cc-420f-85ff-1a8330e11808)
 
 **Results of profiling tool after implementation:**
 
@@ -203,6 +202,143 @@ fun RestaurantListRow(
   - These results would confirm that Compose is now performing recompositions more efficiently.
 
 ![image](https://github.com/user-attachments/assets/a7f794a2-afd9-44b1-81bc-6f74263f7df5)
+
+
+## 2.2. Kotlin
+
+### MO-K-2: Network Contention and Concurrent Calls Optimization
+
+**Design:**
+
+Initial analysis with the Android Studio Profiler (specifically the System Trace) revealed high lock contention on OkHttp threads (`monitor contention with owner OkHttp ConnectionPool`, `OkHttp TaskRunner`). This was attributed to the `fetchAndSaveRemoteAlerts()` function in `AlertRepositoryImpl`, which performed multiple individual API calls (`getUserById`, `getRestaurant`) concurrently for each unique user and restaurant ID associated with alerts. This "N+1 problem" pattern in network calls saturated the OkHttp connection pool, causing threads to wait and slowing down data loading.
+
+The proposed micro-optimization strategy is to reduce the number of individual and concurrent network calls to alleviate OkHttp lock contention. For demonstration and impact evaluation purposes, a simple in-memory cache for `UserDTO` and `RestaurantDTO` will be implemented within the repository, preventing repeated API calls for already fetched IDs.
+
+**Code before implementation:**
+
+```kotlin
+// File: com/example/campusbites/data/repository/AlertRepositoryImpl.kt
+
+// ... (imports and other functions) ...
+
+class AlertRepositoryImpl @Inject constructor(
+    private val apiService: ApiService,
+    // ... (other injections) ...
+) : AlertRepository {
+
+    private suspend fun fetchUserDTOsConcurrently(userIds: List<String>): Map<String, UserDTO?> {
+        return coroutineScope {
+            userIds.map { id ->
+                async {
+                    try {
+                        // Direct API call without caching
+                        apiService.getUserById(id)
+                    } catch (e: Exception) { /* ... */ null }
+                }
+            }.awaitAll().mapIndexedNotNull { index, userDto ->
+                userIds[index] to userDto
+            }.toMap()
+        }
+    }
+
+    private suspend fun fetchRestaurantDTOsConcurrently(restaurantIds: List<String>): Map<String, RestaurantDTO?> {
+        return coroutineScope {
+            restaurantIds.map { id ->
+                async {
+                    try {
+                        // Direct API call without caching
+                        if (id.isNotBlank()) apiService.getRestaurant(id) else null
+                    } catch (e: Exception) { /* ... */ null }
+                }
+            }.awaitAll().mapIndexedNotNull { index, restaurantDto ->
+                restaurantIds[index] to restaurantDto
+            }.toMap()
+        }
+    }
+
+    // ... (rest of the AlertRepositoryImpl class) ...
+}
+```
+
+# Results of profiling tool before implementation:
+
+![image](https://github.com/user-attachments/assets/4d98acbb-e2df-4dd9-957a-a7e44aab0626)
+
+
+**CPU (System Trace):**  
+The System Trace showed a high frequency and duration of monitor contention with owner OkHttp... and Lock contention on thread list lock events. This indicated that network threads were spending considerable time waiting for resources, contributing to overall data loading sluggishness. OkHttp Dispatch and OkHttp TaskRunner threads exhibited elevated Total and Self times.
+
+---
+
+# Code after implementation:
+
+```kotlin
+// File: com/example/campusbites/data/repository/AlertRepositoryImpl.kt
+
+import java.util.concurrent.ConcurrentHashMap // Import ConcurrentHashMap
+
+// ... (imports and other functions) ...
+
+class AlertRepositoryImpl @Inject constructor(
+    private val apiService: ApiService,
+    // ... (other injections) ...
+) : AlertRepository {
+
+    // Add in-memory caches for UserDTO and RestaurantDTO
+    private val userDtoCache = ConcurrentHashMap<String, UserDTO>()
+    private val restaurantDtoCache = ConcurrentHashMap<String, RestaurantDTO>()
+
+    private suspend fun fetchUserDTOsConcurrently(userIds: List<String>): Map<String, UserDTO?> {
+        return coroutineScope {
+            userIds.map { id ->
+                async {
+                    // First, try to get from cache
+                    userDtoCache[id] ?: try {
+                        val fetchedUser = apiService.getUserById(id)
+                        fetchedUser?.let { userDtoCache[id] = it } // Save to cache
+                        fetchedUser
+                    } catch (e: Exception) { /* ... */ null }
+                }
+            }.awaitAll().mapIndexedNotNull { index, userDto ->
+                userIds[index] to userDto
+            }.toMap()
+        }
+    }
+
+    private suspend fun fetchRestaurantDTOsConcurrently(restaurantIds: List<String>): Map<String, RestaurantDTO?> {
+        return coroutineScope {
+            restaurantIds.map { id ->
+                async {
+                    // First, try to get from cache
+                    restaurantDtoCache[id] ?: try {
+                        if (id.isNotBlank()) {
+                            val fetchedRestaurant = apiService.getRestaurant(id)
+                            fetchedRestaurant?.let { restaurantDtoCache[id] = it } // Save to cache
+                            fetchedRestaurant
+                        } else null
+                    } catch (e: Exception) { /* ... */ null }
+                }
+            }.awaitAll().mapIndexedNotNull { index, restaurantDto ->
+                restaurantIds[index] to restaurantDto
+            }.toMap()
+        }
+    }
+
+    // ... (rest of the AlertRepositoryImpl class) ...
+}
+```
+
+# Results of profiling tool after implementation:
+
+![image](https://github.com/user-attachments/assets/8391c6ee-ec5b-488a-9c72-dd11ec74987a)
+
+**CPU (System Trace):**  
+A noticeable reduction in the quantity and duration of monitor contention with owner OkHttp... events was observed. OkHttp Dispatch and OkHttp TaskRunner threads showed a decrease in their Total and Self times, indicating they spent less time waiting for connections. This resulted in more efficient data loading and reduced pressure on network resources.
+
+**Perceived Speed:**  
+While the total operation time might not drastically change if calls are to unique IDs, the reduction in contention improves overall system responsiveness and the fluidity of other concurrent operations.
+
+
 
 
 # 3. List of features:
