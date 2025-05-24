@@ -820,3 +820,16 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Write my contribution report
 
+- Document micro-optimizations examples/suggestions on the App report.
+
+- Document micro-optimizations examples/suggestions for Kotlin.
+
+- Enhance and fix various Kotlin features
+
+- Fixed dependency injection bugs, some UI errors and other minor bugs
+
+- Extend backend to contain some more endpoints
+
+- Implement profiling (Memory, CPU and GPU) for the Kotlin's application.
+
+- Implement BQ #24.
