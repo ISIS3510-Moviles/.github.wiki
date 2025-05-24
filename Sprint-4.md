@@ -1225,9 +1225,9 @@ The video is found in the S4 folder of this repository
 
 # 10. Invitation to the app
 
-Firebase APK for Flutter: EMPTY LINK
+Firebase APK for Flutter: https://appdistribution.firebase.dev/i/434a312483dc6ce8
 
-Firebase APK for Kotlin: EMPTY LINK
+Firebase APK for Kotlin: https://appdistribution.firebase.dev/i/7cf61f39d04ca10c
 
 # 11. Contribution Report
 
