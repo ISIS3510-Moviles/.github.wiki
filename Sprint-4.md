@@ -248,6 +248,7 @@ This scenario captures a user browsing through all informational tabs of a resta
 #### Frame Analysis
 
 **Screenshots:**
+
 <img width="567" alt="image" src="https://github.com/user-attachments/assets/b3957422-141b-4ad1-8bbd-2ba42e288686" />
 
 ##### Key Observations
