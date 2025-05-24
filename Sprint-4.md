@@ -755,7 +755,7 @@ Firebase APK for Kotlin: EMPTY LINK
 
 - Identify and analyze micro-optimizations for the App Report
 
-- Implement new feature and new view
+- Implement new feature and new view for editing the information of a restaurant
 
 - Do some minor fixes
 
