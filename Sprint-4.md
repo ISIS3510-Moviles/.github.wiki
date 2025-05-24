@@ -493,8 +493,8 @@ UI remains mostly responsive. Raster thread performs well. UI thread approaches 
 
 **Screenshots:**
 
-<img width="227" alt="image" src="https://github.com/user-attachments/assets/3c69f421-837c-4938-9a11-66c413a297e8" />
-<img width="227" alt="image" src="https://github.com/user-attachments/assets/3ea5f01b-2704-4c94-9ca0-438d0673d890" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/8b0c388a-86d2-4447-8346-d7c236b887e7" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/3185e678-4b6a-48bd-ab36-8e8866edc0d6" />
 
 ##### Key Observations
 
@@ -514,8 +514,11 @@ UI remains mostly responsive. Raster thread performs well. UI thread approaches 
 
 **Screenshots:**
 
-<img width="227" alt="image" src="https://github.com/user-attachments/assets/c4bffe4a-f7a3-40be-afea-a6c53dbbd78e" />
-<img width="227" alt="image" src="https://github.com/user-attachments/assets/2834f708-404b-4711-bd44-037df0f1ef35" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/3e7e3ad0-8d34-4d26-a899-aeead8cba361" />
+<img width="567" alt="image" src="https://github.com/user-attachments/assets/b13df372-08dc-4cd0-86b7-826d46064bee" />
+
+
+
 
 
 ##### Key Observations
