@@ -972,13 +972,19 @@ The main addition to local storage implementation in Kotlin for Sprint 4 revolve
 
 These operations are inherently quick and deterministic, typically involving direct data retrieval with minimal business logic, which makes the use of plain Futures appropriate. Using a simple Future also avoids unnecessary complexity and keeps the architecture lightweight when error handling or user interaction is not essential at that point.
 
+This is also implemented for this sprint for the same use cases.
+
 * **Future with error handler:** Those futures make use of try-catch structures. Many of the implemented features are of this type, because it is necessary to display errors in an user-friendly way, log issues and handle errors gracefully. Some use cases are backend datasources, repositories impl, providers and authentication services. 
 
 This approach improves the robustness of the app, particularly in asynchronous operations that depend on network requests or external services, where failures are more likely. The use of structured error handling ensures a better UX by providing fallback behaviors and informative feedback when things go wrong.
 
+This is also implemented for this sprint for the same use cases.
+
 * **Future with async await:** This is implemented for the main function, the backend datasources and the general datasources. 
 
 Using `async` and `await` enhances code readability and maintains a sequential flow of logic, which is easier to understand and maintain. It’s particularly useful for startup procedures and service initialization in the main function, where the execution order matters. In datasources, it allows asynchronous code to resemble synchronous logic, making it easier to implement and debug complex data flows.
+
+This is also implemented for this sprint for the same use cases.
 
 * **Stream:** There is a stream to vigilate the position of the user for the context-aware and 'answers type 2 BQs' feature. This is done to update the distance between the user and the restaurant when the user navigates, views the restaurant list or detail. To achieve this, a StreamSubscription of dart:async is needed to update the Position (and therefore the distance) when there is a location change that exceeds five meters. 
 
