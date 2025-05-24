@@ -706,9 +706,9 @@ The strategy for `ReservationsVendorScreen` is based on:
 
 The video is found in the S4 folder of this repository
 
-Link video: EMPTY LINK
+[Link video](https://github.com/ISIS3510-Moviles/.github/blob/main/S4/Ethical%20reflection%20-%20Sprint%204.mp4)
 
-Link Canvas Video: EMPTY LINK
+[Link Canvas Video](https://www.canva.com/design/DAGoThLNHnw/cjTqxw4xTI9Dxux13tGC5w/edit?utm_content=DAGoThLNHnw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 # 10. Invitation to the app
 
